@@ -1,0 +1,24 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:USB_Micro-B",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:USB_Micro-B",
+      "source": "watchy"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:USB_Micro-B"
+}

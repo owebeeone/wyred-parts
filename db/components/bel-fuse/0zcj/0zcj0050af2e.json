@@ -1,0 +1,50 @@
+{
+  "description": "500 mA resettable fuse",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb F2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv F2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv F2, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch F2, symbol Device:Polyfuse_Small",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "fuse/fuse_1206_3216metric",
+  "kind": "resettable_fuse",
+  "limits": [
+    {
+      "name": "current_rating",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 0.5
+    }
+  ],
+  "maker": "bel-fuse",
+  "mpn": "0ZCJ0050AF2E",
+  "package": "1206",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

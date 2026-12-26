@@ -1,0 +1,45 @@
+{
+  "description": "33k 0603 chip resistor",
+  "evidence": {
+    "footprint": {
+      "ref": "Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv R23, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch R23, symbol Project:R",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "resistor_smd/r_0603_1608metric",
+  "kind": "resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 33000.0
+    }
+  ],
+  "package": "0603",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "33k 1%"
+}

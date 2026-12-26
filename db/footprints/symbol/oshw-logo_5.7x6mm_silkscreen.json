@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Symbol.pretty/OSHW-Logo_5.7x6mm_SilkScreen.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Symbol.pretty/OSHW-Logo_5.7x6mm_SilkScreen.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
+}

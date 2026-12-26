@@ -1,0 +1,25 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-666.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-666.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_TO_SOT_SMD:SOT-666"
+}

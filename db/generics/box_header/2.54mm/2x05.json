@@ -1,0 +1,73 @@
+{
+  "description": "2x05 box header (UEXT)",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb J7",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch J7, symbol Project:UEXT",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/box_header_2x05x2.54mm_straight",
+  "kind": "box_header",
+  "package": "2.54mm",
+  "pins": [
+    {
+      "name": "RXD",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "3V3",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "SSEL",
+      "number": "10",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "TXD",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "SCL",
+      "number": "5",
+      "role": "passive"
+    },
+    {
+      "name": "SDA",
+      "number": "6",
+      "role": "passive"
+    },
+    {
+      "name": "MISO",
+      "number": "7",
+      "role": "passive"
+    },
+    {
+      "name": "MOSI",
+      "number": "8",
+      "role": "passive"
+    },
+    {
+      "name": "SCK",
+      "number": "9",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "2x05"
+}

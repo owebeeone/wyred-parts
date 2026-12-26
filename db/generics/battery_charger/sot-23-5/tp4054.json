@@ -1,0 +1,48 @@
+{
+  "description": "TP4054 single-cell lithium charger, made by several companies",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U3",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U3, symbol Battery_Management:MCP73831-2-OT",
+      "source": "watchy"
+    }
+  },
+  "footprint": "to_sot_packages_smd/sot-23-5",
+  "kind": "battery_charger",
+  "package": "SOT-23-5",
+  "pins": [
+    {
+      "name": "STAT",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "VSS",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "VBAT",
+      "number": "3",
+      "role": "power_out"
+    },
+    {
+      "name": "VDD",
+      "number": "4",
+      "role": "power_in"
+    },
+    {
+      "name": "PROG",
+      "number": "5",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "tp4054"
+}

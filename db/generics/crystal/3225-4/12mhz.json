@@ -1,0 +1,65 @@
+{
+  "description": "12 MHz crystal; load capacitance not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb Y1",
+      "source": "easyduino"
+    },
+    "limits": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv Y1, value and remarks",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch Y1, symbol Device:Crystal_GND24",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv Y1",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "crystal/crystal_smd_3225-4pin_3.2x2.5mm",
+  "kind": "crystal",
+  "limits": [
+    {
+      "name": "frequency",
+      "type": "nominal",
+      "unit": "Hz",
+      "value": 12000000.0
+    }
+  ],
+  "package": "3225-4",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "G",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "G",
+      "number": "4",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C9002",
+      "supplier": "lcsc"
+    }
+  ],
+  "value": "12MHz"
+}

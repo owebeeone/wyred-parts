@@ -1,0 +1,43 @@
+{
+  "description": "P-channel MOSFET",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb Q1",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch Q1, value CJ2301; maker inferred from the part number",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch Q1, symbol Transistor_FET:FDN340P",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23",
+  "kind": "p_mosfet",
+  "maker": "jscj",
+  "mpn": "CJ2301",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "G",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "S",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "D",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

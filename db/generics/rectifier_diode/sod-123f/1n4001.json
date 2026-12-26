@@ -1,0 +1,33 @@
+{
+  "description": "1N4001 rectifier diode, made by several companies",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb D2",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch D2, symbol Diode:1N4001",
+      "source": "watchy"
+    }
+  },
+  "footprint": "diode_smd/d_sod-123f",
+  "kind": "rectifier_diode",
+  "package": "SOD-123F",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "1n4001"
+}

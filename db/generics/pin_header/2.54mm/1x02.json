@@ -1,0 +1,33 @@
+{
+  "description": "1x02 vertical through-hole pin header",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb JP1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch JP1, symbol LibreSolar:Jumper_NC_Small",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "connector_pinheader_2.54mm/pinheader_1x02_p2.54mm_vertical",
+  "kind": "pin_header",
+  "package": "2.54mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "1x02"
+}

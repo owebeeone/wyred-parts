@@ -1,0 +1,43 @@
+{
+  "description": "LED known only by its LCSC code; colour not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb D2",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch D2, symbol Device:LED",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv D2",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "led_smd/led_0402_1005metric",
+  "kind": "led",
+  "package": "0402",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C434448",
+      "supplier": "lcsc"
+    }
+  ],
+  "value": "lcsc-c434448"
+}

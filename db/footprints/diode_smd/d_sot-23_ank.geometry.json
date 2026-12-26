@@ -1,0 +1,30 @@
+{
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.7, -1.75], [-1.7, 1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.7, 1.75], [1.7, 1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.7, -1.75], [-1.7, -1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.7, 1.75], [1.7, -1.75]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -2.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 2.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.15, 0.25], [0.15, 0.45]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.15, 0.45], [-0.4, 0.45]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.15, 0.65], [-0.15, 0.25]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, -1.52], [0.7, -1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, 1.52], [-0.7, -1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, 1.52], [0.7, 1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.15, 0.45], [-0.15, 0.65]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.15, 0.45], [0.4, 0.45]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.15, 0.65], [0.15, 0.25]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.7, 1.52], [0.7, -1.52]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 2.5], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, -1.58], [-0.7, -1.58]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, -1.58], [0.76, -0.65]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, 1.58], [-1.4, 1.58]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, 1.58], [0.76, 0.65]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [1.0, 0.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [0.9, 0.8]},
+    {"angle": 0.0, "at": [-1.0, 0.95], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [0.9, 0.8]},
+    {"angle": 0.0, "at": [-1.0, -0.95], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "", "paste": ["front"], "shape": "rect", "size": [0.9, 0.8]}
+  ]
+}

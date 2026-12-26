@@ -1,0 +1,45 @@
+{
+  "description": "2.2ohm 0402 chip resistor; ratings not stated by the board",
+  "evidence": {
+    "footprint": {
+      "ref": "Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "WatchyBOM.csv R17, value and remarks",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch R17, symbol Device:R",
+      "source": "watchy"
+    }
+  },
+  "footprint": "resistor_smd/r_0402_1005metric",
+  "kind": "resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 2.2
+    }
+  ],
+  "package": "0402",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "2.2ohm"
+}

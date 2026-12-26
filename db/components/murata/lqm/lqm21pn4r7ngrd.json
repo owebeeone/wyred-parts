@@ -1,0 +1,50 @@
+{
+  "description": "4.7 uH chip inductor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb L2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv L2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv L2, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch L2, symbol Device:L_Small",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "inductor_smd/l_0805_2012metric",
+  "kind": "inductor",
+  "limits": [
+    {
+      "name": "inductance",
+      "type": "nominal",
+      "unit": "H",
+      "value": 4.7e-06
+    }
+  ],
+  "maker": "murata",
+  "mpn": "LQM21PN4R7NGRD",
+  "package": "0805",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

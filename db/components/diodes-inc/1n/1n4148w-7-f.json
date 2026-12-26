@@ -1,0 +1,38 @@
+{
+  "description": "1N4148 signal diode",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb D10",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D10",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch D10, symbol Project:D",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/d_sod-123",
+  "kind": "signal_diode",
+  "maker": "diodes-inc",
+  "mpn": "1N4148W-7-F",
+  "package": "SOD-123",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

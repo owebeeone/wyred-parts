@@ -1,0 +1,6 @@
+{
+  "drawings": [
+    {"filled": true, "kind": "polygon", "layer": "front_fab", "points": [[15.94, -18.25], [-15.86, -18.25], [-15.86, 19.07], [15.94, 19.07]], "width": 0.1}
+  ],
+  "pads": []
+}

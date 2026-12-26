@@ -1,0 +1,68 @@
+{
+  "description": "RJ45 jack",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb J4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv J4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch J4, symbol Connector:8P8C",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/rj45_8p8c",
+  "kind": "modular_jack",
+  "maker": "amphenol",
+  "mpn": "54602-908LF",
+  "package": "THT",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "4",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "5",
+      "number": "5",
+      "role": "passive"
+    },
+    {
+      "name": "6",
+      "number": "6",
+      "role": "passive"
+    },
+    {
+      "name": "7",
+      "number": "7",
+      "role": "passive"
+    },
+    {
+      "name": "8",
+      "number": "8",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

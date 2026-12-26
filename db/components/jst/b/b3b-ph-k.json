@@ -1,0 +1,43 @@
+{
+  "description": "JST PH 3-way vertical connector",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb J6",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "kicad/mppt-2420-hc.sch J6, value JST PH; number taken from the parts list text \"PH B3B-PH-K 1x3\"",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch J6, symbol Connector_Generic:Conn_01x03",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "connector_jst/jst_ph_b3b-ph-k_1x03_p2.00mm_vertical",
+  "kind": "wire_to_board_connector",
+  "maker": "jst",
+  "mpn": "B3B-PH-K",
+  "package": "2.0mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_3",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,41 @@
+{
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-1.77, 1.78], [1.77, 1.78], [1.77, -50.03], [-1.77, -50.03]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -50.64], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 90.0, "at": [0.0, -24.13], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.635, 1.27], [1.27, 1.27]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.27, -49.53], [-1.27, 0.635]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.27, 0.635], [-0.635, 1.27]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.27, -49.53], [-1.27, -49.53]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.27, 1.27], [1.27, -49.53]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 2.38], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -1.27], [-1.38, -49.64]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -1.27], [1.38, -1.27]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -49.64], [1.38, -49.64]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, 0.0], [-1.38, 1.38]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, 1.38], [0.0, 1.38]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[1.38, -1.27], [1.38, -49.64]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "1", "shape": "rect", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -2.54], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "2", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -5.08], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "3", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -7.62], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "4", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -10.16], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "5", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -12.7], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "6", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -15.24], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "7", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -17.78], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "8", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -20.32], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "9", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -22.86], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "10", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -25.4], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "11", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -27.94], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "12", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -30.48], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "13", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -33.02], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "14", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -35.56], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "15", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -38.1], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "16", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -40.64], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "17", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -43.18], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "18", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -45.72], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "19", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -48.26], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "20", "shape": "circle", "size": [1.7, 1.7]}
+  ]
+}

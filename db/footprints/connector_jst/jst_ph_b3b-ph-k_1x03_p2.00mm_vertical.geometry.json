@@ -1,0 +1,42 @@
+{
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-2.45, 2.2], [6.45, 2.2], [6.45, -3.3], [-2.45, -3.3]], "width": 0.05},
+    {"angle": 0.0, "at": [2.0, -1.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [2.0, -4.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.11, 2.11], [-2.36, 2.11]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-2.36, 2.11], [-2.36, 0.86]], "width": 0.1},
+    {"kind": "polygon", "layer": "front_fab", "points": [[-1.95, 1.7], [5.95, 1.7], [5.95, -2.8], [-1.95, -2.8]], "width": 0.1},
+    {"angle": 0.0, "at": [2.0, 2.9], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-0.3, 1.81], [-0.3, 2.01]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.3, 1.91], [-0.6, 1.91]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.3, 2.01], [-0.6, 2.01]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.6, 2.01], [-0.6, 1.81]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.11, 2.11], [-2.36, 2.11]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.45, -2.3], [5.45, -2.3]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.45, 1.2], [-1.45, -2.3]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-2.06, -0.8], [-1.45, -0.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-2.06, 0.5], [-1.45, 0.5]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-2.36, 2.11], [-2.36, 0.86]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.5, 1.2], [-1.45, 1.2]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.5, 1.81], [0.5, 1.2]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.9, -1.8], [1.1, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.9, -2.3], [0.9, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[1.0, -2.3], [1.0, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[1.1, -1.8], [1.1, -2.3]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[2.9, -1.8], [3.1, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[2.9, -2.3], [2.9, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[3.0, -2.3], [3.0, -1.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[3.1, -1.8], [3.1, -2.3]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[3.5, 1.2], [3.5, 1.81]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[5.45, -2.3], [5.45, 1.2]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[5.45, 1.2], [3.5, 1.2]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[6.06, -0.8], [5.45, -0.8]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[6.06, 0.5], [5.45, 0.5]], "width": 0.12},
+    {"kind": "polygon", "layer": "front_print", "points": [[-2.06, 1.81], [6.06, 1.81], [6.06, -2.91], [-2.06, -2.91]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front", "back", "inner"], "corner_ratio": 0.208333, "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.75, 0.75]}, "kind": "through", "mask": ["front", "back"], "number": "1", "shape": "roundrect", "size": [1.2, 1.75]},
+    {"angle": 0.0, "at": [2.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.75, 0.75]}, "kind": "through", "mask": ["front", "back"], "number": "2", "shape": "oval", "size": [1.2, 1.75]},
+    {"angle": 0.0, "at": [4.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.75, 0.75]}, "kind": "through", "mask": ["front", "back"], "number": "3", "shape": "oval", "size": [1.2, 1.75]}
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wyred-parts"
+version = "0.1.0"
+description = "wyred-parts — the parts database: one reviewed JSON record per real part, with its pins, footprint, limits, supplier codes and evidence, and the 3D shapes that draw them. Pure stdlib except the shapes."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+shapes = ["anchorscad-core>=0.4.1"]
+
+[project.scripts]
+wyred-parts-check = "wyred_parts.check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

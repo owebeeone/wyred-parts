@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wyred.dev/parts/v0/component.schema.json",
+  "title": "One manufacturer part",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_rev",
+    "kind",
+    "description",
+    "package",
+    "footprint",
+    "pins",
+    "evidence",
+    "review",
+    "maker",
+    "mpn"
+  ],
+  "properties": {
+    "schema_rev": {
+      "const": 0
+    },
+    "kind": {
+      "$ref": "common.defs.json#/$defs/kind"
+    },
+    "description": {
+      "$ref": "common.defs.json#/$defs/text"
+    },
+    "package": {
+      "$ref": "common.defs.json#/$defs/text"
+    },
+    "footprint": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*/[a-z0-9][a-z0-9._-]*$",
+      "description": "Id of a footprints/ record."
+    },
+    "pins": {
+      "type": "array",
+      "items": {
+        "$ref": "common.defs.json#/$defs/pin"
+      },
+      "description": "Empty only for a part that is not soldered to the board, such as a plug-in fuse."
+    },
+    "unused_pads": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.defs.json#/$defs/text"
+      }
+    },
+    "limits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.defs.json#/$defs/limit"
+      }
+    },
+    "suppliers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.defs.json#/$defs/supplier"
+      }
+    },
+    "substitutes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.defs.json#/$defs/text"
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pins": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "footprint": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "limits": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "suppliers": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "substitutes": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "identity": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "model": {
+          "$ref": "common.defs.json#/$defs/citation"
+        }
+      }
+    },
+    "review": {
+      "$ref": "common.defs.json#/$defs/review"
+    },
+    "maker": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "mpn": {
+      "$ref": "common.defs.json#/$defs/text"
+    },
+    "datasheet": {
+      "$ref": "common.defs.json#/$defs/datasheet"
+    },
+    "model": {
+      "$ref": "common.defs.json#/$defs/model"
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "review": {
+          "properties": {
+            "state": {
+              "const": "imported"
+            }
+          }
+        }
+      }
+    },
+    {
+      "required": [
+        "datasheet"
+      ],
+      "properties": {
+        "review": {
+          "properties": {
+            "state": {
+              "enum": [
+                "checked",
+                "proven"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

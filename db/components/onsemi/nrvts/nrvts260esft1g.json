@@ -1,0 +1,38 @@
+{
+  "description": "Schottky diode",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb D2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch D2, symbol LibreSolar:D_Schottky",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "diode_smd/d_sod-123",
+  "kind": "schottky_diode",
+  "maker": "onsemi",
+  "mpn": "NRVTS260ESFT1G",
+  "package": "SOD-123",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

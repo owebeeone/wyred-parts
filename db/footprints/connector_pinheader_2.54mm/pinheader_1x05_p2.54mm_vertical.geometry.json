@@ -1,0 +1,29 @@
+{
+  "differences": [
+    {"changes": ["shape of 2, 3, 4, 5: circle here, oval there"], "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical", "source": "libre-solar-mppt-2420-hc"}
+  ],
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-1.77, 1.77], [1.77, 1.77], [1.77, -11.93], [-1.77, -11.93]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -12.54], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 90.0, "at": [0.0, -5.08], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.635, 1.27], [1.27, 1.27]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.27, -11.43], [-1.27, 0.635]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.27, 0.635], [-0.635, 1.27]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.27, -11.43], [-1.27, -11.43]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.27, 1.27], [1.27, -11.43]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 2.38], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -1.27], [-1.38, -11.54]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -1.27], [1.38, -1.27]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, -11.54], [1.38, -11.54]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, 0.0], [-1.38, 1.38]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.38, 1.38], [0.0, 1.38]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[1.38, -1.27], [1.38, -11.54]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "1", "shape": "rect", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -2.54], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "2", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -5.08], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "3", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -7.62], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "4", "shape": "circle", "size": [1.7, 1.7]},
+    {"angle": 0.0, "at": [0.0, -10.16], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [1.0, 1.0]}, "kind": "through", "mask": ["front", "back"], "number": "5", "shape": "circle", "size": [1.7, 1.7]}
+  ]
+}

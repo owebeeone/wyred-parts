@@ -1,0 +1,88 @@
+{
+  "description": "Three-axis accelerometer",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U6",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch U6, value BMA423; maker inferred from the part number",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U6, symbol Watchy:BMA423",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_lga/lga-12_2x2mm_p0.5mm",
+  "kind": "accelerometer",
+  "maker": "bosch",
+  "mpn": "BMA423",
+  "package": "LGA-12",
+  "pins": [
+    {
+      "name": "SDO",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "SDX",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "VDDIO",
+      "number": "3",
+      "role": "power_in"
+    },
+    {
+      "name": "ASDA",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "INT1",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "INT2",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "VDD",
+      "number": "7",
+      "role": "power_in"
+    },
+    {
+      "name": "GNDIO",
+      "number": "8",
+      "role": "power_in"
+    },
+    {
+      "name": "GND",
+      "number": "9",
+      "role": "ground"
+    },
+    {
+      "name": "CSB",
+      "number": "10",
+      "role": "signal"
+    },
+    {
+      "name": "ASCL",
+      "number": "11",
+      "role": "signal"
+    },
+    {
+      "name": "SCX",
+      "number": "12",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Crystal.pretty/Crystal_SMD_2520-4Pin_2.5x2.0mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Crystal.pretty/Crystal_SMD_2520-4Pin_2.5x2.0mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
+}

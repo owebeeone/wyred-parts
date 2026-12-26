@@ -1,0 +1,82 @@
+{
+  "description": "Adjustable 4 to 60 V input, 600 mA step-down regulator",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "parts list U4, description",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U4, symbol Project:LMR16006",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/sot-23-6",
+  "kind": "buck_regulator",
+  "limits": [
+    {
+      "name": "input_voltage_min",
+      "type": "operating_min",
+      "unit": "V",
+      "value": 4.0
+    },
+    {
+      "name": "input_voltage_max",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 60.0
+    },
+    {
+      "name": "output_current",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 0.6
+    }
+  ],
+  "maker": "ti",
+  "mpn": "LMR16006XDDCR",
+  "package": "SOT-23-6",
+  "pins": [
+    {
+      "name": "CB",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "FB",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "EN",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "Vin",
+      "number": "5",
+      "role": "power_in"
+    },
+    {
+      "name": "SW",
+      "number": "6",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,17 @@
+{
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-2.1, 1.75], [2.1, 1.75], [2.1, -1.75], [-2.1, -1.75]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -2.45], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [0.8, 0.8], "text": "{reference}", "upright": true, "width": 0.12},
+    {"kind": "polygon", "layer": "front_fab", "points": [[1.6, 1.25], [1.6, -1.25], [-0.975, -1.25], [-1.6, -0.625], [-1.6, 1.25]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 2.45], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-2.06, -1.71], [2.06, -1.71]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-2.06, 1.71], [-2.06, -1.71]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-1.1, -0.85], "copper": ["front"], "corner_ratio": 0.208333, "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "roundrect", "size": [1.4, 1.2]},
+    {"angle": 0.0, "at": [1.1, -0.85], "copper": ["front"], "corner_ratio": 0.208333, "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "roundrect", "size": [1.4, 1.2]},
+    {"angle": 0.0, "at": [1.1, 0.85], "copper": ["front"], "corner_ratio": 0.208333, "kind": "smd", "mask": ["front"], "number": "3", "paste": ["front"], "shape": "roundrect", "size": [1.4, 1.2]},
+    {"angle": 0.0, "at": [-1.1, 0.85], "copper": ["front"], "corner_ratio": 0.208333, "kind": "smd", "mask": ["front"], "number": "4", "paste": ["front"], "shape": "roundrect", "size": [1.4, 1.2]}
+  ]
+}

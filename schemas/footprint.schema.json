@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wyred.dev/parts/v0/footprint.schema.json",
+  "title": "One land pattern: its pad numbers. Its geometry is in <name>.geometry.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_rev",
+    "token",
+    "pads",
+    "evidence",
+    "review"
+  ],
+  "properties": {
+    "schema_rev": {
+      "const": 0
+    },
+    "token": {
+      "type": "string",
+      "pattern": "^[^:]+:[^:]+$",
+      "description": "Library:Name, opaque here; only the layout-tool adapter interprets it."
+    },
+    "pads": {
+      "type": "array",
+      "items": {
+        "$ref": "common.defs.json#/$defs/text"
+      },
+      "description": "Distinct numbered pads. Repeated pads with one number appear once; unnumbered pads are omitted."
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pads": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "geometry": {
+          "$ref": "common.defs.json#/$defs/citation"
+        },
+        "model": {
+          "$ref": "common.defs.json#/$defs/citation"
+        }
+      }
+    },
+    "review": {
+      "$ref": "common.defs.json#/$defs/review"
+    },
+    "model": {
+      "$ref": "common.defs.json#/$defs/model"
+    }
+  }
+}

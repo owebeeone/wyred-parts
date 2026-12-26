@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:SWRA117D",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:SWRA117D",
+      "source": "watchy"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:SWRA117D"
+}

@@ -1,0 +1,26 @@
+{
+  "differences": [
+    {"changes": ["drill of 1, 2: {'offset': [0.0, 0.0], 'shape': 'round', 'size': [0.8, 0.8]} here, {'offset': [0.0, 0.0], 'shape': 'round', 'size': [1.0, 1.0]} there", "size of 1, 2: [1.8, 1.8] here, [2.0, 2.0] there"], "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint Varistor:RV_Disc_D12mm_W4.3mm_P7.5mm", "source": "libre-solar-mppt-2420-hc"}
+  ],
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-2.5, -3.35], [10.0, -3.35]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-2.5, 1.45], [-2.5, -3.35]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-2.5, 1.45], [10.0, 1.45]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[10.0, 1.45], [10.0, -3.35]], "width": 0.05},
+    {"angle": 0.0, "at": [3.75, -0.95], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [3.75, 2.2], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-2.25, -3.1], [9.75, -3.1]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-2.25, 1.2], [-2.25, -3.1]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-2.25, 1.2], [9.75, 1.2]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[9.75, 1.2], [9.75, -3.1]], "width": 0.1},
+    {"angle": 0.0, "at": [3.75, -4.1], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-2.25, -3.1], [9.75, -3.1]], "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-2.25, 1.2], [-2.25, -3.1]], "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-2.25, 1.2], [9.75, 1.2]], "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[9.75, 1.2], [9.75, -3.1]], "width": 0.15}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.8, 0.8]}, "kind": "through", "mask": ["front", "back"], "number": "1", "shape": "circle", "size": [1.8, 1.8]},
+    {"angle": 0.0, "at": [7.5, -1.9], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.8, 0.8]}, "kind": "through", "mask": ["front", "back"], "number": "2", "shape": "circle", "size": [1.8, 1.8]}
+  ]
+}

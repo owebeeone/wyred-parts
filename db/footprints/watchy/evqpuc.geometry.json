@@ -1,0 +1,16 @@
+{
+  "drawings": [
+    {"angle": 0.0, "at": [0.0, -2.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "width": 0.15},
+    {"kind": "polygon", "layer": "front_fab", "points": [[-1.3, 2.75], [1.3, 2.75], [1.3, 1.75], [-1.3, 1.75]], "width": 0.1},
+    {"kind": "polygon", "layer": "front_fab", "points": [[-2.35, 1.75], [2.35, 1.75], [2.35, -1.75], [-2.35, -1.75]], "width": 0.1}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-2.625, 0.85], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [1.55, 1.0]},
+    {"angle": 0.0, "at": [2.625, 0.85], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [1.55, 1.0]},
+    {"angle": 0.0, "at": [-2.625, -0.85], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [1.55, 1.0]},
+    {"angle": 0.0, "at": [2.625, -0.85], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [1.55, 1.0]},
+    {"angle": 0.0, "at": [0.0, -1.375], "clearance": 0.1, "copper": ["front", "back"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.75, 0.75]}, "kind": "hole", "mask": ["front", "back"], "mask_margin": 0.1, "number": "", "shape": "circle", "size": [0.75, 0.75]},
+    {"angle": 0.0, "at": [0.0, 1.375], "clearance": 0.1, "copper": ["front", "back"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [0.75, 0.75]}, "kind": "hole", "mask": ["front", "back"], "mask_margin": 0.1, "number": "", "shape": "circle", "size": [0.75, 0.75]}
+  ]
+}

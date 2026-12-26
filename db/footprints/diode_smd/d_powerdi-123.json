@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Diode_SMD.pretty/D_PowerDI-123.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Diode_SMD.pretty/D_PowerDI-123.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Diode_SMD:D_PowerDI-123"
+}

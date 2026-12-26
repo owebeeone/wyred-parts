@@ -1,0 +1,55 @@
+{
+  "description": "27ohm 0402 chip resistor; ratings not stated by the board",
+  "evidence": {
+    "footprint": {
+      "ref": "Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv R4, value and remarks",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch R4, symbol Device:R",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv R4",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "resistor_smd/r_0402_1005metric",
+  "kind": "resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 27.0
+    }
+  ],
+  "package": "0402",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C2909343",
+      "supplier": "lcsc"
+    }
+  ],
+  "value": "27ohm"
+}

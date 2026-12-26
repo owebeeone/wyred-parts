@@ -1,0 +1,68 @@
+{
+  "description": "3.3 V CAN transceiver",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U7",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U7",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U7, symbol Interface_CAN_LIN:TCAN334",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+  "kind": "can_transceiver",
+  "maker": "ti",
+  "mpn": "TCAN334DR",
+  "package": "SOIC-8",
+  "pins": [
+    {
+      "name": "TXD",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "VCC",
+      "number": "3",
+      "role": "power_in"
+    },
+    {
+      "name": "RXD",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "SHDN",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "CANL",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "CANH",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "STB",
+      "number": "8",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,43 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-23-3.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Package_TO_SOT_SMD:SOT-23-3; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-23-3.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 1.4,
+      "body_y": 3.0,
+      "height": 1.2,
+      "lead": 0.4,
+      "left": [
+        0.95,
+        -0.95
+      ],
+      "right": [
+        0
+      ],
+      "span_x": 2.5
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_TO_SOT_SMD:SOT-23-3"
+}

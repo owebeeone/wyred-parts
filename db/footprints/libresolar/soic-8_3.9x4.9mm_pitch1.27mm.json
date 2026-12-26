@@ -1,0 +1,53 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:SOIC-8_3.9x4.9mm_Pitch1.27mm",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for LibreSolar:SOIC-8_3.9x4.9mm_Pitch1.27mm; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:SOIC-8_3.9x4.9mm_Pitch1.27mm",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 3.9,
+      "body_y": 4.9,
+      "height": 1.75,
+      "lead": 0.42,
+      "left": [
+        1.905,
+        0.635,
+        -0.635,
+        -1.905
+      ],
+      "right": [
+        1.905,
+        0.635,
+        -0.635,
+        -1.905
+      ],
+      "span_x": 6
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:SOIC-8_3.9x4.9mm_Pitch1.27mm"
+}

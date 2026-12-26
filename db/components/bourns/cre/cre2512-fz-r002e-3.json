@@ -1,0 +1,50 @@
+{
+  "description": "2 milliohm current-sense resistor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb R6",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv R6",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv R6, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch R6, symbol Project:R",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/r_bourns_cre2512",
+  "kind": "current_sense_resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 0.002
+    }
+  ],
+  "maker": "bourns",
+  "mpn": "CRE2512-FZ-R002E-3",
+  "package": "2512",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

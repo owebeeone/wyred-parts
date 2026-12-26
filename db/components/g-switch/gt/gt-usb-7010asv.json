@@ -1,0 +1,123 @@
+{
+  "description": "USB-C receptacle, USB 2.0 pins only",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb J1",
+      "source": "easyduino"
+    },
+    "identity": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J1, value USB_C_Receptacle_USB2.0; maker and number read from the footprint name",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J1, symbol Connector:USB_C_Receptacle_USB2.0",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv J1",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "connector_usb/usb_c_receptacle_g-switch_gt-usb-7010asv",
+  "kind": "usb_c_receptacle",
+  "maker": "g-switch",
+  "mpn": "GT-USB-7010ASV",
+  "package": "SMD",
+  "pins": [
+    {
+      "name": "GND",
+      "number": "A1",
+      "role": "ground"
+    },
+    {
+      "name": "VBUS",
+      "number": "A4",
+      "role": "passive"
+    },
+    {
+      "name": "CC1",
+      "number": "A5",
+      "role": "signal"
+    },
+    {
+      "name": "D+",
+      "number": "A6",
+      "role": "signal"
+    },
+    {
+      "name": "D-",
+      "number": "A7",
+      "role": "signal"
+    },
+    {
+      "name": "SBU1",
+      "number": "A8",
+      "role": "signal"
+    },
+    {
+      "name": "VBUS",
+      "number": "A9",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "A12",
+      "role": "ground"
+    },
+    {
+      "name": "GND",
+      "number": "B1",
+      "role": "ground"
+    },
+    {
+      "name": "VBUS",
+      "number": "B4",
+      "role": "passive"
+    },
+    {
+      "name": "CC2",
+      "number": "B5",
+      "role": "signal"
+    },
+    {
+      "name": "D+",
+      "number": "B6",
+      "role": "signal"
+    },
+    {
+      "name": "D-",
+      "number": "B7",
+      "role": "signal"
+    },
+    {
+      "name": "SBU2",
+      "number": "B8",
+      "role": "signal"
+    },
+    {
+      "name": "VBUS",
+      "number": "B9",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "B12",
+      "role": "ground"
+    },
+    {
+      "name": "SHIELD",
+      "number": "SH",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C2765186",
+      "supplier": "lcsc"
+    }
+  ]
+}

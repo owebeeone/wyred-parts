@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wyred.dev/parts/v0/geometry.schema.json",
+  "title": "The full geometry of one land pattern",
+  "description": "Kept beside the footprint record as <name>.geometry.json. Millimetres, x right, y up, angles in degrees anticlockwise, for a part on the top. \"front\" is the side the part sits on.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pads",
+    "drawings"
+  ],
+  "properties": {
+    "pads": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pad"
+      },
+      "description": "Every pad, repeated and unnumbered ones too."
+    },
+    "drawings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/drawing"
+      }
+    },
+    "differences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "ref",
+          "changes"
+        ],
+        "properties": {
+          "source": {
+            "$ref": "common.defs.json#/$defs/text"
+          },
+          "ref": {
+            "$ref": "common.defs.json#/$defs/text"
+          },
+          "changes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "common.defs.json#/$defs/text"
+            }
+          }
+        }
+      },
+      "description": "Other copies of this footprint whose pads are not the same as these. \"here\" is this file."
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number"
+      }
+    },
+    "pad": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "shape",
+        "at",
+        "angle",
+        "size",
+        "kind"
+      ],
+      "properties": {
+        "number": {
+          "type": "string",
+          "description": "Empty when the pad has no number."
+        },
+        "shape": {
+          "enum": [
+            "circle",
+            "rect",
+            "oval",
+            "roundrect",
+            "custom"
+          ]
+        },
+        "at": {
+          "$ref": "#/$defs/point"
+        },
+        "angle": {
+          "type": "number"
+        },
+        "size": {
+          "$ref": "#/$defs/point",
+          "description": "Before turning. For custom, the size of its rect at the centre."
+        },
+        "corner_ratio": {
+          "type": "number",
+          "description": "Corner radius divided by the shorter side."
+        },
+        "polygons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "$ref": "#/$defs/point"
+            }
+          },
+          "description": "Relative to at, before turning."
+        },
+        "kind": {
+          "enum": [
+            "smd",
+            "through",
+            "hole",
+            "edge"
+          ]
+        },
+        "drill": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "shape",
+            "size",
+            "offset"
+          ],
+          "properties": {
+            "shape": {
+              "enum": [
+                "round",
+                "slot"
+              ]
+            },
+            "size": {
+              "$ref": "#/$defs/point"
+            },
+            "offset": {
+              "$ref": "#/$defs/point",
+              "description": "From at to the centre of the hole, before turning."
+            }
+          }
+        },
+        "copper": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "front",
+              "back",
+              "inner"
+            ]
+          }
+        },
+        "mask": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "front",
+              "back"
+            ]
+          }
+        },
+        "paste": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "front",
+              "back"
+            ]
+          }
+        },
+        "mask_margin": {
+          "type": "number"
+        },
+        "paste_margin": {
+          "type": "number"
+        },
+        "paste_ratio": {
+          "type": "number"
+        },
+        "clearance": {
+          "type": "number"
+        },
+        "plane": {
+          "enum": [
+            "solid",
+            "relief",
+            "none"
+          ]
+        }
+      }
+    },
+    "drawing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "layer",
+        "kind",
+        "width"
+      ],
+      "properties": {
+        "layer": {
+          "enum": [
+            "front_print",
+            "back_print",
+            "front_fab",
+            "front_courtyard",
+            "back_courtyard",
+            "front_mask",
+            "back_mask",
+            "front_copper"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "line",
+            "arc",
+            "circle",
+            "polygon",
+            "text"
+          ]
+        },
+        "width": {
+          "type": "number"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/point"
+          }
+        },
+        "start": {
+          "$ref": "#/$defs/point"
+        },
+        "mid": {
+          "$ref": "#/$defs/point"
+        },
+        "end": {
+          "$ref": "#/$defs/point"
+        },
+        "centre": {
+          "$ref": "#/$defs/point"
+        },
+        "radius": {
+          "type": "number"
+        },
+        "filled": {
+          "const": true
+        },
+        "text": {
+          "type": "string",
+          "description": "{reference} and {value} stand for the part's own."
+        },
+        "at": {
+          "$ref": "#/$defs/point"
+        },
+        "angle": {
+          "type": "number"
+        },
+        "size": {
+          "$ref": "#/$defs/point",
+          "description": "Width and height of a letter."
+        },
+        "align": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "enum": [
+                "left",
+                "centre",
+                "right"
+              ]
+            },
+            {
+              "enum": [
+                "top",
+                "centre",
+                "bottom"
+              ]
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "upright": {
+          "const": true,
+          "description": "For text. It turns by 180 degrees wherever it would read upside down."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "description": "560 uF 100 V electrolytic capacitor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb C1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C1, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch C1, symbol LibreSolar:CP",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "capacitor_tht/cp_radial_d18.0mm_p7.50mm",
+  "kind": "electrolytic_capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 0.00056
+    },
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 100.0
+    }
+  ],
+  "maker": "chemi-con",
+  "mpn": "EKZN101ELL561MM25S",
+  "package": "radial-18mm",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

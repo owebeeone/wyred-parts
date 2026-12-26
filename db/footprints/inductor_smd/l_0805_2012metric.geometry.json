@@ -1,0 +1,18 @@
+{
+  "differences": [
+    {"changes": ["at of 1: [-1.0625, 0.0] here, [-0.88, 0.0] there", "corner_ratio of 1, 2: 0.25 here, not stated there", "shape of 1, 2: roundrect here, rect there", "size of 1, 2: [0.875, 1.2] here, [1.12, 1.4] there", "at of 2: [1.0625, 0.0] here, [0.88, 0.0] there"], "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint Inductor_SMD:L_0805_2012Metric", "source": "libre-solar-mppt-2420-hc"}
+  ],
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-1.75, 0.85], [1.75, 0.85], [1.75, -0.85], [-1.75, -0.85]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -1.55], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [0.5, 0.5], "text": "{reference}", "upright": true, "width": 0.08},
+    {"kind": "polygon", "layer": "front_fab", "points": [[-1.0, 0.45], [1.0, 0.45], [1.0, -0.45], [-1.0, -0.45]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 1.55], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[-0.399622, -0.56], [0.399622, -0.56]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.399622, 0.56], [0.399622, 0.56]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-1.0625, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "roundrect", "size": [0.875, 1.2]},
+    {"angle": 0.0, "at": [1.0625, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "roundrect", "size": [0.875, 1.2]}
+  ]
+}

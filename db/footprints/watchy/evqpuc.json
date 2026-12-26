@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:EVQPUC",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:EVQPUC",
+      "source": "watchy"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:EVQPUC"
+}

@@ -1,0 +1,68 @@
+{
+  "description": "8 Mbit quad-SPI NOR flash",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U6",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U6",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U6, symbol Memory_Flash:W25Q128JVS",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+  "kind": "nor_flash",
+  "maker": "winbond",
+  "mpn": "W25Q80DVSNIG",
+  "package": "SOIC-8",
+  "pins": [
+    {
+      "name": "~CS",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "DO(IO1)",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "IO2",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "4",
+      "role": "ground"
+    },
+    {
+      "name": "DI(IO0)",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "CLK",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "IO3",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "VCC",
+      "number": "8",
+      "role": "power_in"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

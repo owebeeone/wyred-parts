@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:1.25T-2PWT (Molex 532610271)",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:1.25T-2PWT (Molex 532610271)",
+      "source": "watchy"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:1.25T-2PWT (Molex 532610271)"
+}

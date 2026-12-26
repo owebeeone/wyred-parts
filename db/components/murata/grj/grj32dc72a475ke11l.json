@@ -1,0 +1,56 @@
+{
+  "description": "4.7uF 1210 chip capacitor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb C19",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C19",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C19, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch C19, symbol Project:C",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/c_1210_3225",
+  "kind": "ceramic_capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 4.7e-06
+    },
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 100.0
+    }
+  ],
+  "maker": "murata",
+  "mpn": "GRJ32DC72A475KE11L",
+  "package": "1210",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

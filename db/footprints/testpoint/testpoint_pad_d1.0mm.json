@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "TestPoint.pretty/TestPoint_Pad_D1.0mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "TestPoint.pretty/TestPoint_Pad_D1.0mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "TestPoint:TestPoint_Pad_D1.0mm"
+}

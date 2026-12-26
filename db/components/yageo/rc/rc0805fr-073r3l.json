@@ -1,0 +1,50 @@
+{
+  "description": "3.3ohm 0805 chip resistor; ratings not stated by the board",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb R1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv R1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv R1, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch R1, symbol Project:R",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/r_0805_2012",
+  "kind": "resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 3.3
+    }
+  ],
+  "maker": "yageo",
+  "mpn": "RC0805FR-073R3L",
+  "package": "0805",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

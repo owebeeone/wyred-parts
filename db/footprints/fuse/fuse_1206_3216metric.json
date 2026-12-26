@@ -1,0 +1,34 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Fuse.pretty/Fuse_1206_3216Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Fuse:Fuse_1206_3216Metric; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Fuse.pretty/Fuse_1206_3216Metric.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "end": 0.5,
+      "height": 0.55,
+      "length": 3.2,
+      "width": 1.6
+    },
+    "shape": "wyred_parts.shapes:ChipFuse"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Fuse:Fuse_1206_3216Metric"
+}

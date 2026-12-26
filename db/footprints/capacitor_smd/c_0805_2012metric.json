@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Capacitor_SMD:C_0805_2012Metric"
+}

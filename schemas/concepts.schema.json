@@ -1,0 +1,25 @@
+{
+  "$id": "https://wyred.dev/parts/v0/concepts.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": {
+    "additionalProperties": false,
+    "properties": {
+      "name": {
+        "$ref": "common.defs.json#/$defs/text"
+      },
+      "parents": {
+        "items": {
+          "$ref": "common.defs.json#/$defs/kind"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "name",
+      "parents"
+    ],
+    "type": "object"
+  },
+  "title": "What kinds of part exist: each concept names its broader concepts",
+  "type": "object"
+}

@@ -1,0 +1,45 @@
+{
+  "description": "10 k NTC thermistor, through-hole",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb RT1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv RT1, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch RT1, symbol Device:Thermistor_NTC",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "capacitor_tht/c_disc_d3.8mm_w2.6mm_p2.50mm",
+  "kind": "thermistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 10000.0
+    }
+  ],
+  "package": "disc-3.8mm",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "10k"
+}

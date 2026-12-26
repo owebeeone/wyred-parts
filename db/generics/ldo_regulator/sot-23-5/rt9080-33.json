@@ -1,0 +1,60 @@
+{
+  "description": "RT9080 3.3 V low-dropout regulator; full order number and current rating not recorded",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U2",
+      "source": "watchy"
+    },
+    "limits": {
+      "ref": "U2 value: 33 means 3.3 V",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U2, symbol Regulator_Linear:AP2112K-3.3",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23-5",
+  "kind": "ldo_regulator",
+  "limits": [
+    {
+      "name": "output_voltage",
+      "type": "nominal",
+      "unit": "V",
+      "value": 3.3
+    }
+  ],
+  "package": "SOT-23-5",
+  "pins": [
+    {
+      "name": "VIN",
+      "number": "1",
+      "role": "power_in"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "EN",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "NC",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "VOUT",
+      "number": "5",
+      "role": "power_out"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "rt9080-33"
+}

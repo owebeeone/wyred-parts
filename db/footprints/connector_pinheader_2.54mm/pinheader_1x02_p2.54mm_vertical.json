@@ -1,0 +1,35 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "above": 8.54,
+      "below": 3.0,
+      "pin": 0.64,
+      "pins": 2,
+      "pitch": 2.54
+    },
+    "shape": "wyred_parts.shapes:PinHeader"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+}

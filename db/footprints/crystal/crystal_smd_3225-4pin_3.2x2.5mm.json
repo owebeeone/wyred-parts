@@ -1,0 +1,36 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Crystal.pretty/Crystal_SMD_3225-4Pin_3.2x2.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Crystal.pretty/Crystal_SMD_3225-4Pin_3.2x2.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "base": 0.4,
+      "height": 0.64,
+      "size_x": 3.2,
+      "size_y": 2.5
+    },
+    "shape": "wyred_parts.shapes:SmdCan"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+}

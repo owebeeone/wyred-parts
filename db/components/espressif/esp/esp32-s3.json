@@ -1,0 +1,313 @@
+{
+  "description": "Wi-Fi and Bluetooth microcontroller",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U4",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch U4, value ESP32-S3; maker inferred from the part number",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U4, symbol Espressif:ESP32-S3",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_dfn_qfn/qfn-56-1ep_7x7mm_p0.4mm_ep5.6x5.6mm",
+  "kind": "microcontroller",
+  "maker": "espressif",
+  "mpn": "ESP32-S3",
+  "package": "QFN-56",
+  "pins": [
+    {
+      "name": "LNA_IN/RF",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "VDD3P3",
+      "number": "2",
+      "role": "power_in"
+    },
+    {
+      "name": "VDD3P3",
+      "number": "3",
+      "role": "power_in"
+    },
+    {
+      "name": "CHIP_PU/RESET",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO0/BOOT",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO1/ADC1_CH0",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO2/ADC1_CH1",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO3/ADC1_CH2",
+      "number": "8",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO4/ADC1_CH3",
+      "number": "9",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO5/ADC1_CH4",
+      "number": "10",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO6/ADC1_CH5",
+      "number": "11",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO7/ADC1_CH6",
+      "number": "12",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO8/ADC1_CH7",
+      "number": "13",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO9/ADC1_CH8",
+      "number": "14",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO10/ADC1_CH9",
+      "number": "15",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO11/ADC2_CH0",
+      "number": "16",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO12/ADC2_CH1",
+      "number": "17",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO13/ADC2_CH2",
+      "number": "18",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO14/ADC2_CH3",
+      "number": "19",
+      "role": "signal"
+    },
+    {
+      "name": "VDD3P3_RTC",
+      "number": "20",
+      "role": "power_in"
+    },
+    {
+      "name": "GPIO15/ADC2_CH4/XTAL_32K_P",
+      "number": "21",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO16/ADC2_CH5/XTAL_32K_N",
+      "number": "22",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO17/ADC2_CH6/DAC_2",
+      "number": "23",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO18/ADC2_CH7/DAC_1",
+      "number": "24",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO19/USB_D-/ADC2_CH8",
+      "number": "25",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO20/USB_D+/ADC2_CH9",
+      "number": "26",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO21",
+      "number": "27",
+      "role": "signal"
+    },
+    {
+      "name": "SPI_CS1/GPIO26",
+      "number": "28",
+      "role": "signal"
+    },
+    {
+      "name": "VDD_SPI",
+      "number": "29",
+      "role": "power_out"
+    },
+    {
+      "name": "SPIHD/GPIO27",
+      "number": "30",
+      "role": "signal"
+    },
+    {
+      "name": "SPIWP/GPIO28",
+      "number": "31",
+      "role": "signal"
+    },
+    {
+      "name": "SPICS0/GPIO29",
+      "number": "32",
+      "role": "signal"
+    },
+    {
+      "name": "SPICLK/GPIO30",
+      "number": "33",
+      "role": "signal"
+    },
+    {
+      "name": "SPIQ/GPIO31",
+      "number": "34",
+      "role": "signal"
+    },
+    {
+      "name": "SPID/GPIO32",
+      "number": "35",
+      "role": "signal"
+    },
+    {
+      "name": "SPICLK_N/GPIO48",
+      "number": "36",
+      "role": "signal"
+    },
+    {
+      "name": "SPICLK_P/GPIO47",
+      "number": "37",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO33",
+      "number": "38",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO34",
+      "number": "39",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO35",
+      "number": "40",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO36",
+      "number": "41",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO37",
+      "number": "42",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO38",
+      "number": "43",
+      "role": "signal"
+    },
+    {
+      "name": "MTCK/JTAG/GPIO39",
+      "number": "44",
+      "role": "signal"
+    },
+    {
+      "name": "MTDO/JTAG/GPIO40",
+      "number": "45",
+      "role": "signal"
+    },
+    {
+      "name": "VDD3P3_CPU",
+      "number": "46",
+      "role": "power_in"
+    },
+    {
+      "name": "MTDI/JTAG/GPIO41",
+      "number": "47",
+      "role": "signal"
+    },
+    {
+      "name": "MTMS/JTAG/GPIO42",
+      "number": "48",
+      "role": "signal"
+    },
+    {
+      "name": "U0TXD/PROG/GPIO43",
+      "number": "49",
+      "role": "signal"
+    },
+    {
+      "name": "U0RXD/PROG/GPIO44",
+      "number": "50",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO45",
+      "number": "51",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO46",
+      "number": "52",
+      "role": "signal"
+    },
+    {
+      "name": "XTAL_N",
+      "number": "53",
+      "role": "signal"
+    },
+    {
+      "name": "XTAL_P",
+      "number": "54",
+      "role": "signal"
+    },
+    {
+      "name": "VDDA",
+      "number": "55",
+      "role": "power_in"
+    },
+    {
+      "name": "VDDA",
+      "number": "56",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "57",
+      "role": "ground"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

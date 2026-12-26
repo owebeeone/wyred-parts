@@ -1,0 +1,41 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Diodes_SMD:D_SOD-123",
+      "source": "watchy"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Diodes_SMD:D_SOD-123; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Diodes_SMD:D_SOD-123",
+      "source": "watchy"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 2.76,
+      "body_y": 1.6,
+      "height": 1.26,
+      "lead": 0.65,
+      "left": [
+        0
+      ],
+      "right": [
+        0
+      ],
+      "span_x": 3.8
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Diodes_SMD:D_SOD-123"
+}

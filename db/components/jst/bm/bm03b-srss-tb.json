@@ -1,0 +1,58 @@
+{
+  "description": "JST SH 3-way vertical connector",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb J6",
+      "source": "easyduino"
+    },
+    "identity": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J6, value Conn_01x03_MountingPin; maker and number read from the footprint name",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J6, symbol Connector_Generic_MountingPin:Conn_01x03_MountingPin",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv J6",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "connector_jst/jst_sh_bm03b-srss-tb_1x03-1mp_p1.00mm_vertical",
+  "kind": "wire_to_board_connector",
+  "maker": "jst",
+  "mpn": "BM03B-SRSS-TB",
+  "package": "1.0mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "MountPin",
+      "number": "MP",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C160389",
+      "supplier": "lcsc"
+    }
+  ]
+}

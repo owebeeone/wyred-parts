@@ -1,0 +1,34 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "LED_SMD.pretty/LED_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for LED_SMD:LED_0402_1005Metric; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "LED_SMD.pretty/LED_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "end": 0.2,
+      "height": 0.5,
+      "length": 1,
+      "width": 0.5
+    },
+    "shape": "wyred_parts.shapes:ChipLed"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LED_SMD:LED_0402_1005Metric"
+}

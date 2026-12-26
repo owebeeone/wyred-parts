@@ -1,0 +1,38 @@
+{
+  "description": "2-way 1.25 mm battery connector",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb J1",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch J1, value Battery; maker and number read from the footprint name",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch J1, symbol Connector_Generic:Conn_01x02",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/1.25t-2pwt-molex-532610271",
+  "kind": "wire_to_board_connector",
+  "maker": "molex",
+  "mpn": "532610271",
+  "package": "1.25mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

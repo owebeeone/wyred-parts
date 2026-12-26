@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint rp2040_lib:TestPoint_pad",
+      "source": "easyduino"
+    },
+    "pads": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint rp2040_lib:TestPoint_pad",
+      "source": "easyduino"
+    }
+  },
+  "pads": [
+    "1"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "rp2040_lib:TestPoint_pad"
+}

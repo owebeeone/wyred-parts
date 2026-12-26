@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:sqfmi_duck",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:sqfmi_duck",
+      "source": "watchy"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:sqfmi_duck"
+}

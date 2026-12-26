@@ -1,0 +1,22 @@
+{
+  "description": "1.54 inch e-paper display, plugs into J3; model not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb REF**",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch REF**, symbol none",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/154_epaper_display",
+  "kind": "epaper_display",
+  "package": "1.54in",
+  "pins": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "unspecified"
+}

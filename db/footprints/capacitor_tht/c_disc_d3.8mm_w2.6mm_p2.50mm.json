@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Capacitor_THT.pretty/C_Disc_D3.8mm_W2.6mm_P2.50mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Capacitor_THT.pretty/C_Disc_D3.8mm_W2.6mm_P2.50mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Capacitor_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm"
+}

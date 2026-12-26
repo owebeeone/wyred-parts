@@ -1,0 +1,354 @@
+{
+  "board": "watchy",
+  "parts": {
+    "AE1": {
+      "footprint": "watchy/swra117d",
+      "part": null,
+      "why": "antenna drawn in the board copper"
+    },
+    "C1": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/10uf"
+    },
+    "C10": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/10uf"
+    },
+    "C11": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C12": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C13": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C14": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C15": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C16": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/22pf"
+    },
+    "C17": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/18pf"
+    },
+    "C18": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/18pf"
+    },
+    "C19": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/22pf"
+    },
+    "C2": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C20": {
+      "footprint": "capacitor_smd/c_0603_1608metric",
+      "part": "generic/capacitor/0603/4.7uf-50v"
+    },
+    "C21": {
+      "footprint": "capacitor_smd/c_0603_1608metric",
+      "part": "generic/capacitor/0603/4.7uf-50v"
+    },
+    "C22": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C23": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C24": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C25": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C26": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C27": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C28": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C29": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf-50v"
+    },
+    "C3": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C4": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C5": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C6": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C7": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": null,
+      "undecided": "the board itself says TBD, so no value is known"
+    },
+    "C9": {
+      "footprint": "watchy/c_0402_1005metric",
+      "part": null,
+      "undecided": "the board itself says TBD, so no value is known"
+    },
+    "D1": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "generic/schottky_diode/sod-123/mbr0530"
+    },
+    "D2": {
+      "footprint": "diode_smd/d_sod-123f",
+      "part": "generic/rectifier_diode/sod-123f/1n4001"
+    },
+    "D3": {
+      "footprint": "diodes_smd/d_sod-123",
+      "part": "generic/schottky_diode/sod-123/mbr0530"
+    },
+    "D4": {
+      "footprint": "diodes_smd/d_sod-123",
+      "part": "generic/schottky_diode/sod-123/mbr0530"
+    },
+    "D5": {
+      "footprint": "diodes_smd/d_sod-123",
+      "part": "generic/schottky_diode/sod-123/mbr0530"
+    },
+    "G***": {
+      "footprint": "watchy/sqfmi_duck",
+      "part": null,
+      "why": "board artwork"
+    },
+    "J1": {
+      "footprint": "watchy/1.25t-2pwt-molex-532610271",
+      "part": "molex/532610271"
+    },
+    "J2": {
+      "footprint": "watchy/usb_micro-b",
+      "part": "generic/usb_micro_b_receptacle/smd/usb-micro-b"
+    },
+    "J3": {
+      "footprint": "watchy/24_pins_0.5mm_pitch_zif_connector_up",
+      "part": "generic/fpc_connector/0.5mm/24-way"
+    },
+    "L1": {
+      "footprint": "watchy/l_0402_1005metric",
+      "part": null,
+      "undecided": "the board itself says TBD, so no value is known"
+    },
+    "L2": {
+      "footprint": "inductor_smd/l_taiyo-yuden_nr-40xx",
+      "part": "generic/power_inductor/nr-40xx/47uh-0.5a"
+    },
+    "M1": {
+      "footprint": "watchy/motor_header",
+      "part": "generic/vibration_motor/wired/unspecified"
+    },
+    "Q1": {
+      "footprint": "package_to_sot_smd/sot-23",
+      "part": "jscj/cj2301"
+    },
+    "Q2": {
+      "footprint": "package_to_sot_smd/sot-23",
+      "part": "generic/npn_transistor/sot-23/s8050"
+    },
+    "Q3": {
+      "footprint": "package_to_sot_smd/sot-23",
+      "part": "aos/ao3400a"
+    },
+    "R1": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/10k"
+    },
+    "R10": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R11": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R12": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": null,
+      "undecided": "the board itself says TBD, so no value is known"
+    },
+    "R13": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R14": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/51k"
+    },
+    "R15": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R16": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/1meg"
+    },
+    "R17": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/2.2ohm"
+    },
+    "R18": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/10k"
+    },
+    "R19": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R2": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R20": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/10k"
+    },
+    "R3": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/10k"
+    },
+    "R4": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R5": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/51k"
+    },
+    "R6": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R7": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R8": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/100k"
+    },
+    "R9": {
+      "footprint": "watchy/r_0402_1005metric",
+      "part": "generic/resistor/0402/360k"
+    },
+    "REF**": {
+      "footprint": "watchy/154_epaper_display",
+      "part": "generic/epaper_display/1.54in/unspecified"
+    },
+    "SW1": {
+      "footprint": "watchy/evqpuc",
+      "part": "generic/tactile_switch/evqpu/evqpuc"
+    },
+    "SW2": {
+      "footprint": "watchy/evqpuc",
+      "part": "generic/tactile_switch/evqpu/evqpuc"
+    },
+    "SW3": {
+      "footprint": "watchy/evqpuc",
+      "part": "generic/tactile_switch/evqpu/evqpuc"
+    },
+    "SW4": {
+      "footprint": "watchy/evqpuc",
+      "part": "generic/tactile_switch/evqpu/evqpuc"
+    },
+    "TP1": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP2": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP3": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP4": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP5": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP6": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP7": {
+      "footprint": "testpoint/testpoint_pad_d1.0mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "U1": {
+      "footprint": "watchy/sr2haru",
+      "part": "generic/reset_controller/6-pad/sr2haru"
+    },
+    "U2": {
+      "footprint": "package_to_sot_smd/sot-23-5",
+      "part": "generic/ldo_regulator/sot-23-5/rt9080-33"
+    },
+    "U3": {
+      "footprint": "to_sot_packages_smd/sot-23-5",
+      "part": "generic/battery_charger/sot-23-5/tp4054"
+    },
+    "U4": {
+      "footprint": "package_dfn_qfn/qfn-56-1ep_7x7mm_p0.4mm_ep5.6x5.6mm",
+      "part": "espressif/esp32-s3"
+    },
+    "U5": {
+      "footprint": "package_to_sot_smd/sot-666",
+      "part": "st/usblc6-2p6"
+    },
+    "U6": {
+      "footprint": "package_lga/lga-12_2x2mm_p0.5mm",
+      "part": "bosch/bma423"
+    },
+    "Y1": {
+      "footprint": "crystal/crystal_smd_2012-2pin_2.0x1.2mm",
+      "part": "generic/crystal/2012-2/32.768khz"
+    },
+    "Y2": {
+      "footprint": "crystal/crystal_smd_2520-4pin_2.5x2.0mm",
+      "part": "generic/crystal/2520-4/40mhz"
+    }
+  }
+}

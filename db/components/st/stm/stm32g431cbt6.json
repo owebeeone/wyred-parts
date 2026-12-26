@@ -1,0 +1,286 @@
+{
+  "description": "Cortex-M4 microcontroller, 128 KB flash",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "parts list U2, description",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U2, symbol LibreSolar:STM32G431CBTx",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "package_qfp/lqfp-48_7x7mm_p0.5mm",
+  "kind": "microcontroller",
+  "limits": [
+    {
+      "name": "input_voltage_min",
+      "type": "operating_min",
+      "unit": "V",
+      "value": 1.71
+    },
+    {
+      "name": "input_voltage_max",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 3.6
+    }
+  ],
+  "maker": "st",
+  "mpn": "STM32G431CBT6",
+  "package": "LQFP-48",
+  "pins": [
+    {
+      "name": "VBAT",
+      "number": "1",
+      "role": "power_in"
+    },
+    {
+      "name": "PA2",
+      "number": "10",
+      "role": "signal"
+    },
+    {
+      "name": "PA3",
+      "number": "11",
+      "role": "signal"
+    },
+    {
+      "name": "PA4",
+      "number": "12",
+      "role": "signal"
+    },
+    {
+      "name": "PA5",
+      "number": "13",
+      "role": "signal"
+    },
+    {
+      "name": "PA6",
+      "number": "14",
+      "role": "signal"
+    },
+    {
+      "name": "PA7",
+      "number": "15",
+      "role": "signal"
+    },
+    {
+      "name": "PB0",
+      "number": "16",
+      "role": "signal"
+    },
+    {
+      "name": "PB1",
+      "number": "17",
+      "role": "signal"
+    },
+    {
+      "name": "PB2",
+      "number": "18",
+      "role": "signal"
+    },
+    {
+      "name": "VSSA",
+      "number": "19",
+      "role": "power_in"
+    },
+    {
+      "name": "PC13",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "VREF+",
+      "number": "20",
+      "role": "power_in"
+    },
+    {
+      "name": "VDDA",
+      "number": "21",
+      "role": "power_in"
+    },
+    {
+      "name": "PB10",
+      "number": "22",
+      "role": "signal"
+    },
+    {
+      "name": "VSS",
+      "number": "23",
+      "role": "ground"
+    },
+    {
+      "name": "VDD",
+      "number": "24",
+      "role": "power_in"
+    },
+    {
+      "name": "PB11",
+      "number": "25",
+      "role": "signal"
+    },
+    {
+      "name": "PB12",
+      "number": "26",
+      "role": "signal"
+    },
+    {
+      "name": "PB13",
+      "number": "27",
+      "role": "signal"
+    },
+    {
+      "name": "PB14",
+      "number": "28",
+      "role": "signal"
+    },
+    {
+      "name": "PB15",
+      "number": "29",
+      "role": "signal"
+    },
+    {
+      "name": "PC14-OSC32_IN",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "PA8",
+      "number": "30",
+      "role": "signal"
+    },
+    {
+      "name": "PA9",
+      "number": "31",
+      "role": "signal"
+    },
+    {
+      "name": "PA10",
+      "number": "32",
+      "role": "signal"
+    },
+    {
+      "name": "PA11",
+      "number": "33",
+      "role": "signal"
+    },
+    {
+      "name": "PA12",
+      "number": "34",
+      "role": "signal"
+    },
+    {
+      "name": "VSS",
+      "number": "35",
+      "role": "ground"
+    },
+    {
+      "name": "VDD",
+      "number": "36",
+      "role": "power_in"
+    },
+    {
+      "name": "PA13",
+      "number": "37",
+      "role": "signal"
+    },
+    {
+      "name": "PA14",
+      "number": "38",
+      "role": "signal"
+    },
+    {
+      "name": "PA15",
+      "number": "39",
+      "role": "signal"
+    },
+    {
+      "name": "PC15-OSC32_OUT",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "PB3",
+      "number": "40",
+      "role": "signal"
+    },
+    {
+      "name": "PB4",
+      "number": "41",
+      "role": "signal"
+    },
+    {
+      "name": "PB5",
+      "number": "42",
+      "role": "signal"
+    },
+    {
+      "name": "PB6",
+      "number": "43",
+      "role": "signal"
+    },
+    {
+      "name": "PB7",
+      "number": "44",
+      "role": "signal"
+    },
+    {
+      "name": "PB8-BOOT0",
+      "number": "45",
+      "role": "signal"
+    },
+    {
+      "name": "PB9",
+      "number": "46",
+      "role": "signal"
+    },
+    {
+      "name": "VSS",
+      "number": "47",
+      "role": "ground"
+    },
+    {
+      "name": "VDD",
+      "number": "48",
+      "role": "power_in"
+    },
+    {
+      "name": "PF0-OSC_IN",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "PF1-OSC_OUT",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "NRST",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "PA0",
+      "number": "8",
+      "role": "signal"
+    },
+    {
+      "name": "PA1",
+      "number": "9",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

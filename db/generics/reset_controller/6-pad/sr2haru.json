@@ -1,0 +1,53 @@
+{
+  "description": "Push-button reset controller; maker not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U1",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U1, symbol Watchy:SR2HARU",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/sr2haru",
+  "kind": "reset_controller",
+  "package": "6-pad",
+  "pins": [
+    {
+      "name": "VSS",
+      "number": "1",
+      "role": "ground"
+    },
+    {
+      "name": "~{SR1}",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "~{RST}",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "NC",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "~{SR0}",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "VCC",
+      "number": "6",
+      "role": "power_in"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "sr2haru"
+}

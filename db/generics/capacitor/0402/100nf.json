@@ -1,0 +1,55 @@
+{
+  "description": "100nF 0402 chip capacitor; ratings not stated by the board",
+  "evidence": {
+    "footprint": {
+      "ref": "Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv C1, value and remarks",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch C1, symbol Device:C",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv C1",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "capacitor_smd/c_0402_1005metric",
+  "kind": "capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 1e-07
+    }
+  ],
+  "package": "0402",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C1525",
+      "supplier": "lcsc"
+    }
+  ],
+  "value": "100nF"
+}

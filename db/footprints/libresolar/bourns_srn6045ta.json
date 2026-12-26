@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Bourns_SRN6045TA",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Bourns_SRN6045TA",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:Bourns_SRN6045TA"
+}

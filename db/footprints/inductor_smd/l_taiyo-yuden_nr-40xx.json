@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Inductor_SMD.pretty/L_Taiyo-Yuden_NR-40xx.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Inductor_SMD.pretty/L_Taiyo-Yuden_NR-40xx.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Inductor_SMD:L_Taiyo-Yuden_NR-40xx"
+}

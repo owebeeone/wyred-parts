@@ -1,0 +1,18 @@
+{
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.91, -0.46], [-0.91, 0.46]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.91, 0.46], [0.91, 0.46]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.91, -0.46], [-0.91, -0.46]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.91, 0.46], [0.91, -0.46]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -1.16], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [0.25, 0.25], "text": "{reference}", "upright": true, "width": 0.04},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.5, -0.25], [-0.5, 0.25]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.5, 0.25], [0.5, 0.25]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.5, -0.25], [-0.5, -0.25]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.5, 0.25], [0.5, -0.25]], "width": 0.1}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-0.48, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "roundrect", "size": [0.56, 0.62]},
+    {"angle": 0.0, "at": [0.48, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "roundrect", "size": [0.56, 0.62]}
+  ]
+}

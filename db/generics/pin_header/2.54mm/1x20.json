@@ -1,0 +1,123 @@
+{
+  "description": "1x20 vertical through-hole pin header",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb J3",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J3, symbol Connector_Generic:Conn_01x20",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "connector_pinheader_2.54mm/pinheader_1x20_p2.54mm_vertical",
+  "kind": "pin_header",
+  "package": "2.54mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_4",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_5",
+      "number": "5",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_6",
+      "number": "6",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_7",
+      "number": "7",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_8",
+      "number": "8",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_9",
+      "number": "9",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_10",
+      "number": "10",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_11",
+      "number": "11",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_12",
+      "number": "12",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_13",
+      "number": "13",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_14",
+      "number": "14",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_15",
+      "number": "15",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_16",
+      "number": "16",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_17",
+      "number": "17",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_18",
+      "number": "18",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_19",
+      "number": "19",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_20",
+      "number": "20",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "1x20"
+}

@@ -1,0 +1,28 @@
+{
+  "differences": [
+    {"changes": ["size of 1, 2: [1.5, 1.35] here, [1.35, 1.35] there"], "ref": "revisions/v1.5/Watchy.pretty/Motor_Header.kicad_mod", "source": "watchy"}
+  ],
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.5, -3.5], [1.5, -3.5]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.5, 1.5], [-1.5, -3.5]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.5, -3.5], [1.5, 1.5]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.5, 1.5], [-1.5, 1.5]], "width": 0.05},
+    {"angle": -90.0, "at": [0.0, -1.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, -4.06], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.5, 1.0], [1.0, 1.0]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.0, -3.0], [-1.0, 0.5]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-1.0, 0.5], [-0.5, 1.0]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.0, -3.0], [-1.0, -3.0]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[1.0, 1.0], [1.0, -3.0]], "width": 0.1},
+    {"kind": "line", "layer": "front_print", "points": [[-1.06, -1.0], [-1.06, -3.06]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.06, -1.0], [1.06, -1.0]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.06, -3.06], [1.06, -3.06]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.06, 0.0], [-1.06, 1.06]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-1.06, 1.06], [0.0, 1.06]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[1.06, -1.0], [1.06, -3.06]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [1.5, 1.35]},
+    {"angle": 0.0, "at": [0.0, -2.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "oval", "size": [1.5, 1.35]}
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "description": "USB ESD protection",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb U5",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch U5, value USBLC6-2P6; maker inferred from the part number",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch U5, symbol Power_Protection:USBLC6-2P6",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-666",
+  "kind": "esd_protection",
+  "maker": "st",
+  "mpn": "USBLC6-2P6",
+  "package": "SOT-666",
+  "pins": [
+    {
+      "name": "I/O1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "I/O2",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "I/O2",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "VBUS",
+      "number": "5",
+      "role": "passive"
+    },
+    {
+      "name": "I/O1",
+      "number": "6",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

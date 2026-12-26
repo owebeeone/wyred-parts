@@ -1,0 +1,33 @@
+{
+  "description": "Side-push button of the EVQPU type; full number not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb SW1",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch SW1, symbol Switch:SW_SPST",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/evqpuc",
+  "kind": "tactile_switch",
+  "package": "EVQPU",
+  "pins": [
+    {
+      "name": "A",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "B",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "evqpuc"
+}

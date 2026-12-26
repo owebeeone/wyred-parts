@@ -1,0 +1,283 @@
+{
+  "board": "easyduino-rp2040",
+  "parts": {
+    "C1": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C10": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C11": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C12": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C13": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C14": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C15": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C16": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/27pf"
+    },
+    "C17": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/27pf"
+    },
+    "C2": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C3": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C4": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/1uf"
+    },
+    "C5": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C6": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C7": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C8": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "C9": {
+      "footprint": "capacitor_smd/c_0402_1005metric",
+      "part": "generic/capacitor/0402/100nf"
+    },
+    "D1": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "generic/schottky_diode/sod-123/lcsc-c8598"
+    },
+    "D2": {
+      "footprint": "led_smd/led_0402_1005metric",
+      "part": "generic/led/0402/lcsc-c434448"
+    },
+    "D3": {
+      "footprint": "led_smd/led_0402_1005metric",
+      "part": "generic/led/0402/lcsc-c434448"
+    },
+    "D4": {
+      "footprint": "led_smd/led_0402_1005metric",
+      "part": "generic/led/0402/lcsc-c434448"
+    },
+    "H1": {
+      "footprint": "mountinghole/mountinghole_2.2mm_m2",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "H2": {
+      "footprint": "mountinghole/mountinghole_2.2mm_m2",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "H3": {
+      "footprint": "mountinghole/mountinghole_2.2mm_m2",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "H4": {
+      "footprint": "mountinghole/mountinghole_2.2mm_m2",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "J1": {
+      "footprint": "connector_usb/usb_c_receptacle_g-switch_gt-usb-7010asv",
+      "part": "g-switch/gt-usb-7010asv"
+    },
+    "J3": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x20_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x20"
+    },
+    "J4": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x20_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x20"
+    },
+    "J5": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x03_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x03"
+    },
+    "J6": {
+      "footprint": "connector_jst/jst_sh_bm03b-srss-tb_1x03-1mp_p1.00mm_vertical",
+      "part": "jst/bm03b-srss-tb"
+    },
+    "R1": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/5.1k"
+    },
+    "R10": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R11": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R12": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R13": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R14": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R15": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R2": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/5.1k"
+    },
+    "R3": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/5.1k"
+    },
+    "R4": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/27ohm"
+    },
+    "R5": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/27ohm"
+    },
+    "R6": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/5.1k"
+    },
+    "R7": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/5.1k"
+    },
+    "R8": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "R9": {
+      "footprint": "resistor_smd/r_0402_1005metric",
+      "part": "generic/resistor/0402/1k"
+    },
+    "SW1": {
+      "footprint": "rp2040/alpsalpine_skrpace010",
+      "part": "alps-alpine/skrpace010"
+    },
+    "SW2": {
+      "footprint": "rp2040/alpsalpine_skrpace010",
+      "part": "alps-alpine/skrpace010"
+    },
+    "TP1": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP10": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP11": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP12": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP13": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP14": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP2": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP3": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP4": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP5": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP6": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP7": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP8": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP9": {
+      "footprint": "rp2040_lib/testpoint_pad",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "U1": {
+      "footprint": "package_to_sot_smd/sot-23-3",
+      "part": "torex/xc6206p332mr"
+    },
+    "U2": {
+      "footprint": "package_dfn_qfn/qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
+      "part": "raspberry-pi/rp2040"
+    },
+    "U3": {
+      "footprint": "rp2040/w25q16jvuxiq",
+      "part": "winbond/w25q16jvuxiq"
+    },
+    "Y1": {
+      "footprint": "crystal/crystal_smd_3225-4pin_3.2x2.5mm",
+      "part": "generic/crystal/3225-4/12mhz"
+    }
+  }
+}

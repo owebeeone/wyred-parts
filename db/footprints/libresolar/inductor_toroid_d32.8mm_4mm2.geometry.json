@@ -1,0 +1,14 @@
+{
+  "drawings": [
+    {"centre": [0.0, 0.0], "kind": "circle", "layer": "front_courtyard", "radius": 20.0, "width": 0.1},
+    {"align": ["centre", "top"], "angle": 0.0, "at": [0.0, 22.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.0, 17.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"centre": [0.0, 0.0], "kind": "circle", "layer": "front_fab", "radius": 19.0, "width": 0.1},
+    {"centre": [0.0, 0.0], "kind": "circle", "layer": "front_fab", "radius": 5.0, "width": 0.1},
+    {"align": ["centre", "bottom"], "angle": 105.0, "at": [-18.043004, 5.518155], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15}
+  ],
+  "pads": [
+    {"angle": 90.0, "at": [-17.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [3.8, 3.8]}, "kind": "through", "mask": ["front", "back"], "number": "1", "shape": "circle", "size": [6.8, 6.8]},
+    {"angle": 90.0, "at": [-4.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [3.8, 3.8]}, "kind": "through", "mask": ["front", "back"], "number": "2", "shape": "circle", "size": [6.8, 6.8]}
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "description": "Dual-core Cortex-M0+ microcontroller",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb U2",
+      "source": "easyduino"
+    },
+    "identity": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch U2, value RP2040; maker inferred from the part number",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch U2, symbol MCU_RaspberryPi:RP2040",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv U2",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "package_dfn_qfn/qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
+  "kind": "microcontroller",
+  "maker": "raspberry-pi",
+  "mpn": "RP2040",
+  "package": "QFN-56",
+  "pins": [
+    {
+      "name": "IOVDD",
+      "number": "1",
+      "role": "power_in"
+    },
+    {
+      "name": "GPIO0",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO1",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO2",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO3",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO4",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO5",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO6",
+      "number": "8",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO7",
+      "number": "9",
+      "role": "signal"
+    },
+    {
+      "name": "IOVDD",
+      "number": "10",
+      "role": "passive"
+    },
+    {
+      "name": "GPIO8",
+      "number": "11",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO9",
+      "number": "12",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO10",
+      "number": "13",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO11",
+      "number": "14",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO12",
+      "number": "15",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO13",
+      "number": "16",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO14",
+      "number": "17",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO15",
+      "number": "18",
+      "role": "signal"
+    },
+    {
+      "name": "TESTEN",
+      "number": "19",
+      "role": "signal"
+    },
+    {
+      "name": "XIN",
+      "number": "20",
+      "role": "signal"
+    },
+    {
+      "name": "XOUT",
+      "number": "21",
+      "role": "passive"
+    },
+    {
+      "name": "IOVDD",
+      "number": "22",
+      "role": "passive"
+    },
+    {
+      "name": "DVDD",
+      "number": "23",
+      "role": "power_in"
+    },
+    {
+      "name": "SWCLK",
+      "number": "24",
+      "role": "signal"
+    },
+    {
+      "name": "SWD",
+      "number": "25",
+      "role": "signal"
+    },
+    {
+      "name": "RUN",
+      "number": "26",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO16",
+      "number": "27",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO17",
+      "number": "28",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO18",
+      "number": "29",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO19",
+      "number": "30",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO20",
+      "number": "31",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO21",
+      "number": "32",
+      "role": "signal"
+    },
+    {
+      "name": "IOVDD",
+      "number": "33",
+      "role": "passive"
+    },
+    {
+      "name": "GPIO22",
+      "number": "34",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO23",
+      "number": "35",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO24",
+      "number": "36",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO25",
+      "number": "37",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO26_ADC0",
+      "number": "38",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO27_ADC1",
+      "number": "39",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO28_ADC2",
+      "number": "40",
+      "role": "signal"
+    },
+    {
+      "name": "GPIO29_ADC3",
+      "number": "41",
+      "role": "signal"
+    },
+    {
+      "name": "IOVDD",
+      "number": "42",
+      "role": "passive"
+    },
+    {
+      "name": "ADC_AVDD",
+      "number": "43",
+      "role": "power_in"
+    },
+    {
+      "name": "VREG_IN",
+      "number": "44",
+      "role": "power_in"
+    },
+    {
+      "name": "VREG_VOUT",
+      "number": "45",
+      "role": "power_out"
+    },
+    {
+      "name": "USB_DM",
+      "number": "46",
+      "role": "signal"
+    },
+    {
+      "name": "USB_DP",
+      "number": "47",
+      "role": "signal"
+    },
+    {
+      "name": "USB_VDD",
+      "number": "48",
+      "role": "power_in"
+    },
+    {
+      "name": "IOVDD",
+      "number": "49",
+      "role": "passive"
+    },
+    {
+      "name": "DVDD",
+      "number": "50",
+      "role": "passive"
+    },
+    {
+      "name": "QSPI_SD3",
+      "number": "51",
+      "role": "signal"
+    },
+    {
+      "name": "QSPI_SCLK",
+      "number": "52",
+      "role": "signal"
+    },
+    {
+      "name": "QSPI_SD0",
+      "number": "53",
+      "role": "signal"
+    },
+    {
+      "name": "QSPI_SD2",
+      "number": "54",
+      "role": "signal"
+    },
+    {
+      "name": "QSPI_SD1",
+      "number": "55",
+      "role": "signal"
+    },
+    {
+      "name": "QSPI_SS",
+      "number": "56",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "57",
+      "role": "ground"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C2040",
+      "supplier": "lcsc"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "alps-alpine": {
+    "name": "Alps Alpine"
+  },
+  "amphenol": {
+    "aliases": [
+      "Amphenol FCI"
+    ],
+    "name": "Amphenol"
+  },
+  "aos": {
+    "name": "Alpha & Omega Semiconductor"
+  },
+  "bel-fuse": {
+    "name": "Bel Fuse"
+  },
+  "bosch": {
+    "name": "Bosch Sensortec"
+  },
+  "bourns": {
+    "name": "Bourns"
+  },
+  "chemi-con": {
+    "aliases": [
+      "United Chemi-Con"
+    ],
+    "name": "Nippon Chemi-Con"
+  },
+  "diodes-inc": {
+    "aliases": [
+      "Diodes Inc."
+    ],
+    "name": "Diodes Incorporated"
+  },
+  "espressif": {
+    "name": "Espressif"
+  },
+  "g-switch": {
+    "name": "G-Switch"
+  },
+  "infineon": {
+    "name": "Infineon"
+  },
+  "jscj": {
+    "name": "JSCJ"
+  },
+  "jst": {
+    "name": "JST"
+  },
+  "keystone": {
+    "name": "Keystone"
+  },
+  "lite-on": {
+    "name": "Lite-On"
+  },
+  "littelfuse": {
+    "name": "Littelfuse"
+  },
+  "molex": {
+    "name": "Molex"
+  },
+  "murata": {
+    "name": "Murata"
+  },
+  "nexperia": {
+    "name": "Nexperia"
+  },
+  "onsemi": {
+    "aliases": [
+      "ON Semiconductor"
+    ],
+    "name": "onsemi"
+  },
+  "panasonic": {
+    "name": "Panasonic"
+  },
+  "phoenix-contact": {
+    "name": "Phoenix Contact"
+  },
+  "raspberry-pi": {
+    "name": "Raspberry Pi"
+  },
+  "st": {
+    "aliases": [
+      "ST Microelectronics"
+    ],
+    "name": "STMicroelectronics"
+  },
+  "taiyo-yuden": {
+    "aliases": [
+      "Tayo Yuden"
+    ],
+    "name": "Taiyo Yuden"
+  },
+  "tdk": {
+    "aliases": [
+      "EPCOS / TDK"
+    ],
+    "name": "TDK"
+  },
+  "ti": {
+    "name": "Texas Instruments"
+  },
+  "torex": {
+    "name": "Torex Semiconductor"
+  },
+  "winbond": {
+    "name": "Winbond"
+  },
+  "yageo": {
+    "name": "Yageo"
+  }
+}

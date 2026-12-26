@@ -1,0 +1,138 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_QFP.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Package_QFP:LQFP-48_7x7mm_P0.5mm; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Package_QFP.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 7,
+      "body_y": 7,
+      "bottom": [
+        2.75,
+        2.25,
+        1.75,
+        1.25,
+        0.75,
+        0.25,
+        -0.25,
+        -0.75,
+        -1.25,
+        -1.75,
+        -2.25,
+        -2.75
+      ],
+      "height": 1.5,
+      "lead": 0.22,
+      "left": [
+        2.75,
+        2.25,
+        1.75,
+        1.25,
+        0.75,
+        0.25,
+        -0.25,
+        -0.75,
+        -1.25,
+        -1.75,
+        -2.25,
+        -2.75
+      ],
+      "right": [
+        2.75,
+        2.25,
+        1.75,
+        1.25,
+        0.75,
+        0.25,
+        -0.25,
+        -0.75,
+        -1.25,
+        -1.75,
+        -2.25,
+        -2.75
+      ],
+      "span_x": 9,
+      "span_y": 9,
+      "top": [
+        2.75,
+        2.25,
+        1.75,
+        1.25,
+        0.75,
+        0.25,
+        -0.25,
+        -0.75,
+        -1.25,
+        -1.75,
+        -2.25,
+        -2.75
+      ]
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+}

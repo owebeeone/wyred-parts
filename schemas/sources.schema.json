@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wyred.dev/parts/v0/sources.schema.json",
+  "title": "Where facts came from",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "licence",
+      "revision",
+      "title",
+      "url"
+    ],
+    "properties": {
+      "title": {
+        "$ref": "common.defs.json#/$defs/text"
+      },
+      "url": {
+        "$ref": "common.defs.json#/$defs/text"
+      },
+      "revision": {
+        "$ref": "common.defs.json#/$defs/text"
+      },
+      "licence": {
+        "$ref": "common.defs.json#/$defs/text"
+      }
+    }
+  }
+}

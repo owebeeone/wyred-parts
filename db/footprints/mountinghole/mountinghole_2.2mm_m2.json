@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "MountingHole.pretty/MountingHole_2.2mm_M2.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "MountingHole.pretty/MountingHole_2.2mm_M2.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "MountingHole:MountingHole_2.2mm_M2"
+}

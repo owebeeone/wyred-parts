@@ -1,0 +1,19 @@
+{
+  "drawings": [
+    {"kind": "polygon", "layer": "front_courtyard", "points": [[-2.0, 1.2], [2.0, 1.2], [2.0, -1.2], [-2.0, -1.2]], "width": 0.12},
+    {"angle": 0.0, "at": [-0.025, 3.3], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "width": 0.15},
+    {"angle": 0.0, "at": [-0.025, 4.8], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "width": 0.15},
+    {"centre": [-2.0, 1.15], "filled": true, "kind": "circle", "layer": "front_print", "radius": 0.25, "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-1.3, 0.75], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [-1.3, 0.25], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [-1.3, -0.25], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "3", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [-1.3, -0.75], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "4", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [1.3, -0.75], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "5", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [1.3, -0.25], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "6", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [1.3, 0.25], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "7", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 0.0, "at": [1.3, 0.75], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "8", "paste": ["front"], "shape": "rect", "size": [0.8, 0.3]},
+    {"angle": 90.0, "at": [0.0, 0.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "9", "paste": ["front"], "shape": "rect", "size": [1.6, 0.25]}
+  ]
+}

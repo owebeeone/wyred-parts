@@ -1,0 +1,182 @@
+{
+  "decisions": [
+    {
+      "description": "Schottky diode known only by its LCSC code",
+      "generic": "lcsc-c8598",
+      "kind": "schottky_diode",
+      "package": "SOD-123",
+      "refs": [
+        "D1"
+      ],
+      "value": "D_Schottky"
+    },
+    {
+      "description": "LED known only by its LCSC code; colour not stated",
+      "generic": "lcsc-c434448",
+      "kind": "led",
+      "package": "0402",
+      "refs": [
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "value": "LED"
+    },
+    {
+      "not_a_part": "mounting hole",
+      "refs": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "value": "*"
+    },
+    {
+      "description": "USB-C receptacle, USB 2.0 pins only",
+      "identity": "maker and number read from the footprint name",
+      "kind": "usb_c_receptacle",
+      "maker": "G-Switch",
+      "mpn": "GT-USB-7010ASV",
+      "package": "SMD",
+      "refs": [
+        "J1"
+      ],
+      "value": "USB_C_Receptacle_USB2.0"
+    },
+    {
+      "description": "1x20 vertical through-hole pin header",
+      "generic": "1x20",
+      "kind": "pin_header",
+      "package": "2.54mm",
+      "refs": [
+        "J3",
+        "J4"
+      ],
+      "value": "Conn_01x20"
+    },
+    {
+      "description": "1x03 vertical through-hole pin header",
+      "generic": "1x03",
+      "kind": "pin_header",
+      "package": "2.54mm",
+      "refs": [
+        "J5"
+      ],
+      "value": "Conn_01x03"
+    },
+    {
+      "description": "JST SH 3-way vertical connector",
+      "identity": "maker and number read from the footprint name",
+      "kind": "wire_to_board_connector",
+      "maker": "JST",
+      "mpn": "BM03B-SRSS-TB",
+      "package": "1.0mm",
+      "refs": [
+        "J6"
+      ],
+      "value": "Conn_01x03_MountingPin"
+    },
+    {
+      "description": "Tactile push button",
+      "identity": "maker and number read from the footprint name",
+      "kind": "tactile_switch",
+      "maker": "Alps Alpine",
+      "mpn": "SKRPACE010",
+      "package": "SMD",
+      "refs": [
+        "SW1",
+        "SW2"
+      ],
+      "value": "SW_Push"
+    },
+    {
+      "not_a_part": "board artwork or test point, nothing is bought or placed",
+      "refs": [
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "TP6",
+        "TP7",
+        "TP8",
+        "TP9",
+        "TP10",
+        "TP11",
+        "TP12",
+        "TP13",
+        "TP14"
+      ],
+      "value": "*"
+    },
+    {
+      "description": "3.3 V low-dropout regulator; current rating not yet recorded",
+      "identity": "maker inferred from the part number",
+      "kind": "ldo_regulator",
+      "limits": [
+        {
+          "name": "output_voltage",
+          "type": "nominal",
+          "unit": "V",
+          "value": 3.3
+        }
+      ],
+      "limits_from": "U1 part number: 33 means 3.3 V",
+      "maker": "Torex Semiconductor",
+      "mpn": "XC6206P332MR",
+      "package": "SOT-23-3",
+      "refs": [
+        "U1"
+      ],
+      "value": "XC6206P332MR"
+    },
+    {
+      "description": "Dual-core Cortex-M0+ microcontroller",
+      "identity": "maker inferred from the part number",
+      "kind": "microcontroller",
+      "maker": "Raspberry Pi",
+      "mpn": "RP2040",
+      "package": "QFN-56",
+      "refs": [
+        "U2"
+      ],
+      "value": "RP2040"
+    },
+    {
+      "description": "16 Mbit quad-SPI NOR flash",
+      "identity": "maker inferred from the part number",
+      "kind": "nor_flash",
+      "maker": "Winbond",
+      "mpn": "W25Q16JVUXIQ",
+      "package": "USON-8",
+      "refs": [
+        "U3"
+      ],
+      "value": "W25Q16JVUXIQ"
+    },
+    {
+      "description": "12 MHz crystal; load capacitance not stated",
+      "generic": "12MHz",
+      "kind": "crystal",
+      "limits": [
+        {
+          "name": "frequency",
+          "type": "nominal",
+          "unit": "Hz",
+          "value": 12000000.0
+        }
+      ],
+      "package": "3225-4",
+      "refs": [
+        "Y1"
+      ],
+      "value": "12MHz"
+    }
+  ],
+  "name": "easyduino-rp2040",
+  "parts_list": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv",
+  "pcb": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb",
+  "schematic": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch",
+  "source": "easyduino"
+}

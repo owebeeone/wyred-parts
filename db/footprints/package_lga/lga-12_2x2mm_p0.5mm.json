@@ -1,0 +1,31 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_LGA.pretty/LGA-12_2x2mm_P0.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Package_LGA.pretty/LGA-12_2x2mm_P0.5mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_LGA:LGA-12_2x2mm_P0.5mm"
+}

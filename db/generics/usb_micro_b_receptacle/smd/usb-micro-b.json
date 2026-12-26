@@ -1,0 +1,54 @@
+{
+  "description": "Micro-USB B receptacle; maker not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb J2",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch J2, symbol Connector:USB_OTG",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/usb_micro-b",
+  "kind": "usb_micro_b_receptacle",
+  "package": "SMD",
+  "pins": [
+    {
+      "name": "VBUS",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "D-",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "D+",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "ID",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "GND",
+      "number": "5",
+      "role": "ground"
+    },
+    {
+      "name": "Shield",
+      "no_pad": "the shield tabs on this footprint have no number",
+      "number": "6",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "usb-micro-b"
+}

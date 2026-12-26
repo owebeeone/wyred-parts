@@ -1,0 +1,38 @@
+{
+  "easyduino": {
+    "licence": "CERN-OHL-P-2.0",
+    "revision": "53b14b66d64f25c55f88971c1c1b51656126bd30",
+    "title": "Easyduino open devboards",
+    "url": "https://github.com/Hanqaqa/Easyduino"
+  },
+  "kicad-3dmodels": {
+    "licence": "CC-BY-SA-4.0 with KiCad libraries exception",
+    "revision": "as installed with KiCad 10.0.4",
+    "title": "KiCad 3D model library",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D"
+  },
+  "kicad-footprints": {
+    "licence": "CC-BY-SA-4.0 with KiCad libraries exception",
+    "revision": "cb8299c2ba2baed8d76a9207b76e4884bcfc24e6",
+    "title": "KiCad footprint library 10.0.4",
+    "url": "https://gitlab.com/kicad/libraries/kicad-footprints"
+  },
+  "kicad-symbols": {
+    "licence": "CC-BY-SA-4.0 with KiCad libraries exception",
+    "revision": "dcd4e9e491eee9b8835b843d8ac92e8c2a7e10f8",
+    "title": "KiCad symbol library 10.0.4",
+    "url": "https://gitlab.com/kicad/libraries/kicad-symbols"
+  },
+  "libre-solar-mppt-2420-hc": {
+    "licence": "CERN-OHL-W-2.0",
+    "revision": "b1c11fee826d40b0465eae3dd58a15a336be2d7c",
+    "title": "Libre Solar MPPT 2420 HC",
+    "url": "https://github.com/LibreSolar/mppt-2420-hc"
+  },
+  "watchy": {
+    "licence": "MIT",
+    "revision": "5f147972aa2148d4971f3c41fc3ce39ff8c48131",
+    "title": "Watchy hardware, v3.0",
+    "url": "https://github.com/sqfmi/watchy-hardware"
+  }
+}

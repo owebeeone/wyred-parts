@@ -1,0 +1,51 @@
+{
+  "description": "100nF 0805 chip capacitor",
+  "evidence": {
+    "footprint": {
+      "ref": "Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C4, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch C4, symbol Project:C",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "capacitor_smd/c_0805_2012metric",
+  "kind": "ceramic_capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 1e-07
+    },
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 100.0
+    }
+  ],
+  "package": "0805",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "100nF 100V X7S"
+}

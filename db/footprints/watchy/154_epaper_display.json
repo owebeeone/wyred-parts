@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:154_Epaper_Display",
+      "source": "watchy"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint Watchy:154_Epaper_Display",
+      "source": "watchy"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Watchy:154_Epaper_Display"
+}

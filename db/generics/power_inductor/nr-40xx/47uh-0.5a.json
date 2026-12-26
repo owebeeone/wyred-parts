@@ -1,0 +1,51 @@
+{
+  "description": "47 uH 0.5 A power inductor; maker not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb L2",
+      "source": "watchy"
+    },
+    "limits": {
+      "ref": "WatchyBOM.csv L2, value and remarks",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch L2, symbol Device:L",
+      "source": "watchy"
+    }
+  },
+  "footprint": "inductor_smd/l_taiyo-yuden_nr-40xx",
+  "kind": "power_inductor",
+  "limits": [
+    {
+      "name": "inductance",
+      "type": "nominal",
+      "unit": "H",
+      "value": 4.7e-05
+    },
+    {
+      "name": "current_rating",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 0.5
+    }
+  ],
+  "package": "NR-40xx",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "47uH 0.5A"
+}

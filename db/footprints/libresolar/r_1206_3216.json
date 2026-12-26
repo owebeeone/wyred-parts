@@ -1,0 +1,34 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:R_1206_3216",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for LibreSolar:R_1206_3216; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:R_1206_3216",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "model": {
+    "args": {
+      "end": 0.5,
+      "height": 0.55,
+      "length": 3.2,
+      "width": 1.6
+    },
+    "shape": "wyred_parts.shapes:ChipResistor"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:R_1206_3216"
+}

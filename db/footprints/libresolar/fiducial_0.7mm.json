@@ -1,0 +1,20 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Fiducial_0.7mm",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Fiducial_0.7mm",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [
+    "~"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:Fiducial_0.7mm"
+}

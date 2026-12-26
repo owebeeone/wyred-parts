@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Resistor_SMD:R_1206_3216Metric"
+}

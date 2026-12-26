@@ -1,0 +1,58 @@
+{
+  "description": "Bidirectional current-sense amplifier",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U3",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U3",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U3, symbol LibreSolar:INA186",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-363_sc-70-6",
+  "kind": "current_sense_amplifier",
+  "maker": "ti",
+  "mpn": "INA186A1IDCKR",
+  "package": "SC-70-6",
+  "pins": [
+    {
+      "name": "REF",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "V+",
+      "number": "3",
+      "role": "power_in"
+    },
+    {
+      "name": "+",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "-",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "6",
+      "number": "6",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

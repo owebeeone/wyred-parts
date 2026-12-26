@@ -1,0 +1,65 @@
+{
+  "description": "3.3 V low-dropout regulator; current rating not yet recorded",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb U1",
+      "source": "easyduino"
+    },
+    "identity": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch U1, value XC6206P332MR; maker inferred from the part number",
+      "source": "easyduino"
+    },
+    "limits": {
+      "ref": "U1 part number: 33 means 3.3 V",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch U1, symbol Regulator_Linear:XC6206PxxxMR",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv U1",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23-3",
+  "kind": "ldo_regulator",
+  "limits": [
+    {
+      "name": "output_voltage",
+      "type": "nominal",
+      "unit": "V",
+      "value": 3.3
+    }
+  ],
+  "maker": "torex",
+  "mpn": "XC6206P332MR",
+  "package": "SOT-23-3",
+  "pins": [
+    {
+      "name": "GND",
+      "number": "1",
+      "role": "ground"
+    },
+    {
+      "name": "VO",
+      "number": "2",
+      "role": "power_out"
+    },
+    {
+      "name": "VI",
+      "number": "3",
+      "role": "power_in"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C347376",
+      "supplier": "lcsc"
+    }
+  ]
+}

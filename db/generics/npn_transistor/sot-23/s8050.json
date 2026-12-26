@@ -1,0 +1,38 @@
+{
+  "description": "S8050 NPN transistor, made by several companies",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb Q2",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch Q2, symbol Device:Q_NPN_BEC",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23",
+  "kind": "npn_transistor",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "B",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "E",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "C",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "s8050"
+}

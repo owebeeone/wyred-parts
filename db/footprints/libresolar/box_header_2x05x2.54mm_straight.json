@@ -1,0 +1,29 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Box_Header_2x05x2.54mm_Straight",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Box_Header_2x05x2.54mm_Straight",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:Box_Header_2x05x2.54mm_Straight"
+}

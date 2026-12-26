@@ -1,0 +1,38 @@
+{
+  "description": "Schottky diode",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb D1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch D1, symbol Project:D_Schottky",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "diode_smd/d_powerdi-123",
+  "kind": "schottky_diode",
+  "maker": "diodes-inc",
+  "mpn": "SS16FP",
+  "package": "PowerDI-123",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

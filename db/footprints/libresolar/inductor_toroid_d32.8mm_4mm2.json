@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Inductor_Toroid_D32.8mm_4mm2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Inductor_Toroid_D32.8mm_4mm2",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:Inductor_Toroid_D32.8mm_4mm2"
+}

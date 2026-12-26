@@ -1,0 +1,47 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Watchy.kicad_pcb, footprint TO_SOT_Packages_SMD:SOT-23-5",
+      "source": "watchy"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for TO_SOT_Packages_SMD:SOT-23-5; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Watchy.kicad_pcb, footprint TO_SOT_Packages_SMD:SOT-23-5",
+      "source": "watchy"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 1.6,
+      "body_y": 2.9,
+      "height": 1.55,
+      "lead": 0.4,
+      "left": [
+        0.95,
+        0.0,
+        -0.95
+      ],
+      "right": [
+        0.95,
+        -0.95
+      ],
+      "span_x": 2.8
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "TO_SOT_Packages_SMD:SOT-23-5"
+}

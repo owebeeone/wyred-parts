@@ -1,0 +1,38 @@
+{
+  "differences": [
+    {"changes": ["at of 1: [-0.8375, 0.65] here, [-0.95, 0.65] there", "corner_ratio of 1, 2, 3, 4, 5, 6: 0.25 here, not stated there", "shape of 1, 2, 3, 4, 5, 6: roundrect here, rect there", "size of 1, 2, 3, 4, 5, 6: [1.025, 0.35] here, [0.65, 0.4] there", "at of 2: [-0.8375, 0.0] here, [-0.95, 0.0] there", "at of 3: [-0.8375, -0.65] here, [-0.95, -0.65] there", "at of 4: [0.8375, -0.65] here, [0.95, -0.65] there", "at of 5: [0.8375, 0.0] here, [0.95, 0.0] there", "at of 6: [0.8375, 0.65] here, [0.95, 0.65] there"], "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint Package_TO_SOT_SMD:SOT-363_SC-70-6", "source": "libre-solar-mppt-2420-hc"}
+  ],
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.73, -0.93], [-1.45, -0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.73, -1.1], [-0.73, -0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.73, 0.93], [-0.73, 1.1]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-0.73, 1.1], [0.73, 1.1]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.45, -0.93], [-1.45, 0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.45, 0.93], [-0.73, 0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.73, -0.93], [0.73, -1.1]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.73, -1.1], [-0.73, -1.1]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.73, 0.93], [1.45, 0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[0.73, 1.1], [0.73, 0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.45, -0.93], [0.73, -0.93]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.45, 0.93], [1.45, -0.93]], "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -1.8], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 90.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [0.5, 0.5], "text": "{reference}", "upright": true, "width": 0.08},
+    {"kind": "polygon", "layer": "front_fab", "points": [[-0.3125, 1.0], [0.625, 1.0], [0.625, -1.0], [-0.625, -1.0], [-0.625, 0.6875]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 1.8], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"filled": true, "kind": "polygon", "layer": "front_print", "points": [[-1.18, 1.09], [-1.32, 1.28], [-1.04, 1.28]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.735, -1.11], [-0.735, -1.085]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.735, 1.085], [-0.735, 1.11]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[-0.735, 1.11], [0.735, 1.11]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.735, -1.085], [0.735, -1.11]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.735, -1.11], [-0.735, -1.11]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.735, 1.11], [0.735, 1.085]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-0.8375, 0.65], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]},
+    {"angle": 0.0, "at": [-0.8375, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]},
+    {"angle": 0.0, "at": [-0.8375, -0.65], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "3", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]},
+    {"angle": 0.0, "at": [0.8375, -0.65], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "4", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]},
+    {"angle": 0.0, "at": [0.8375, 0.0], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "5", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]},
+    {"angle": 0.0, "at": [0.8375, 0.65], "copper": ["front"], "corner_ratio": 0.25, "kind": "smd", "mask": ["front"], "number": "6", "paste": ["front"], "shape": "roundrect", "size": [1.025, 0.35]}
+  ]
+}

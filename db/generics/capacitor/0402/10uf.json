@@ -1,0 +1,45 @@
+{
+  "description": "10uF 0402 chip capacitor; ratings not stated by the board",
+  "evidence": {
+    "footprint": {
+      "ref": "Capacitor_SMD.pretty/C_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "WatchyBOM.csv C1, value and remarks",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch C1, symbol Device:C",
+      "source": "watchy"
+    }
+  },
+  "footprint": "capacitor_smd/c_0402_1005metric",
+  "kind": "capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 1e-05
+    }
+  ],
+  "package": "0402",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "10uF"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Resonator_Murata_CSTNE",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint LibreSolar:Resonator_Murata_CSTNE",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LibreSolar:Resonator_Murata_CSTNE"
+}

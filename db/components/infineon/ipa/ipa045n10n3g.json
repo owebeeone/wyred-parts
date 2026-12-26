@@ -1,0 +1,43 @@
+{
+  "description": "N-channel power MOSFET",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb Q1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv Q1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch Q1, symbol Device:Q_NMOS_GDS",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/to-220-3_horizontal_bottomheatsink",
+  "kind": "n_mosfet",
+  "maker": "infineon",
+  "mpn": "IPA045N10N3G",
+  "package": "TO-220",
+  "pins": [
+    {
+      "name": "G",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "D",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "S",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

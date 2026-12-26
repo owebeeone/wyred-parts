@@ -1,0 +1,22 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-223-3_TabPin2.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-223-3_TabPin2.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+}

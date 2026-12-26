@@ -1,0 +1,61 @@
+{
+  "description": "NPN transistor, 65 V 0.1 A",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb T1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv T1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "parts list T1, description",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch T1, symbol Transistor_BJT:BC846",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/sot-23",
+  "kind": "npn_transistor",
+  "limits": [
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 65.0
+    },
+    {
+      "name": "current_rating",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 0.1
+    }
+  ],
+  "maker": "onsemi",
+  "mpn": "BC846BLT1G",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "B",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "E",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "C",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

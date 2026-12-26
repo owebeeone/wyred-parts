@@ -1,0 +1,48 @@
+{
+  "description": "Dual LED",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb LED1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv LED1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch LED1, symbol LibreSolar:LED_Dual_CACA_BackToBack",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "led_smd/led_avago_plcc4_3.2x2.8mm_cw",
+  "kind": "led",
+  "maker": "lite-on",
+  "mpn": "LTST-E682KRKGWT",
+  "package": "PLCC-4",
+  "pins": [
+    {
+      "name": "A1",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "K1",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "A2",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "K2",
+      "number": "4",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

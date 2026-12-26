@@ -1,0 +1,33 @@
+{
+  "description": "MBR0530 Schottky diode, made by several companies",
+  "evidence": {
+    "footprint": {
+      "ref": "Diode_SMD.pretty/D_SOD-123.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch D1, symbol Device:D_Schottky",
+      "source": "watchy"
+    }
+  },
+  "footprint": "diode_smd/d_sod-123",
+  "kind": "schottky_diode",
+  "package": "SOD-123",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "mbr0530"
+}

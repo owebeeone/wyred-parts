@@ -1,0 +1,55 @@
+{
+  "description": "40 MHz crystal; load capacitance not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb Y2",
+      "source": "watchy"
+    },
+    "limits": {
+      "ref": "WatchyBOM.csv Y2, value and remarks",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch Y2, symbol Device:Crystal_GND24",
+      "source": "watchy"
+    }
+  },
+  "footprint": "crystal/crystal_smd_2520-4pin_2.5x2.0mm",
+  "kind": "crystal",
+  "limits": [
+    {
+      "name": "frequency",
+      "type": "nominal",
+      "unit": "Hz",
+      "value": 40000000.0
+    }
+  ],
+  "package": "2520-4",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "4",
+      "number": "4",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "40MHz"
+}

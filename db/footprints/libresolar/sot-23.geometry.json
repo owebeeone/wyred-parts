@@ -1,0 +1,25 @@
+{
+  "drawings": [
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.75, -1.75], [-1.75, 1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[-1.75, 1.75], [1.75, 1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.75, -1.75], [-1.75, -1.75]], "width": 0.05},
+    {"kind": "line", "layer": "front_courtyard", "points": [[1.75, 1.75], [1.75, -1.75]], "width": 0.05},
+    {"angle": -90.0, "at": [0.0, 0.0], "kind": "text", "layer": "front_fab", "size": [0.5, 0.5], "text": "{reference}", "upright": true, "width": 0.075},
+    {"angle": 0.0, "at": [0.0, -2.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.15, 1.52], [0.7, 1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, -1.52], [0.7, -1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, 0.95], [-0.15, 1.52]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[-0.7, 0.95], [-0.7, -1.5]], "width": 0.1},
+    {"kind": "line", "layer": "front_fab", "points": [[0.7, 1.52], [0.7, -1.52]], "width": 0.1},
+    {"angle": 0.0, "at": [0.0, 2.45], "kind": "text", "layer": "front_print", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, -1.58], [-0.7, -1.58]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, -1.58], [0.76, -0.65]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, 1.58], [-1.4, 1.58]], "width": 0.12},
+    {"kind": "line", "layer": "front_print", "points": [[0.76, 1.58], [0.76, 0.65]], "width": 0.12}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-1.05, 0.95], "copper": ["front"], "corner_ratio": 0.2, "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "roundrect", "size": [1.0, 0.9]},
+    {"angle": 0.0, "at": [-1.05, -0.95], "copper": ["front"], "corner_ratio": 0.2, "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "roundrect", "size": [1.0, 0.9]},
+    {"angle": 0.0, "at": [1.05, 0.0], "copper": ["front"], "corner_ratio": 0.2, "kind": "smd", "mask": ["front"], "number": "3", "paste": ["front"], "shape": "roundrect", "size": [1.0, 0.9]}
+  ]
+}

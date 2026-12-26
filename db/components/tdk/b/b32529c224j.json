@@ -1,0 +1,50 @@
+{
+  "description": "0.22 uF film capacitor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb C42",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C42",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv C42, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch C42, symbol LibreSolar:C",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "capacitor_tht/c_rect_l7.2mm_w3.5mm_p5.00mm_fks2_fkp2_mks2_mkp2",
+  "kind": "film_capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 2.2e-07
+    }
+  ],
+  "maker": "tdk",
+  "mpn": "B32529C224J",
+  "package": "THT-7.2x3.5mm",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

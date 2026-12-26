@@ -1,0 +1,43 @@
+{
+  "description": "N-channel MOSFET",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb Q3",
+      "source": "watchy"
+    },
+    "identity": {
+      "ref": "Watchy.kicad_sch Q3, value AO3400A; maker inferred from the part number",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch Q3, symbol Transistor_FET:DMN3042L",
+      "source": "watchy"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23",
+  "kind": "n_mosfet",
+  "maker": "aos",
+  "mpn": "AO3400A",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "G",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "S",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "D",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

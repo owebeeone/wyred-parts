@@ -1,0 +1,48 @@
+{
+  "description": "Tactile push button",
+  "evidence": {
+    "footprint": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb SW1",
+      "source": "easyduino"
+    },
+    "identity": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch SW1, value SW_Push; maker and number read from the footprint name",
+      "source": "easyduino"
+    },
+    "pins": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch SW1, symbol Switch:SW_Push",
+      "source": "easyduino"
+    },
+    "suppliers": {
+      "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv SW1",
+      "source": "easyduino"
+    }
+  },
+  "footprint": "rp2040/alpsalpine_skrpace010",
+  "kind": "tactile_switch",
+  "maker": "alps-alpine",
+  "mpn": "SKRPACE010",
+  "package": "SMD",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C139797",
+      "supplier": "lcsc"
+    }
+  ]
+}

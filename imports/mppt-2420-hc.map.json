@@ -1,0 +1,724 @@
+{
+  "board": "mppt-2420-hc",
+  "parts": {
+    "C1": {
+      "footprint": "capacitor_tht/cp_radial_d18.0mm_p7.50mm",
+      "part": "chemi-con/ekzn101ell561mm25s"
+    },
+    "C10": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C11": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/1nf"
+    },
+    "C12": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/2.2uf-25v-x5r"
+    },
+    "C13": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C14": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C15": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/1nf"
+    },
+    "C16": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C17": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C18": {
+      "footprint": "libresolar/c_0805_2012",
+      "part": "generic/ceramic_capacitor/0805/1uf-100v-x7s"
+    },
+    "C19": {
+      "footprint": "libresolar/c_1210_3225",
+      "part": "murata/grj32dc72a475ke11l"
+    },
+    "C2": {
+      "footprint": "capacitor_tht/cp_radial_d18.0mm_p7.50mm",
+      "part": "chemi-con/ekzn101ell561mm25s"
+    },
+    "C20": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C21": {
+      "footprint": "libresolar/c_0805_2012",
+      "part": "murata/grm21br61e106ka73l"
+    },
+    "C22": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C23": {
+      "footprint": "libresolar/c_0805_2012",
+      "part": "murata/grm21br61e106ka73l"
+    },
+    "C24": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C25": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C26": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C27": {
+      "footprint": "capacitor_tht/cp_radial_d10.0mm_p5.00mm",
+      "part": "panasonic/eeu-fr1v681"
+    },
+    "C28": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C29": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C3": {
+      "footprint": "libresolar/c_0805_2012",
+      "part": "generic/ceramic_capacitor/0805/1uf-100v-x7s"
+    },
+    "C30": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C31": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C32": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C33": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/2.2uf-25v-x5r"
+    },
+    "C34": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C37": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C39": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/2.2uf-25v-x5r"
+    },
+    "C4": {
+      "footprint": "libresolar/c_0805_2012",
+      "part": "generic/ceramic_capacitor/0805/100nf-100v-x7s"
+    },
+    "C40": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/1uf-50v-x7r"
+    },
+    "C41": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/4.7uf-25v-x5r"
+    },
+    "C42": {
+      "footprint": "capacitor_tht/c_rect_l7.2mm_w3.5mm_p5.00mm_fks2_fkp2_mks2_mkp2",
+      "part": "tdk/b32529c224j"
+    },
+    "C44": {
+      "footprint": "capacitor_tht/c_rect_l7.2mm_w3.5mm_p5.00mm_fks2_fkp2_mks2_mkp2",
+      "part": "tdk/b32529c224j"
+    },
+    "C45": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C48": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C49": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/2.2uf-25v-x5r"
+    },
+    "C5": {
+      "footprint": "capacitor_tht/cp_radial_d10.0mm_p5.00mm",
+      "part": "panasonic/eeu-fr1v681"
+    },
+    "C6": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/2.2nf-100v-c0g"
+    },
+    "C7": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "C8": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/ceramic_capacitor/0603/10nf-100v-x7r"
+    },
+    "C9": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/capacitor/0603/100nf"
+    },
+    "D1": {
+      "footprint": "diode_smd/d_powerdi-123",
+      "part": "diodes-inc/ss16fp"
+    },
+    "D10": {
+      "footprint": "libresolar/d_sod-123",
+      "part": "diodes-inc/1n4148w-7-f"
+    },
+    "D14": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "onsemi/ss14fl"
+    },
+    "D15": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "onsemi/ss14fl"
+    },
+    "D16": {
+      "footprint": "libresolar/d_sod-123",
+      "part": "diodes-inc/1n4148w-7-f"
+    },
+    "D2": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "onsemi/nrvts260esft1g"
+    },
+    "D3": {
+      "footprint": "diode_smd/d_sot-23_ank",
+      "part": "onsemi/szbzx84c12lt3g"
+    },
+    "D4": {
+      "footprint": "package_to_sot_smd/sot-23",
+      "part": "onsemi/bas70-04lt1g"
+    },
+    "D5": {
+      "footprint": "diode_smd/d_sot-23_ank",
+      "part": "onsemi/szbzx84c12lt3g"
+    },
+    "D6": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "onsemi/nrvts260esft1g"
+    },
+    "D7": {
+      "footprint": "diode_smd/d_sod-123",
+      "part": "onsemi/ss14fl"
+    },
+    "D9": {
+      "footprint": "diode_smd/d_sot-23_ank",
+      "part": "onsemi/szbzx84c47lt1g"
+    },
+    "F1": {
+      "footprint": "libresolar/null",
+      "part": "littelfuse/0287025.pxcn"
+    },
+    "F2": {
+      "footprint": "fuse/fuse_1206_3216metric",
+      "part": "bel-fuse/0zcj0050af2e"
+    },
+    "F3": {
+      "footprint": "fuse/fuse_1206_3216metric",
+      "part": "bel-fuse/0zcj0050af2e"
+    },
+    "FID1": {
+      "footprint": "libresolar/fiducial_0.7mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "FID2": {
+      "footprint": "libresolar/fiducial_0.7mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "FID3": {
+      "footprint": "libresolar/fiducial_0.7mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "J1": {
+      "footprint": "libresolar/phoenix_contact_mkds_5-2-9-5",
+      "part": "phoenix-contact/1714971"
+    },
+    "J2": {
+      "footprint": "libresolar/phoenix_contact_mkds_5-2-9-5",
+      "part": "phoenix-contact/1714971"
+    },
+    "J3": {
+      "footprint": "libresolar/phoenix_contact_mkds_5-2-9-5",
+      "part": "phoenix-contact/1714971"
+    },
+    "J4": {
+      "footprint": "libresolar/rj45_8p8c",
+      "part": "amphenol/54602-908lf"
+    },
+    "J5": {
+      "footprint": "libresolar/rj45_8p8c",
+      "part": "amphenol/54602-908lf"
+    },
+    "J6": {
+      "footprint": "connector_jst/jst_ph_b3b-ph-k_1x03_p2.00mm_vertical",
+      "part": "jst/b3b-ph-k"
+    },
+    "J7": {
+      "footprint": "libresolar/box_header_2x05x2.54mm_straight",
+      "part": "generic/box_header/2.54mm/2x05"
+    },
+    "JP1": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x02_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x02"
+    },
+    "L1": {
+      "footprint": "libresolar/inductor_toroid_d32.8mm_4mm2",
+      "part": "generic/power_inductor/toroid-32.8mm/53uh-custom"
+    },
+    "L2": {
+      "footprint": "inductor_smd/l_0805_2012metric",
+      "part": "murata/lqm21pn4r7ngrd"
+    },
+    "L3": {
+      "footprint": "libresolar/bourns_srn6045ta",
+      "part": "taiyo-yuden/nr6045t470m"
+    },
+    "LED1": {
+      "footprint": "led_smd/led_avago_plcc4_3.2x2.8mm_cw",
+      "part": "lite-on/ltst-e682krkgwt"
+    },
+    "LED2": {
+      "footprint": "led_smd/led_avago_plcc4_3.2x2.8mm_cw",
+      "part": "lite-on/ltst-e682krkgwt"
+    },
+    "LOGO1": {
+      "footprint": "libresolar/libresolar_logo",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "LOGO2": {
+      "footprint": "symbol/oshw-logo_5.7x6mm_silkscreen",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "MK1": {
+      "footprint": "mountinghole/mountinghole_3.2mm_m3",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "MK2": {
+      "footprint": "mountinghole/mountinghole_3.2mm_m3",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "MK3": {
+      "footprint": "mountinghole/mountinghole_3.2mm_m3",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "MK4": {
+      "footprint": "mountinghole/mountinghole_3.2mm_m3",
+      "part": null,
+      "why": "mounting hole"
+    },
+    "P1": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x02_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x02"
+    },
+    "Q1": {
+      "footprint": "libresolar/to-220-3_horizontal_bottomheatsink",
+      "part": "infineon/ipa045n10n3g"
+    },
+    "Q2": {
+      "footprint": "libresolar/to-220-3_horizontal_bottomheatsink",
+      "part": "infineon/ipa045n10n3g"
+    },
+    "Q3": {
+      "footprint": "libresolar/to-220-3_horizontal_bottomheatsink",
+      "part": "infineon/ipa045n10n3g"
+    },
+    "Q4": {
+      "footprint": "package_to_sot_smd/sot-223-3_tabpin2",
+      "part": "nexperia/buk98180-100a-cux"
+    },
+    "Q7": {
+      "footprint": "libresolar/to-220-3_horizontal_bottomheatsink",
+      "part": "infineon/ipa045n10n3g"
+    },
+    "R1": {
+      "footprint": "libresolar/r_0805_2012",
+      "part": "yageo/rc0805fr-073r3l"
+    },
+    "R10": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1k-1pct"
+    },
+    "R11": {
+      "footprint": "libresolar/r_1206_3216",
+      "part": "generic/resistor/1206/120ohm-1pct"
+    },
+    "R12": {
+      "footprint": "libresolar/r_1206_3216",
+      "part": "yageo/rc1206fr-074r7l"
+    },
+    "R13": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R14": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R15": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1meg-1pct"
+    },
+    "R16": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R17": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R18": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/5.6k-1pct"
+    },
+    "R19": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R2": {
+      "footprint": "libresolar/r_0805_2012",
+      "part": "yageo/rc0805fr-073r3l"
+    },
+    "R20": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R21": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R22": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R23": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/33k-1pct"
+    },
+    "R24": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R25": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1k-1pct"
+    },
+    "R26": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1k-1pct"
+    },
+    "R27": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/47ohm-1pct"
+    },
+    "R28": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/47ohm-1pct"
+    },
+    "R29": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1k-1pct"
+    },
+    "R3": {
+      "footprint": "libresolar/r_0805_2012",
+      "part": "yageo/rc0805fr-073r3l"
+    },
+    "R30": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R31": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R32": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/47ohm-1pct"
+    },
+    "R4": {
+      "footprint": "libresolar/r_1206_3216",
+      "part": "yageo/rc1206fr-074r7l"
+    },
+    "R40": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/47ohm-1pct"
+    },
+    "R44": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R49": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R5": {
+      "footprint": "libresolar/r_0805_2012",
+      "part": "yageo/rc0805fr-073r3l"
+    },
+    "R50": {
+      "footprint": "libresolar/c_0603_1608",
+      "part": "generic/resistor/0603/8.2k-1pct"
+    },
+    "R56": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1meg-1pct"
+    },
+    "R57": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/2.2k-1pct"
+    },
+    "R58": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R59": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R6": {
+      "footprint": "libresolar/r_bourns_cre2512",
+      "part": "bourns/cre2512-fz-r002e-3"
+    },
+    "R60": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R61": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1meg-1pct"
+    },
+    "R62": {
+      "footprint": "libresolar/r_bourns_cre2512",
+      "part": "bourns/cre2512-fz-r002e-3"
+    },
+    "R64": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R65": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/100k-1pct"
+    },
+    "R66": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/1k-1pct"
+    },
+    "R7": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10k-1pct"
+    },
+    "R8": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10ohm-1pct"
+    },
+    "R9": {
+      "footprint": "libresolar/r_0603_1608",
+      "part": "generic/resistor/0603/10ohm-1pct"
+    },
+    "RT1": {
+      "footprint": "capacitor_tht/c_disc_d3.8mm_w2.6mm_p2.50mm",
+      "part": "generic/thermistor/disc-3.8mm/10k"
+    },
+    "RV2": {
+      "footprint": "varistor/rv_disc_d12mm_w4.3mm_p7.5mm",
+      "part": "bourns/mov-10d820k"
+    },
+    "SWD1": {
+      "footprint": "connector_pinheader_2.54mm/pinheader_1x05_p2.54mm_vertical",
+      "part": "generic/pin_header/2.54mm/1x05"
+    },
+    "T1": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc846blt1g"
+    },
+    "T10": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc846blt1g"
+    },
+    "T2": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc846blt1g"
+    },
+    "T3": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc846blt1g"
+    },
+    "T4": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc856blt1g"
+    },
+    "T5": {
+      "footprint": "libresolar/sot-23",
+      "part": "onsemi/bc846blt1g"
+    },
+    "TP1": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP10": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP11": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP12": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP13": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP14": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP15": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP16": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP17": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP18": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP19": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP2": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP20": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP21": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP22": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP3": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP4": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP5": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP6": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP7": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP8": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "TP9": {
+      "footprint": "testpoint/testpoint_pad_d1.5mm",
+      "part": null,
+      "why": "board artwork or test point, nothing is bought or placed"
+    },
+    "U1": {
+      "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+      "part": "ti/lm5107max-nopb"
+    },
+    "U2": {
+      "footprint": "package_qfp/lqfp-48_7x7mm_p0.5mm",
+      "part": "st/stm32g431cbt6"
+    },
+    "U3": {
+      "footprint": "package_to_sot_smd/sot-363_sc-70-6",
+      "part": "ti/ina186a1idckr"
+    },
+    "U4": {
+      "footprint": "libresolar/sot-23-6",
+      "part": "ti/lmr16006xddcr"
+    },
+    "U5": {
+      "footprint": "package_to_sot_smd/sot-363_sc-70-6",
+      "part": "ti/ina186a1idckr"
+    },
+    "U6": {
+      "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+      "part": "winbond/w25q80dvsnig"
+    },
+    "U7": {
+      "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+      "part": "ti/tcan334dr"
+    },
+    "XF1": {
+      "footprint": "libresolar/keystone-fuse-3557-2",
+      "part": "keystone/3557-2"
+    },
+    "Y1": {
+      "footprint": "libresolar/resonator_murata_cstne",
+      "part": "murata/cstne8m00gh5c000r0"
+    }
+  }
+}

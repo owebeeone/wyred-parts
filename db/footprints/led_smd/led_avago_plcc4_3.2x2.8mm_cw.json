@@ -1,0 +1,23 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "LED_SMD.pretty/LED_Avago_PLCC4_3.2x2.8mm_CW.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "LED_SMD.pretty/LED_Avago_PLCC4_3.2x2.8mm_CW.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "LED_SMD:LED_Avago_PLCC4_3.2x2.8mm_CW"
+}

@@ -1,0 +1,61 @@
+{
+  "description": "Dual small-signal Schottky diode, 40 V 0.2 A",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb D4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D4",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "parts list D4, description",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch D4, symbol Diode:BAS40-04",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23",
+  "kind": "schottky_diode",
+  "limits": [
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 40.0
+    },
+    {
+      "name": "current_rating",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 0.2
+    }
+  ],
+  "maker": "onsemi",
+  "mpn": "BAS70-04LT1G",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "3",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

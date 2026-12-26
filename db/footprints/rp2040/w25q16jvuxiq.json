@@ -1,0 +1,28 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint RP2040:W25Q16JVUXIQ",
+      "source": "easyduino"
+    },
+    "pads": {
+      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint RP2040:W25Q16JVUXIQ",
+      "source": "easyduino"
+    }
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "RP2040:W25Q16JVUXIQ"
+}

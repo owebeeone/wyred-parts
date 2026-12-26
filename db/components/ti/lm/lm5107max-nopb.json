@@ -1,0 +1,68 @@
+{
+  "description": "Half-bridge gate driver",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb U1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv U1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch U1, symbol Project:LM5107",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/soic-8_3.9x4.9mm_pitch1.27mm",
+  "kind": "gate_driver",
+  "maker": "ti",
+  "mpn": "LM5107MAX/NOPB",
+  "package": "SOIC-8",
+  "pins": [
+    {
+      "name": "VDD",
+      "number": "1",
+      "role": "power_in"
+    },
+    {
+      "name": "HI",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "LI",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "VSS",
+      "number": "4",
+      "role": "ground"
+    },
+    {
+      "name": "LO",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "HS",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "HO",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "HB",
+      "number": "8",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

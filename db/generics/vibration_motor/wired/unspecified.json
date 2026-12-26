@@ -1,0 +1,33 @@
+{
+  "description": "Vibration motor; model not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb M1",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch M1, symbol Motor:Motor_DC",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/motor_header",
+  "kind": "vibration_motor",
+  "package": "wired",
+  "pins": [
+    {
+      "name": "+",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "-",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "unspecified"
+}

@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wyred.dev/parts/v0/common.defs.json",
+  "title": "wyred-parts — shared shapes",
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "kind": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "A concept in concepts.json: the most specific kind this part is. Moving a manufacturer part to another concept does not move its file."
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "ref"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "ref": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "description": "Where a section came from: a key of sources.json plus the place within it."
+    },
+    "pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "name",
+        "role"
+      ],
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "role": {
+          "enum": [
+            "power_in",
+            "power_out",
+            "ground",
+            "signal",
+            "passive",
+            "logic_in",
+            "logic_out"
+          ]
+        },
+        "pads": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "description": "Footprint pad numbers, when they differ from the pin number."
+        },
+        "no_pad": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Why this pin has no numbered pad, e.g. an unnumbered metal tab."
+        }
+      }
+    },
+    "limit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "type"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "V",
+            "A",
+            "W",
+            "ohm",
+            "F",
+            "H",
+            "Hz",
+            "degC"
+          ]
+        },
+        "type": {
+          "enum": [
+            "absolute_min",
+            "absolute_max",
+            "operating_min",
+            "operating_max",
+            "nominal"
+          ]
+        }
+      }
+    },
+    "supplier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "supplier",
+        "code"
+      ],
+      "properties": {
+        "supplier": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "code": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "datasheet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "revision",
+        "sha256"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "sha256": {
+          "$ref": "common.defs.json#/$defs/sha256"
+        }
+      }
+    },
+    "review": {
+      "description": "imported: nobody has checked it. checked: a person compared it with its basis. proven: also confirmed by a recorded measurement.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "const": "imported"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "by",
+            "on",
+            "basis",
+            "facts_sha256"
+          ],
+          "properties": {
+            "state": {
+              "const": "checked"
+            },
+            "by": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "on": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "facts_sha256": {
+              "$ref": "common.defs.json#/$defs/sha256"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "by",
+            "on",
+            "basis",
+            "facts_sha256",
+            "measurement"
+          ],
+          "properties": {
+            "state": {
+              "const": "proven"
+            },
+            "by": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "on": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "facts_sha256": {
+              "$ref": "common.defs.json#/$defs/sha256"
+            },
+            "measurement": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        }
+      ]
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shape",
+        "args"
+      ],
+      "description": "An AnchorSCAD shape: origin where the footprint's origin is, z away from the board, y up as seen from above.",
+      "properties": {
+        "shape": {
+          "type": "string",
+          "pattern": "^[a-z_][a-z0-9_]*(\\.[a-z_][a-z0-9_]*)*:[A-Z][A-Za-z0-9]*$",
+          "description": "package.module:Class, from an approved module."
+        },
+        "args": {
+          "type": "object",
+          "description": "The class's parameters, in millimetres.",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "array"
+            ],
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

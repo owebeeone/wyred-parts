@@ -1,0 +1,39 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Connector_JST.pretty/JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Connector_JST.pretty/JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "back": 1.8,
+      "contacts": -1.8,
+      "front": -1.1,
+      "height": 4.32,
+      "pins": 3,
+      "pitch": 1,
+      "size_x": 5
+    },
+    "shape": "wyred_parts.shapes:BoxSocket"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "MP"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical"
+}

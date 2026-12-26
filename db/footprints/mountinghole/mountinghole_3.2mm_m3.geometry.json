@@ -1,0 +1,10 @@
+{
+  "drawings": [
+    {"centre": [0.0, 0.0], "kind": "circle", "layer": "front_courtyard", "radius": 3.45, "width": 0.05},
+    {"angle": 0.0, "at": [0.0, -4.2], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15},
+    {"angle": 0.0, "at": [0.3, 0.0], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{reference}", "upright": true, "width": 0.15}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [0.0, 0.0], "copper": ["front", "back", "inner"], "drill": {"offset": [0.0, 0.0], "shape": "round", "size": [3.2, 3.2]}, "kind": "hole", "mask": ["front", "back"], "number": "", "shape": "circle", "size": [3.2, 3.2]}
+  ]
+}

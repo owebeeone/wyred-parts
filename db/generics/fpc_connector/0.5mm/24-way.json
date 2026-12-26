@@ -1,0 +1,146 @@
+{
+  "description": "24-way 0.5 mm flat-cable connector; maker not stated",
+  "evidence": {
+    "footprint": {
+      "ref": "Watchy.kicad_pcb J3",
+      "source": "watchy"
+    },
+    "pins": {
+      "ref": "Watchy.kicad_sch J3, symbol Connector_Generic:Conn_01x24",
+      "source": "watchy"
+    }
+  },
+  "footprint": "watchy/24_pins_0.5mm_pitch_zif_connector_up",
+  "kind": "fpc_connector",
+  "package": "0.5mm",
+  "pins": [
+    {
+      "name": "Pin_1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_2",
+      "number": "2",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_3",
+      "number": "3",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_4",
+      "number": "4",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_5",
+      "number": "5",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_6",
+      "number": "6",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_7",
+      "number": "7",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_8",
+      "number": "8",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_9",
+      "number": "9",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_10",
+      "number": "10",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_11",
+      "number": "11",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_12",
+      "number": "12",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_13",
+      "number": "13",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_14",
+      "number": "14",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_15",
+      "number": "15",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_16",
+      "number": "16",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_17",
+      "number": "17",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_18",
+      "number": "18",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_19",
+      "number": "19",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_20",
+      "number": "20",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_21",
+      "number": "21",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_22",
+      "number": "22",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_23",
+      "number": "23",
+      "role": "passive"
+    },
+    {
+      "name": "Pin_24",
+      "number": "24",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "unused_pads": [
+    "M"
+  ],
+  "value": "24-way"
+}

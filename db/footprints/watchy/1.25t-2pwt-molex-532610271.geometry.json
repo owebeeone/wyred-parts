@@ -1,0 +1,11 @@
+{
+  "drawings": [
+    {"angle": 0.0, "at": [0.0, 0.5], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [-0.625, -2.9], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [0.5, 1.6]},
+    {"angle": 0.0, "at": [0.625, -2.9], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [0.5, 1.6]},
+    {"angle": 0.0, "at": [-3.157, -0.05], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "", "paste": ["front"], "shape": "rect", "size": [2.1, 2.9]},
+    {"angle": 0.0, "at": [3.175, -0.05], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "", "paste": ["front"], "shape": "rect", "size": [2.1, 2.9]}
+  ]
+}

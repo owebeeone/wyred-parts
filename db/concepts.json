@@ -1,0 +1,417 @@
+{
+  "accelerometer": {
+    "name": "Accelerometer",
+    "parents": [
+      "sensor",
+      "integrated_circuit"
+    ]
+  },
+  "battery_charger": {
+    "name": "Battery charger",
+    "parents": [
+      "power_management"
+    ]
+  },
+  "bipolar_transistor": {
+    "name": "Bipolar transistor",
+    "parents": [
+      "transistor"
+    ]
+  },
+  "box_header": {
+    "name": "Box header",
+    "parents": [
+      "connector"
+    ]
+  },
+  "buck_regulator": {
+    "name": "Buck (step-down) regulator",
+    "parents": [
+      "switching_regulator"
+    ]
+  },
+  "can_transceiver": {
+    "name": "CAN transceiver",
+    "parents": [
+      "interface_ic"
+    ]
+  },
+  "capacitor": {
+    "name": "Capacitor",
+    "parents": [
+      "passive"
+    ]
+  },
+  "ceramic_capacitor": {
+    "name": "Ceramic capacitor",
+    "parents": [
+      "capacitor"
+    ]
+  },
+  "circuit_protection": {
+    "name": "Circuit protection",
+    "parents": [
+      "part"
+    ]
+  },
+  "connector": {
+    "name": "Connector",
+    "parents": [
+      "electromechanical"
+    ]
+  },
+  "crystal": {
+    "name": "Crystal",
+    "parents": [
+      "timing"
+    ]
+  },
+  "current_sense_amplifier": {
+    "name": "Current-sense amplifier",
+    "parents": [
+      "integrated_circuit"
+    ]
+  },
+  "current_sense_resistor": {
+    "name": "Current-sense resistor",
+    "parents": [
+      "resistor"
+    ]
+  },
+  "diode": {
+    "name": "Diode",
+    "parents": [
+      "semiconductor"
+    ]
+  },
+  "display": {
+    "name": "Display",
+    "parents": [
+      "part"
+    ]
+  },
+  "electrolytic_capacitor": {
+    "name": "Aluminium electrolytic capacitor",
+    "parents": [
+      "capacitor"
+    ]
+  },
+  "electromechanical": {
+    "name": "Electromechanical",
+    "parents": [
+      "part"
+    ]
+  },
+  "epaper_display": {
+    "name": "E-paper display",
+    "parents": [
+      "display"
+    ]
+  },
+  "esd_protection": {
+    "name": "ESD protection",
+    "parents": [
+      "circuit_protection",
+      "semiconductor"
+    ]
+  },
+  "film_capacitor": {
+    "name": "Film capacitor",
+    "parents": [
+      "capacitor"
+    ]
+  },
+  "fpc_connector": {
+    "name": "Flat-cable (FPC) connector",
+    "parents": [
+      "connector"
+    ]
+  },
+  "fuse": {
+    "name": "Fuse",
+    "parents": [
+      "circuit_protection"
+    ]
+  },
+  "fuse_holder": {
+    "name": "Fuse holder",
+    "parents": [
+      "electromechanical"
+    ]
+  },
+  "gate_driver": {
+    "name": "Gate driver",
+    "parents": [
+      "power_management"
+    ]
+  },
+  "inductor": {
+    "name": "Inductor",
+    "parents": [
+      "passive"
+    ]
+  },
+  "integrated_circuit": {
+    "name": "Integrated circuit",
+    "parents": [
+      "semiconductor"
+    ]
+  },
+  "interface_ic": {
+    "name": "Interface IC",
+    "parents": [
+      "integrated_circuit"
+    ]
+  },
+  "ldo_regulator": {
+    "name": "Low-dropout (LDO) regulator",
+    "parents": [
+      "linear_regulator"
+    ]
+  },
+  "led": {
+    "name": "LED",
+    "parents": [
+      "diode"
+    ]
+  },
+  "linear_regulator": {
+    "name": "Linear regulator",
+    "parents": [
+      "voltage_regulator"
+    ]
+  },
+  "memory": {
+    "name": "Memory",
+    "parents": [
+      "integrated_circuit"
+    ]
+  },
+  "microcontroller": {
+    "name": "Microcontroller",
+    "parents": [
+      "integrated_circuit"
+    ]
+  },
+  "modular_jack": {
+    "name": "Modular jack (RJ45)",
+    "parents": [
+      "connector"
+    ]
+  },
+  "mosfet": {
+    "name": "MOSFET",
+    "parents": [
+      "transistor"
+    ]
+  },
+  "motor": {
+    "name": "Motor",
+    "parents": [
+      "electromechanical"
+    ]
+  },
+  "n_mosfet": {
+    "name": "N-channel MOSFET",
+    "parents": [
+      "mosfet"
+    ]
+  },
+  "nor_flash": {
+    "name": "NOR flash",
+    "parents": [
+      "memory"
+    ]
+  },
+  "npn_transistor": {
+    "name": "NPN transistor",
+    "parents": [
+      "bipolar_transistor"
+    ]
+  },
+  "p_mosfet": {
+    "name": "P-channel MOSFET",
+    "parents": [
+      "mosfet"
+    ]
+  },
+  "part": {
+    "name": "Part",
+    "parents": []
+  },
+  "passive": {
+    "name": "Passive",
+    "parents": [
+      "part"
+    ]
+  },
+  "pin_header": {
+    "name": "Pin header",
+    "parents": [
+      "connector"
+    ]
+  },
+  "pnp_transistor": {
+    "name": "PNP transistor",
+    "parents": [
+      "bipolar_transistor"
+    ]
+  },
+  "power_inductor": {
+    "name": "Power inductor",
+    "parents": [
+      "inductor"
+    ]
+  },
+  "power_management": {
+    "name": "Power management",
+    "parents": [
+      "integrated_circuit"
+    ]
+  },
+  "rectifier_diode": {
+    "name": "Rectifier diode",
+    "parents": [
+      "diode"
+    ]
+  },
+  "reset_controller": {
+    "name": "Reset controller",
+    "parents": [
+      "power_management"
+    ]
+  },
+  "resettable_fuse": {
+    "name": "Resettable fuse",
+    "parents": [
+      "fuse"
+    ]
+  },
+  "resistor": {
+    "name": "Resistor",
+    "parents": [
+      "passive"
+    ]
+  },
+  "resonator": {
+    "name": "Resonator",
+    "parents": [
+      "timing"
+    ]
+  },
+  "schottky_diode": {
+    "name": "Schottky diode",
+    "parents": [
+      "diode"
+    ]
+  },
+  "semiconductor": {
+    "name": "Semiconductor",
+    "parents": [
+      "part"
+    ]
+  },
+  "sensor": {
+    "name": "Sensor",
+    "parents": [
+      "part"
+    ]
+  },
+  "signal_diode": {
+    "name": "Signal diode",
+    "parents": [
+      "diode"
+    ]
+  },
+  "switch": {
+    "name": "Switch",
+    "parents": [
+      "electromechanical"
+    ]
+  },
+  "switching_regulator": {
+    "name": "Switching regulator",
+    "parents": [
+      "voltage_regulator"
+    ]
+  },
+  "tactile_switch": {
+    "name": "Tactile push button",
+    "parents": [
+      "switch"
+    ]
+  },
+  "terminal_block": {
+    "name": "Terminal block",
+    "parents": [
+      "connector"
+    ]
+  },
+  "thermistor": {
+    "name": "Thermistor",
+    "parents": [
+      "resistor"
+    ]
+  },
+  "timing": {
+    "name": "Timing component",
+    "parents": [
+      "part"
+    ]
+  },
+  "transistor": {
+    "name": "Transistor",
+    "parents": [
+      "semiconductor"
+    ]
+  },
+  "usb_c_receptacle": {
+    "name": "USB-C receptacle",
+    "parents": [
+      "usb_connector"
+    ]
+  },
+  "usb_connector": {
+    "name": "USB connector",
+    "parents": [
+      "connector"
+    ]
+  },
+  "usb_micro_b_receptacle": {
+    "name": "Micro-USB B receptacle",
+    "parents": [
+      "usb_connector"
+    ]
+  },
+  "varistor": {
+    "name": "Varistor",
+    "parents": [
+      "circuit_protection",
+      "passive"
+    ]
+  },
+  "vibration_motor": {
+    "name": "Vibration motor",
+    "parents": [
+      "motor"
+    ]
+  },
+  "voltage_regulator": {
+    "name": "Voltage regulator",
+    "parents": [
+      "power_management"
+    ]
+  },
+  "wire_to_board_connector": {
+    "name": "Wire-to-board connector",
+    "parents": [
+      "connector"
+    ]
+  },
+  "zener_diode": {
+    "name": "Zener diode",
+    "parents": [
+      "diode"
+    ]
+  }
+}

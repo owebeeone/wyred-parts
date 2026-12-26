@@ -1,0 +1,701 @@
+{
+  "decisions": [
+    {
+      "description": "560 uF 100 V electrolytic capacitor",
+      "kind": "electrolytic_capacitor",
+      "limits": [
+        {
+          "name": "capacitance",
+          "type": "nominal",
+          "unit": "F",
+          "value": 0.00056
+        },
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 100.0
+        }
+      ],
+      "note": "Schematic and board say 390 uF; the parts list orders 560 uF.",
+      "package": "radial-18mm",
+      "refs": [
+        "C1",
+        "C2"
+      ],
+      "value": "390µF"
+    },
+    {
+      "description": "680 uF 35 V electrolytic capacitor",
+      "kind": "electrolytic_capacitor",
+      "limits": [
+        {
+          "name": "capacitance",
+          "type": "nominal",
+          "unit": "F",
+          "value": 0.00068
+        },
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 35.0
+        }
+      ],
+      "package": "radial-10mm",
+      "refs": [
+        "C5",
+        "C27"
+      ],
+      "value": "680µF"
+    },
+    {
+      "description": "1 uF 50 V 0603 ceramic capacitor",
+      "generic": "1uF 50V X7R",
+      "kind": "ceramic_capacitor",
+      "limits": [
+        {
+          "name": "capacitance",
+          "type": "nominal",
+          "unit": "F",
+          "value": 1e-06
+        },
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 50.0
+        }
+      ],
+      "note": "The parts list orders Yageo CC0805KKX7R9BB105, an 0805 part, for an 0603 footprint. The listed part was not imported.",
+      "package": "0603",
+      "refs": [
+        "C40"
+      ],
+      "standard_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "1µF"
+    },
+    {
+      "description": "4.7 uF 25 V 0603 ceramic capacitor",
+      "generic": "4.7uF 25V X5R",
+      "kind": "ceramic_capacitor",
+      "limits": [
+        {
+          "name": "capacitance",
+          "type": "nominal",
+          "unit": "F",
+          "value": 4.7e-06
+        },
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 25.0
+        }
+      ],
+      "note": "The parts list orders Wurth 885012107018, whose number looks like an 0805 part, for an 0603 footprint. Check the datasheet. The listed part was not imported.",
+      "package": "0603",
+      "refs": [
+        "C41"
+      ],
+      "standard_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "4.7µF"
+    },
+    {
+      "description": "0.22 uF film capacitor",
+      "kind": "film_capacitor",
+      "limits": [
+        {
+          "name": "capacitance",
+          "type": "nominal",
+          "unit": "F",
+          "value": 2.2e-07
+        }
+      ],
+      "package": "THT-7.2x3.5mm",
+      "refs": [
+        "C42",
+        "C44"
+      ],
+      "value": "0.22µF"
+    },
+    {
+      "description": "Schottky diode",
+      "kind": "schottky_diode",
+      "package": "PowerDI-123",
+      "refs": [
+        "D1"
+      ],
+      "value": "SS16FP"
+    },
+    {
+      "description": "1N4148 signal diode",
+      "kind": "signal_diode",
+      "package": "SOD-123",
+      "refs": [
+        "D10",
+        "D16"
+      ],
+      "value": "1N4148"
+    },
+    {
+      "description": "12 V Zener diode",
+      "kind": "zener_diode",
+      "limits": [
+        {
+          "name": "zener_voltage",
+          "type": "nominal",
+          "unit": "V",
+          "value": 12.0
+        }
+      ],
+      "package": "SOT-23",
+      "refs": [
+        "D3",
+        "D5"
+      ],
+      "value": "12V"
+    },
+    {
+      "description": "47 V Zener diode",
+      "kind": "zener_diode",
+      "limits": [
+        {
+          "name": "zener_voltage",
+          "type": "nominal",
+          "unit": "V",
+          "value": 47.0
+        }
+      ],
+      "package": "SOT-23",
+      "refs": [
+        "D9"
+      ],
+      "value": "47V"
+    },
+    {
+      "description": "Dual small-signal Schottky diode, 40 V 0.2 A",
+      "kind": "schottky_diode",
+      "limits": [
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 40.0
+        },
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.2
+        }
+      ],
+      "limits_from": "parts list D4, description",
+      "note": "The parts list says 40 V; BAS70 parts are usually 70 V. Check the datasheet.",
+      "package": "SOT-23",
+      "refs": [
+        "D4"
+      ],
+      "value": "BAS70-04"
+    },
+    {
+      "description": "Schottky diode",
+      "kind": "schottky_diode",
+      "package": "SOD-123",
+      "refs": [
+        "D2",
+        "D6"
+      ],
+      "value": "NRVTS260ESFT1G"
+    },
+    {
+      "description": "Schottky diode",
+      "kind": "schottky_diode",
+      "package": "SOD-123",
+      "refs": [
+        "D7",
+        "D14",
+        "D15"
+      ],
+      "value": "SS14FL"
+    },
+    {
+      "description": "25 A plug-in fuse, fits holder XF1",
+      "kind": "fuse",
+      "limits": [
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 25.0
+        }
+      ],
+      "package": "plug-in",
+      "refs": [
+        "F1"
+      ],
+      "value": "25A"
+    },
+    {
+      "description": "500 mA resettable fuse",
+      "kind": "resettable_fuse",
+      "limits": [
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.5
+        }
+      ],
+      "package": "1206",
+      "refs": [
+        "F2",
+        "F3"
+      ],
+      "value": "500mA"
+    },
+    {
+      "not_a_part": "board artwork or test point, nothing is bought or placed",
+      "refs": [
+        "FID1",
+        "FID2",
+        "FID3",
+        "LOGO1",
+        "LOGO2"
+      ],
+      "value": "*"
+    },
+    {
+      "not_a_part": "mounting hole",
+      "refs": [
+        "MK1",
+        "MK2",
+        "MK3",
+        "MK4"
+      ],
+      "value": "*"
+    },
+    {
+      "not_a_part": "board artwork or test point, nothing is bought or placed",
+      "refs": [
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "TP6",
+        "TP7",
+        "TP8",
+        "TP9",
+        "TP10",
+        "TP11",
+        "TP12",
+        "TP13",
+        "TP14",
+        "TP15",
+        "TP16",
+        "TP17",
+        "TP18",
+        "TP19",
+        "TP20",
+        "TP21",
+        "TP22"
+      ],
+      "value": "*"
+    },
+    {
+      "description": "2-way 9.5 mm screw terminal",
+      "kind": "terminal_block",
+      "package": "9.5mm",
+      "refs": [
+        "J1",
+        "J2",
+        "J3"
+      ],
+      "value": "MKDS 5/ 2-9,5"
+    },
+    {
+      "description": "RJ45 jack",
+      "kind": "modular_jack",
+      "package": "THT",
+      "refs": [
+        "J4",
+        "J5"
+      ],
+      "value": "8P8C"
+    },
+    {
+      "description": "JST PH 3-way vertical connector",
+      "identity": "number taken from the parts list text \"PH B3B-PH-K 1x3\"",
+      "kind": "wire_to_board_connector",
+      "maker": "JST",
+      "mpn": "B3B-PH-K",
+      "package": "2.0mm",
+      "refs": [
+        "J6"
+      ],
+      "value": "JST PH"
+    },
+    {
+      "description": "2x05 box header (UEXT)",
+      "generic": "2x05",
+      "kind": "box_header",
+      "package": "2.54mm",
+      "refs": [
+        "J7"
+      ],
+      "value": "UEXT"
+    },
+    {
+      "description": "1x02 vertical through-hole pin header",
+      "generic": "1x02",
+      "kind": "pin_header",
+      "package": "2.54mm",
+      "pins": {
+        "1": {
+          "name": "Pin_1"
+        },
+        "2": {
+          "name": "Pin_2"
+        }
+      },
+      "refs": [
+        "JP1"
+      ],
+      "value": "Jumper_NC_Small"
+    },
+    {
+      "description": "1x02 vertical through-hole pin header",
+      "generic": "1x02",
+      "kind": "pin_header",
+      "note": "The parts list says \"Pin header 1x5\"; the symbol and footprint are 1x2.",
+      "package": "2.54mm",
+      "refs": [
+        "P1"
+      ],
+      "value": "CONN_01X02"
+    },
+    {
+      "description": "1x05 vertical through-hole pin header",
+      "generic": "1x05",
+      "kind": "pin_header",
+      "package": "2.54mm",
+      "refs": [
+        "SWD1"
+      ],
+      "value": "ST_Nucleo_SWD"
+    },
+    {
+      "description": "53 uH custom-wound toroid; see the schematic",
+      "generic": "53uH custom",
+      "kind": "power_inductor",
+      "limits": [
+        {
+          "name": "inductance",
+          "type": "nominal",
+          "unit": "H",
+          "value": 5.3e-05
+        }
+      ],
+      "package": "toroid-32.8mm",
+      "refs": [
+        "L1"
+      ],
+      "value": "53µH"
+    },
+    {
+      "description": "4.7 uH chip inductor",
+      "kind": "inductor",
+      "limits": [
+        {
+          "name": "inductance",
+          "type": "nominal",
+          "unit": "H",
+          "value": 4.7e-06
+        }
+      ],
+      "package": "0805",
+      "refs": [
+        "L2"
+      ],
+      "value": "4.7µH"
+    },
+    {
+      "description": "47 uH power inductor",
+      "kind": "power_inductor",
+      "limits": [
+        {
+          "name": "inductance",
+          "type": "nominal",
+          "unit": "H",
+          "value": 4.7e-05
+        }
+      ],
+      "package": "6045",
+      "refs": [
+        "L3"
+      ],
+      "value": "47µH"
+    },
+    {
+      "description": "Dual LED",
+      "kind": "led",
+      "package": "PLCC-4",
+      "refs": [
+        "LED1",
+        "LED2"
+      ],
+      "value": "LED_Dual_PLCC4"
+    },
+    {
+      "description": "N-channel power MOSFET",
+      "kind": "n_mosfet",
+      "package": "TO-220",
+      "refs": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q7"
+      ],
+      "value": "IPA045N10N3G"
+    },
+    {
+      "description": "N-channel MOSFET",
+      "kind": "n_mosfet",
+      "package": "SOT-223",
+      "refs": [
+        "Q4"
+      ],
+      "value": "BUK98180-100A"
+    },
+    {
+      "description": "2 milliohm current-sense resistor",
+      "kind": "current_sense_resistor",
+      "limits": [
+        {
+          "name": "resistance",
+          "type": "nominal",
+          "unit": "ohm",
+          "value": 0.002
+        }
+      ],
+      "package": "2512",
+      "refs": [
+        "R6",
+        "R62"
+      ],
+      "value": "2m"
+    },
+    {
+      "description": "10 k NTC thermistor, through-hole",
+      "generic": "10k",
+      "kind": "thermistor",
+      "limits": [
+        {
+          "name": "resistance",
+          "type": "nominal",
+          "unit": "ohm",
+          "value": 10000.0
+        }
+      ],
+      "note": "The parts list orders TDK NTCG163JF103FT1S, which looks like a surface-mount part, for a through-hole footprint. The listed part was not imported.",
+      "package": "disc-3.8mm",
+      "refs": [
+        "RT1"
+      ],
+      "value": "10k"
+    },
+    {
+      "description": "82 V metal-oxide varistor",
+      "kind": "varistor",
+      "package": "disc",
+      "refs": [
+        "RV2"
+      ],
+      "value": "82V"
+    },
+    {
+      "description": "NPN transistor, 65 V 0.1 A",
+      "kind": "npn_transistor",
+      "limits": [
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 65.0
+        },
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.1
+        }
+      ],
+      "limits_from": "parts list T1, description",
+      "package": "SOT-23",
+      "refs": [
+        "T1",
+        "T2",
+        "T3",
+        "T5",
+        "T10"
+      ],
+      "value": "BC846B"
+    },
+    {
+      "description": "PNP transistor, 65 V 0.1 A",
+      "kind": "pnp_transistor",
+      "limits": [
+        {
+          "name": "voltage_rating",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 65.0
+        },
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.1
+        }
+      ],
+      "limits_from": "parts list T4, description",
+      "package": "SOT-23",
+      "refs": [
+        "T4"
+      ],
+      "value": "BC856B"
+    },
+    {
+      "description": "Half-bridge gate driver",
+      "kind": "gate_driver",
+      "package": "SOIC-8",
+      "refs": [
+        "U1"
+      ],
+      "value": "LM5107"
+    },
+    {
+      "description": "Cortex-M4 microcontroller, 128 KB flash",
+      "kind": "microcontroller",
+      "limits": [
+        {
+          "name": "input_voltage_min",
+          "type": "operating_min",
+          "unit": "V",
+          "value": 1.71
+        },
+        {
+          "name": "input_voltage_max",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 3.6
+        }
+      ],
+      "limits_from": "parts list U2, description",
+      "package": "LQFP-48",
+      "refs": [
+        "U2"
+      ],
+      "value": "STM32G431CBTx"
+    },
+    {
+      "description": "Bidirectional current-sense amplifier",
+      "kind": "current_sense_amplifier",
+      "package": "SC-70-6",
+      "refs": [
+        "U3",
+        "U5"
+      ],
+      "value": "INA186"
+    },
+    {
+      "description": "Adjustable 4 to 60 V input, 600 mA step-down regulator",
+      "kind": "buck_regulator",
+      "limits": [
+        {
+          "name": "input_voltage_min",
+          "type": "operating_min",
+          "unit": "V",
+          "value": 4.0
+        },
+        {
+          "name": "input_voltage_max",
+          "type": "operating_max",
+          "unit": "V",
+          "value": 60.0
+        },
+        {
+          "name": "output_current",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.6
+        }
+      ],
+      "limits_from": "parts list U4, description",
+      "package": "SOT-23-6",
+      "refs": [
+        "U4"
+      ],
+      "value": "LMR16006X"
+    },
+    {
+      "description": "8 Mbit quad-SPI NOR flash",
+      "kind": "nor_flash",
+      "note": "The parts list describes it as 128 Mbit; the part number means 8 Mbit.",
+      "package": "SOIC-8",
+      "refs": [
+        "U6"
+      ],
+      "value": "W25Q80DVS"
+    },
+    {
+      "description": "3.3 V CAN transceiver",
+      "kind": "can_transceiver",
+      "package": "SOIC-8",
+      "refs": [
+        "U7"
+      ],
+      "value": "TCAN334"
+    },
+    {
+      "description": "Holder for a plug-in fuse",
+      "kind": "fuse_holder",
+      "package": "THT",
+      "refs": [
+        "XF1"
+      ],
+      "value": "Fuse_Holder"
+    },
+    {
+      "description": "8 MHz ceramic resonator",
+      "kind": "resonator",
+      "limits": [
+        {
+          "name": "frequency",
+          "type": "nominal",
+          "unit": "Hz",
+          "value": 8000000.0
+        }
+      ],
+      "package": "3-pad",
+      "refs": [
+        "Y1"
+      ],
+      "value": "8MHz"
+    }
+  ],
+  "name": "mppt-2420-hc",
+  "parts_list": "build/mppt-2420-hc_bom_(hv_supply,can).csv",
+  "pcb": "kicad/mppt-2420-hc.kicad_pcb",
+  "schematic": "kicad/mppt-2420-hc.sch",
+  "source": "libre-solar-mppt-2420-hc",
+  "unnumbered_holes": {
+    "MountingHole:MountingHole_3.2mm_M3": {
+      "numbers": [
+        "1"
+      ],
+      "why": "The board file numbers this unplated hole. KiCad 10 drops the number, and nothing can connect to it."
+    }
+  }
+}

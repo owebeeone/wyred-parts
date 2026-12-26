@@ -1,0 +1,38 @@
+{
+  "description": "82 V metal-oxide varistor",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb RV2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv RV2",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch RV2, symbol Device:Varistor",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "varistor/rv_disc_d12mm_w4.3mm_p7.5mm",
+  "kind": "varistor",
+  "maker": "bourns",
+  "mpn": "MOV-10D820K",
+  "package": "disc",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,49 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Package_TO_SOT_SMD:SOT-363_SC-70-6; details simplified",
+      "source": "kicad-3dmodels"
+    },
+    "pads": {
+      "ref": "Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "body_x": 1.25,
+      "body_y": 2.0,
+      "height": 1.1,
+      "lead": 0.2,
+      "left": [
+        0.65,
+        0.0,
+        -0.65
+      ],
+      "right": [
+        0.65,
+        0.0,
+        -0.65
+      ],
+      "span_x": 2.1
+    },
+    "shape": "wyred_parts.shapes:GullWing"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+}

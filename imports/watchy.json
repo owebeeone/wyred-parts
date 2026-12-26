@@ -1,0 +1,312 @@
+{
+  "decisions": [
+    {
+      "not_a_part": "antenna drawn in the board copper",
+      "refs": [
+        "AE1"
+      ],
+      "value": "*"
+    },
+    {
+      "refs": [
+        "C7",
+        "C9",
+        "L1",
+        "R12"
+      ],
+      "undecided": "the board itself says TBD, so no value is known",
+      "value": "TBD"
+    },
+    {
+      "description": "MBR0530 Schottky diode, made by several companies",
+      "generic": "mbr0530",
+      "kind": "schottky_diode",
+      "package": "SOD-123",
+      "refs": [
+        "D1",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "standard_footprint": "Diode_SMD:D_SOD-123",
+      "value": "MBR0530"
+    },
+    {
+      "description": "1N4001 rectifier diode, made by several companies",
+      "generic": "1n4001",
+      "kind": "rectifier_diode",
+      "package": "SOD-123F",
+      "refs": [
+        "D2"
+      ],
+      "value": "1N4001"
+    },
+    {
+      "not_a_part": "board artwork",
+      "refs": [
+        "G***"
+      ],
+      "value": "*"
+    },
+    {
+      "description": "2-way 1.25 mm battery connector",
+      "identity": "maker and number read from the footprint name",
+      "kind": "wire_to_board_connector",
+      "maker": "Molex",
+      "mpn": "532610271",
+      "package": "1.25mm",
+      "refs": [
+        "J1"
+      ],
+      "value": "Battery"
+    },
+    {
+      "description": "Micro-USB B receptacle; maker not stated",
+      "generic": "usb-micro-b",
+      "kind": "usb_micro_b_receptacle",
+      "package": "SMD",
+      "pins": {
+        "6": {
+          "no_pad": "the shield tabs on this footprint have no number"
+        }
+      },
+      "refs": [
+        "J2"
+      ],
+      "value": "Micro USB"
+    },
+    {
+      "description": "24-way 0.5 mm flat-cable connector; maker not stated",
+      "generic": "24-way",
+      "kind": "fpc_connector",
+      "package": "0.5mm",
+      "refs": [
+        "J3"
+      ],
+      "unused_pads": [
+        "M"
+      ],
+      "value": "FPC24(0.5MM)"
+    },
+    {
+      "description": "47 uH 0.5 A power inductor; maker not stated",
+      "generic": "47uH 0.5A",
+      "kind": "power_inductor",
+      "limits": [
+        {
+          "name": "inductance",
+          "type": "nominal",
+          "unit": "H",
+          "value": 4.7e-05
+        },
+        {
+          "name": "current_rating",
+          "type": "operating_max",
+          "unit": "A",
+          "value": 0.5
+        }
+      ],
+      "package": "NR-40xx",
+      "refs": [
+        "L2"
+      ],
+      "value": "47uH 0.5A"
+    },
+    {
+      "description": "Vibration motor; model not stated",
+      "generic": "unspecified",
+      "kind": "vibration_motor",
+      "package": "wired",
+      "refs": [
+        "M1"
+      ],
+      "value": "Vibration_Motor"
+    },
+    {
+      "description": "P-channel MOSFET",
+      "identity": "maker inferred from the part number",
+      "kind": "p_mosfet",
+      "maker": "JSCJ",
+      "mpn": "CJ2301",
+      "package": "SOT-23",
+      "refs": [
+        "Q1"
+      ],
+      "value": "CJ2301"
+    },
+    {
+      "description": "S8050 NPN transistor, made by several companies",
+      "generic": "s8050",
+      "kind": "npn_transistor",
+      "package": "SOT-23",
+      "refs": [
+        "Q2"
+      ],
+      "value": "S8050"
+    },
+    {
+      "description": "N-channel MOSFET",
+      "identity": "maker inferred from the part number",
+      "kind": "n_mosfet",
+      "maker": "Alpha & Omega Semiconductor",
+      "mpn": "AO3400A",
+      "package": "SOT-23",
+      "refs": [
+        "Q3"
+      ],
+      "value": "AO3400A"
+    },
+    {
+      "description": "1.54 inch e-paper display, plugs into J3; model not stated",
+      "generic": "unspecified",
+      "kind": "epaper_display",
+      "package": "1.54in",
+      "refs": [
+        "REF**"
+      ],
+      "value": "1.54 E-Paper Display"
+    },
+    {
+      "description": "Side-push button of the EVQPU type; full number not stated",
+      "generic": "evqpuc",
+      "kind": "tactile_switch",
+      "package": "EVQPU",
+      "refs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "SW4"
+      ],
+      "value": "*"
+    },
+    {
+      "not_a_part": "board artwork or test point, nothing is bought or placed",
+      "refs": [
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "TP6",
+        "TP7"
+      ],
+      "value": "*"
+    },
+    {
+      "description": "Push-button reset controller; maker not stated",
+      "generic": "sr2haru",
+      "kind": "reset_controller",
+      "package": "6-pad",
+      "refs": [
+        "U1"
+      ],
+      "value": "SR2HARU"
+    },
+    {
+      "description": "RT9080 3.3 V low-dropout regulator; full order number and current rating not recorded",
+      "generic": "rt9080-33",
+      "kind": "ldo_regulator",
+      "limits": [
+        {
+          "name": "output_voltage",
+          "type": "nominal",
+          "unit": "V",
+          "value": 3.3
+        }
+      ],
+      "limits_from": "U2 value: 33 means 3.3 V",
+      "package": "SOT-23-5",
+      "refs": [
+        "U2"
+      ],
+      "value": "RT908033"
+    },
+    {
+      "description": "TP4054 single-cell lithium charger, made by several companies",
+      "generic": "tp4054",
+      "kind": "battery_charger",
+      "package": "SOT-23-5",
+      "refs": [
+        "U3"
+      ],
+      "value": "TP4054"
+    },
+    {
+      "description": "Wi-Fi and Bluetooth microcontroller",
+      "identity": "maker inferred from the part number",
+      "kind": "microcontroller",
+      "maker": "Espressif",
+      "mpn": "ESP32-S3",
+      "package": "QFN-56",
+      "refs": [
+        "U4"
+      ],
+      "value": "ESP32-S3"
+    },
+    {
+      "description": "USB ESD protection",
+      "identity": "maker inferred from the part number",
+      "kind": "esd_protection",
+      "maker": "STMicroelectronics",
+      "mpn": "USBLC6-2P6",
+      "package": "SOT-666",
+      "refs": [
+        "U5"
+      ],
+      "value": "USBLC6-2P6"
+    },
+    {
+      "description": "Three-axis accelerometer",
+      "identity": "maker inferred from the part number",
+      "kind": "accelerometer",
+      "maker": "Bosch Sensortec",
+      "mpn": "BMA423",
+      "package": "LGA-12",
+      "refs": [
+        "U6"
+      ],
+      "value": "BMA423"
+    },
+    {
+      "description": "32.768 kHz crystal; load capacitance not stated",
+      "generic": "32.768kHz",
+      "kind": "crystal",
+      "limits": [
+        {
+          "name": "frequency",
+          "type": "nominal",
+          "unit": "Hz",
+          "value": 32768.0
+        }
+      ],
+      "package": "2012-2",
+      "refs": [
+        "Y1"
+      ],
+      "value": "32.768KHz"
+    },
+    {
+      "description": "40 MHz crystal; load capacitance not stated",
+      "generic": "40MHz",
+      "kind": "crystal",
+      "limits": [
+        {
+          "name": "frequency",
+          "type": "nominal",
+          "unit": "Hz",
+          "value": 40000000.0
+        }
+      ],
+      "package": "2520-4",
+      "refs": [
+        "Y2"
+      ],
+      "value": "40MHz"
+    }
+  ],
+  "name": "watchy",
+  "parts_list": "WatchyBOM.csv",
+  "pcb": "Watchy.kicad_pcb",
+  "schematic": "Watchy.kicad_sch",
+  "source": "watchy"
+}

@@ -1,0 +1,45 @@
+{
+  "description": "53 uH custom-wound toroid; see the schematic",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb L1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv L1, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch L1, symbol Device:L",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/inductor_toroid_d32.8mm_4mm2",
+  "kind": "power_inductor",
+  "limits": [
+    {
+      "name": "inductance",
+      "type": "nominal",
+      "unit": "H",
+      "value": 5.3e-05
+    }
+  ],
+  "package": "toroid-32.8mm",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "53uH custom"
+}

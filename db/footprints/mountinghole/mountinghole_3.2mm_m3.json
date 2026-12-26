@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint MountingHole:MountingHole_3.2mm_M3",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pads": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb, footprint MountingHole:MountingHole_3.2mm_M3",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "MountingHole:MountingHole_3.2mm_M3"
+}

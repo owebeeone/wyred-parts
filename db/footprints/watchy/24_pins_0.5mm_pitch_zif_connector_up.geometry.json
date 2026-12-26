@@ -1,0 +1,33 @@
+{
+  "drawings": [
+    {"angle": 0.0, "at": [0.18, 5.88], "kind": "text", "layer": "front_fab", "size": [1.0, 1.0], "text": "{value}", "upright": true, "width": 0.15}
+  ],
+  "pads": [
+    {"angle": 0.0, "at": [5.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "1", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [5.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "2", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [4.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "3", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [4.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "4", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [3.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "5", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [3.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "6", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [2.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "7", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [2.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "8", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [1.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "9", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [1.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "10", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [0.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "11", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [0.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "12", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-0.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "13", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-0.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "14", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-1.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "15", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-1.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "16", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-2.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "17", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-2.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "18", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-3.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "19", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-3.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "20", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-4.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "21", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-4.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "22", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-5.25, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "23", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-5.75, 2.35], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "24", "paste": ["front"], "shape": "rect", "size": [0.3, 1.3]},
+    {"angle": 0.0, "at": [-7.4, 0.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "M", "paste": ["front"], "shape": "rect", "size": [2.0, 3.0]},
+    {"angle": 0.0, "at": [7.4, 0.0], "copper": ["front"], "kind": "smd", "mask": ["front"], "number": "M", "paste": ["front"], "shape": "rect", "size": [2.0, 3.0]}
+  ]
+}

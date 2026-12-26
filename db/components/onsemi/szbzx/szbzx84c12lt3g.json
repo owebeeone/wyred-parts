@@ -1,0 +1,50 @@
+{
+  "description": "12 V Zener diode",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb D3",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D3",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv D3, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch D3, symbol Project:D_Zener",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "diode_smd/d_sot-23_ank",
+  "kind": "zener_diode",
+  "limits": [
+    {
+      "name": "zener_voltage",
+      "type": "nominal",
+      "unit": "V",
+      "value": 12.0
+    }
+  ],
+  "maker": "onsemi",
+  "mpn": "SZBZX84C12LT3G",
+  "package": "SOT-23",
+  "pins": [
+    {
+      "name": "K",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "A",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Crystal.pretty/Crystal_SMD_2012-2Pin_2.0x1.2mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Crystal.pretty/Crystal_SMD_2012-2Pin_2.0x1.2mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+}

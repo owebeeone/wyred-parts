@@ -1,0 +1,55 @@
+{
+  "description": "8 MHz ceramic resonator",
+  "evidence": {
+    "footprint": {
+      "ref": "kicad/mppt-2420-hc.kicad_pcb Y1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "identity": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv Y1",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "limits": {
+      "ref": "build/mppt-2420-hc_bom_(hv_supply,can).csv Y1, value and remarks",
+      "source": "libre-solar-mppt-2420-hc"
+    },
+    "pins": {
+      "ref": "kicad/mppt-2420-hc.sch Y1, symbol Project:Resonator",
+      "source": "libre-solar-mppt-2420-hc"
+    }
+  },
+  "footprint": "libresolar/resonator_murata_cstne",
+  "kind": "resonator",
+  "limits": [
+    {
+      "name": "frequency",
+      "type": "nominal",
+      "unit": "Hz",
+      "value": 8000000.0
+    }
+  ],
+  "maker": "murata",
+  "mpn": "CSTNE8M00GH5C000R0",
+  "package": "3-pad",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "signal"
+    },
+    {
+      "name": "3",
+      "number": "3",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

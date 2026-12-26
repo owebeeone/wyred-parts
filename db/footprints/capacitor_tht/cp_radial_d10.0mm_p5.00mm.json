@@ -1,0 +1,21 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Capacitor_THT.pretty/CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "pads": {
+      "ref": "Capacitor_THT.pretty/CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+}
