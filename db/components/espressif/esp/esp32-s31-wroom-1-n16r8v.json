@@ -1,0 +1,362 @@
+{
+  "datasheet": {
+    "revision": "v0.5 (preliminary)",
+    "sha256": "c4ac564837a878a2087863ebacf9e8e08e32109d67d3ffabd8dbe5892e5401e8",
+    "url": "https://documentation.espressif.com/esp32-s31-wroom-1_wroom-1u_datasheet_en.pdf"
+  },
+  "description": "2.4 GHz Wi-Fi 6, Bluetooth and 802.15.4 module, 16 MB flash and PSRAM. From a preliminary datasheet: check again before ordering. Supply current is what the supply must be able to give",
+  "evidence": {
+    "footprint": {
+      "ref": "figure 11-1",
+      "source": "maker-datasheet"
+    },
+    "identity": {
+      "ref": "table 1-1, ordering codes",
+      "source": "maker-datasheet"
+    },
+    "limits": {
+      "ref": "table 6-2",
+      "source": "maker-datasheet"
+    },
+    "pins": {
+      "ref": "table 3-1",
+      "source": "maker-datasheet"
+    }
+  },
+  "footprint": "espressif/esp32-s31-wroom-1",
+  "kind": "microcontroller_module",
+  "limits": [
+    {
+      "name": "supply_voltage_min",
+      "type": "operating_min",
+      "unit": "V",
+      "value": 3.0
+    },
+    {
+      "name": "supply_voltage_max",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 3.6
+    },
+    {
+      "name": "supply_current",
+      "type": "operating_min",
+      "unit": "A",
+      "value": 0.6
+    }
+  ],
+  "maker": "espressif",
+  "mpn": "ESP32-S31-WROOM-1-N16R8V",
+  "package": "ESP32-S31-WROOM-1",
+  "pins": [
+    {
+      "name": "GND",
+      "number": "1",
+      "role": "ground"
+    },
+    {
+      "name": "3V3",
+      "number": "2",
+      "role": "power_in"
+    },
+    {
+      "name": "EN",
+      "number": "3",
+      "role": "signal"
+    },
+    {
+      "name": "IO2",
+      "number": "4",
+      "role": "signal"
+    },
+    {
+      "name": "IO3",
+      "number": "5",
+      "role": "signal"
+    },
+    {
+      "name": "IO4",
+      "number": "6",
+      "role": "signal"
+    },
+    {
+      "name": "IO5",
+      "number": "7",
+      "role": "signal"
+    },
+    {
+      "name": "IO0",
+      "number": "8",
+      "role": "signal"
+    },
+    {
+      "name": "IO1",
+      "number": "9",
+      "role": "signal"
+    },
+    {
+      "name": "IO6",
+      "number": "10",
+      "role": "signal"
+    },
+    {
+      "name": "IO7",
+      "number": "11",
+      "role": "signal"
+    },
+    {
+      "name": "IO35",
+      "number": "12",
+      "role": "signal"
+    },
+    {
+      "name": "IO33",
+      "number": "13",
+      "role": "signal"
+    },
+    {
+      "name": "IO34",
+      "number": "14",
+      "role": "signal"
+    },
+    {
+      "name": "IO20",
+      "number": "15",
+      "role": "signal"
+    },
+    {
+      "name": "IO21",
+      "number": "16",
+      "role": "signal"
+    },
+    {
+      "name": "IO22",
+      "number": "17",
+      "role": "signal"
+    },
+    {
+      "name": "IO23",
+      "number": "18",
+      "role": "signal"
+    },
+    {
+      "name": "IO24",
+      "number": "19",
+      "role": "signal"
+    },
+    {
+      "name": "IO25",
+      "number": "20",
+      "role": "signal"
+    },
+    {
+      "name": "IO36",
+      "number": "21",
+      "role": "signal"
+    },
+    {
+      "name": "IO37",
+      "number": "22",
+      "role": "signal"
+    },
+    {
+      "name": "IO38",
+      "number": "23",
+      "role": "signal"
+    },
+    {
+      "name": "IO39",
+      "number": "24",
+      "role": "signal"
+    },
+    {
+      "name": "IO40",
+      "number": "25",
+      "role": "signal"
+    },
+    {
+      "name": "IO60",
+      "number": "26",
+      "role": "signal"
+    },
+    {
+      "name": "IO61",
+      "number": "27",
+      "role": "signal"
+    },
+    {
+      "name": "IO42",
+      "number": "28",
+      "role": "signal"
+    },
+    {
+      "name": "IO43",
+      "number": "29",
+      "role": "signal"
+    },
+    {
+      "name": "IO44",
+      "number": "30",
+      "role": "signal"
+    },
+    {
+      "name": "IO45",
+      "number": "31",
+      "role": "signal"
+    },
+    {
+      "name": "IO46",
+      "number": "32",
+      "role": "signal"
+    },
+    {
+      "name": "IO47",
+      "number": "33",
+      "role": "signal"
+    },
+    {
+      "name": "IO54",
+      "number": "34",
+      "role": "signal"
+    },
+    {
+      "name": "IO55",
+      "number": "35",
+      "role": "signal"
+    },
+    {
+      "name": "RX0",
+      "number": "36",
+      "role": "signal"
+    },
+    {
+      "name": "TX0",
+      "number": "37",
+      "role": "signal"
+    },
+    {
+      "name": "IO56",
+      "number": "38",
+      "role": "signal"
+    },
+    {
+      "name": "IO57",
+      "number": "39",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "40",
+      "role": "ground"
+    },
+    {
+      "name": "GND",
+      "number": "41",
+      "role": "ground"
+    },
+    {
+      "name": "IO8",
+      "number": "42",
+      "role": "signal"
+    },
+    {
+      "name": "IO9",
+      "number": "43",
+      "role": "signal"
+    },
+    {
+      "name": "IO10",
+      "number": "44",
+      "role": "signal"
+    },
+    {
+      "name": "IO11",
+      "number": "45",
+      "role": "signal"
+    },
+    {
+      "name": "IO12",
+      "number": "46",
+      "role": "signal"
+    },
+    {
+      "name": "IO13",
+      "number": "47",
+      "role": "signal"
+    },
+    {
+      "name": "IO14",
+      "number": "48",
+      "role": "signal"
+    },
+    {
+      "name": "IO15",
+      "number": "49",
+      "role": "signal"
+    },
+    {
+      "name": "IO16",
+      "number": "50",
+      "role": "signal"
+    },
+    {
+      "name": "IO17",
+      "number": "51",
+      "role": "signal"
+    },
+    {
+      "name": "IO18",
+      "number": "52",
+      "role": "signal"
+    },
+    {
+      "name": "IO19",
+      "number": "53",
+      "role": "signal"
+    },
+    {
+      "name": "DM",
+      "number": "54",
+      "role": "signal"
+    },
+    {
+      "name": "DP",
+      "number": "55",
+      "role": "signal"
+    },
+    {
+      "name": "IO48",
+      "number": "56",
+      "role": "signal"
+    },
+    {
+      "name": "IO49",
+      "number": "57",
+      "role": "signal"
+    },
+    {
+      "name": "IO50",
+      "number": "58",
+      "role": "signal"
+    },
+    {
+      "name": "IO51",
+      "number": "59",
+      "role": "signal"
+    },
+    {
+      "name": "IO52",
+      "number": "60",
+      "role": "signal"
+    },
+    {
+      "name": "IO53",
+      "number": "61",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0
+}

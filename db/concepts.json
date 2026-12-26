@@ -193,6 +193,12 @@
       "integrated_circuit"
     ]
   },
+  "microcontroller_module": {
+    "name": "Microcontroller module",
+    "parents": [
+      "microcontroller"
+    ]
+  },
   "modular_jack": {
     "name": "Modular jack (RJ45)",
     "parents": [

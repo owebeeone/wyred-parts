@@ -1,0 +1,66 @@
+{
+  "description": "10uF 25 V X5R 0805 chip capacitor, 10 %",
+  "evidence": {
+    "footprint": {
+      "ref": "C15850, title and description",
+      "source": "lcsc-catalogue"
+    },
+    "identity": {
+      "ref": "C15850, title and description",
+      "source": "lcsc-catalogue"
+    },
+    "limits": {
+      "ref": "C15850, title and description",
+      "source": "lcsc-catalogue"
+    },
+    "pins": {
+      "ref": "C15850, title and description",
+      "source": "lcsc-catalogue"
+    },
+    "suppliers": {
+      "ref": "C15850, title and description",
+      "source": "lcsc-catalogue"
+    }
+  },
+  "footprint": "capacitor_smd/c_0805_2012metric",
+  "kind": "ceramic_capacitor",
+  "limits": [
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 1e-05
+    },
+    {
+      "name": "voltage_rating",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 25.0
+    }
+  ],
+  "maker": "samsung",
+  "mpn": "CL21A106KAYNNNE",
+  "package": "0805",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C15850",
+      "supplier": "lcsc"
+    }
+  ]
+}

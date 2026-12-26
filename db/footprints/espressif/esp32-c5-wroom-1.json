@@ -1,0 +1,65 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "ESP32-C5-WROOM-1 datasheet v1.3, figure 11-1. It shows small vias between the nine ground squares without a size; here there are twelve, 0.2 mm holes",
+      "source": "maker-datasheet"
+    },
+    "model": {
+      "ref": "ESP32-C5-WROOM-1 datasheet v1.3, figure 10-1; the aerial's path is only indicated",
+      "source": "maker-datasheet"
+    },
+    "pads": {
+      "ref": "ESP32-C5-WROOM-1 datasheet v1.3, figure 11-1. It shows small vias between the nine ground squares without a size; here there are twelve, 0.2 mm holes",
+      "source": "maker-datasheet"
+    }
+  },
+  "model": {
+    "args": {
+      "antenna": 6.5,
+      "board": 0.8,
+      "can_from_end": 0.5,
+      "can_x": 15.8,
+      "can_y": 19.7,
+      "height": 3.3,
+      "size_x": 18,
+      "size_y": 27.5
+    },
+    "shape": "wyred_parts.shapes:RadioModule"
+  },
+  "pads": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Espressif:ESP32-C5-WROOM-1"
+}

@@ -1,0 +1,77 @@
+{
+  "datasheet": {
+    "revision": "Rev.O",
+    "sha256": "b51bbd445a6f5a6f4de514c1ee808b0fec73c185e660086b48bdf04a6b5af68b",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/bbbd7bdeb4524bf824625ed8cadb10d6.pdf"
+  },
+  "description": "Two-way surge diode for a 5 V line, 15 pF",
+  "evidence": {
+    "footprint": {
+      "ref": "page 4, package SOD-523",
+      "source": "maker-datasheet"
+    },
+    "identity": {
+      "ref": "page 1",
+      "source": "maker-datasheet"
+    },
+    "limits": {
+      "ref": "page 2",
+      "source": "maker-datasheet"
+    },
+    "pins": {
+      "ref": "page 1: both ends are alike",
+      "source": "maker-datasheet"
+    },
+    "suppliers": {
+      "ref": "C383211: maker and number",
+      "source": "lcsc-catalogue"
+    }
+  },
+  "footprint": "diode_smd/d_sod-523",
+  "kind": "esd_protection",
+  "limits": [
+    {
+      "name": "working_voltage",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 5.0
+    },
+    {
+      "name": "clamping_voltage",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 18.6
+    },
+    {
+      "name": "capacitance",
+      "type": "nominal",
+      "unit": "F",
+      "value": 1.5e-11
+    }
+  ],
+  "maker": "lrc",
+  "mpn": "LESD5D5.0CT1G",
+  "package": "SOD-523",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C383211",
+      "supplier": "lcsc"
+    }
+  ]
+}

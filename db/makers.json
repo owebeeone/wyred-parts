@@ -47,6 +47,9 @@
   "littelfuse": {
     "name": "Littelfuse"
   },
+  "lrc": {
+    "name": "Leshan Radio (LRC)"
+  },
   "molex": {
     "name": "Molex"
   },
@@ -68,11 +71,17 @@
   "raspberry-pi": {
     "name": "Raspberry Pi"
   },
+  "samsung": {
+    "name": "Samsung Electro-Mechanics"
+  },
   "shou-han": {
     "name": "SHOU HAN"
   },
   "st": {
     "name": "STMicroelectronics"
+  },
+  "sunlord": {
+    "name": "Sunlord"
   },
   "taiyo-yuden": {
     "name": "Taiyo Yuden"

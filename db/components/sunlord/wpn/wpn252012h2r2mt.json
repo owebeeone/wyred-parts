@@ -1,0 +1,83 @@
+{
+  "datasheet": {
+    "revision": "WPN09150000 rev 01",
+    "sha256": "1e28cb64ec3ad207e0ae8b41e36e2cd0f544bda84c8d54de11e9f0fbb0c2fb67",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/WPN252012H-Series.pdf"
+  },
+  "description": "2.2 uH power inductor, 2.5 x 2.0 mm",
+  "evidence": {
+    "footprint": {
+      "ref": "table 5-1: a 0.80, b 0.85, c 2.0, the same as KiCad's SWPA252012S",
+      "source": "maker-datasheet"
+    },
+    "identity": {
+      "ref": "item 12",
+      "source": "maker-datasheet"
+    },
+    "limits": {
+      "ref": "item 12",
+      "source": "maker-datasheet"
+    },
+    "pins": {
+      "ref": "section 5",
+      "source": "maker-datasheet"
+    },
+    "suppliers": {
+      "ref": "C98350: maker and number",
+      "source": "lcsc-catalogue"
+    }
+  },
+  "footprint": "inductor_smd/l_sunlord_swpa252012s",
+  "kind": "power_inductor",
+  "limits": [
+    {
+      "name": "inductance",
+      "type": "nominal",
+      "unit": "H",
+      "value": 2.2e-06
+    },
+    {
+      "name": "saturation_current",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 2.6
+    },
+    {
+      "name": "current_rating",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 1.9
+    },
+    {
+      "name": "dc_resistance",
+      "type": "absolute_max",
+      "unit": "ohm",
+      "value": 0.12
+    }
+  ],
+  "maker": "sunlord",
+  "mpn": "WPN252012H2R2MT",
+  "package": "252012",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C98350",
+      "supplier": "lcsc"
+    }
+  ]
+}

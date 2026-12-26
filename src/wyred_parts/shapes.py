@@ -448,3 +448,46 @@ class BoxSocket(ad.CompositeShape):
             items.append((("contact", n + 1), METAL, (c - 0.1, a, 0), (c + 0.1, b, 0.2)))
         return blocks(items, maker)
 
+
+
+@ad.shape
+@ad.datatree
+class RadioModule(ad.CompositeShape):
+    """A radio module: a small circuit board with a metal can and a printed aerial at +y."""
+
+    size_x: float = ad.dtfield(18.0, "Along x")
+    size_y: float = ad.dtfield(25.5, "Along y, aerial included")
+    height: float = ad.dtfield(3.1, "Top of the can above the board it sits on")
+    board: float = ad.dtfield(0.8, "Thickness of the module's own board")
+    can_x: float = ad.dtfield(15.8, "Can size along x")
+    can_y: float = ad.dtfield(17.6, "Can size along y")
+    can_from_end: float = ad.dtfield(1.05, "From the end without the aerial to the can")
+    antenna: float = ad.dtfield(6.0, "Length of the end that holds the aerial")
+    detail: str = level()
+
+    @ad.anchor("Middle of the aerial's end, z pointing away from the module.")
+    def aerial(self) -> ad.GMatrix:
+        return ad.translate((0, self.size_y / 2, self.board / 2)) * ad.rotX(-90)
+
+    def build(self) -> ad.Maker:
+        x, y, t = self.size_x / 2, self.size_y / 2, self.board
+        low = self.can_from_end - y
+        items = [around("board", BLACK, self.size_x, self.size_y, 0, t)]
+        if self.detail == "full":
+            # a folded strip: uprights joined at the top and the bottom in turn
+            wide, high, step = 0.6, self.antenna - 1.0, (self.size_x - 3.0) / 8
+            foot = y - self.antenna + 0.5
+            for n in range(9):
+                c = 1.5 - x + n * step
+                items.append((("aerial", n), GOLD, (c - wide / 2, foot, t),
+                              (c + wide / 2, foot + high, t + 0.03)))
+                if n < 8:
+                    at = foot + high - wide if n % 2 == 0 else foot
+                    items.append((("fold", n), GOLD, (c + wide / 2, at, t),
+                                  (c + step - wide / 2, at + wide, t + 0.03)))
+        maker = blocks(items)
+        if self.detail != "full":
+            return blocks([("can", METAL, (-self.can_x / 2, low, t),
+                            (self.can_x / 2, low + self.can_y, self.height))], maker)
+        return place(maker, tapered(self.can_x, self.can_y, self.height - t, 0.1), "can", METAL,
+                     ad.translate((0, low + self.can_y / 2, t)))

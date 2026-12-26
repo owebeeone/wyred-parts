@@ -15,6 +15,8 @@
 8. geometry — each way a pad or drawing can be wrong is refused, every shipped
              footprint has geometry, and copies that differ are reported.
 9. boards  — every reference on the three boards has a part, or a reason.
+10. modules — the ESP32 modules have the pins of the datasheet's own tables, and pads
+             at the distances its drawings state.
 """
 
 from __future__ import annotations
@@ -336,17 +338,19 @@ def test_import() -> None:
 
 RT9080 = "generic/ldo_regulator/sot-23-5/rt9080-33"
 UMW, BUCK = "umw/xc6206p332mr", "ti/lmr16006xddcr"
+TLV = "ti/tlv62569dbvr"
 NEEDS = [
-    ("voltage_regulator", {}, [RT9080, BUCK, UMW], []),
+    ("voltage_regulator", {}, [RT9080, BUCK, TLV, UMW], []),
     ("ldo_regulator", {}, [RT9080, UMW], []),
     ("voltage_regulator", {"output_voltage": (3.3, 3.3)},
-     [RT9080, UMW], [BUCK]),
+     [RT9080, UMW], [BUCK, TLV]),
     ("voltage_regulator", {"output_current": (0.2, None),
                            "input_voltage_max": (12.0, None)},
      [BUCK], [RT9080, UMW]),
-    # 0.6 A is recorded and too small, so the buck is excluded, not unknown.
+    # 0.6 A is recorded and too small, so that buck is excluded, not unknown. The other's
+    # output is set by resistors, so no output voltage is recorded for it.
     ("switching_regulator", {"output_current": (1.0, None),
-                             "output_voltage": (5.0, 5.0)}, [], []),
+                             "output_voltage": (5.0, 5.0)}, [], [TLV]),
 ]
 
 
@@ -505,8 +509,8 @@ def test_geometry() -> None:
     with_shape = [rec for rec in found.values()
                   if rec["geometry"]["pads"] or rec["geometry"]["drawings"]]
     # The one empty footprint is a placeholder on the MPPT board.
-    expect("geometry: all 84 footprints have it, one of them empty",
-           (len(found), len(with_shape)) == (84, 83),
+    expect("geometry: all 89 footprints have it, one of them empty",
+           (len(found), len(with_shape)) == (89, 88),
            "%d, %d" % (len(found), len(with_shape)))
 
 
@@ -523,10 +527,64 @@ def test_boards() -> None:
                bool(items) and not bad, str(bad))
 
 
+# Table 3-1 of each datasheet (C5 v1.3, S31 v0.5), read from the table itself and not from
+# the records: every pin's name, then its number.
+_C5 = """GND 1, 3V3 2, EN 3, IO2 4, IO3 5, IO0 6, IO1 7, IO6 8, IO7 9, IO8 10, IO9 11,
+IO10 12, IO13 13, IO14 14, IO28 15, IO5 16, IO4 17, IO27 18, NC/IO15 19, NC 20, IO23 21,
+NC 22, IO24 23, RX0 24, TX0 25, IO25 26, IO26 27, GND 28, EPAD 29"""
+_S31 = """GND 1, 3V3 2, EN 3, IO2 4, IO3 5, IO4 6, IO5 7, IO0 8, IO1 9, IO6 10, IO7 11,
+IO35 12, IO33 13, IO34 14, IO20 15, IO21 16, IO22 17, IO23 18, IO24 19, IO25 20, IO36 21,
+IO37 22, IO38 23, IO39 24, IO40 25, IO60 26, IO61 27, IO42 28, IO43 29, IO44 30, IO45 31,
+IO46 32, IO47 33, IO54 34, IO55 35, RX0 36, TX0 37, IO56 38, IO57 39, GND 40, GND 41,
+IO8 42, IO9 43, IO10 44, IO11 45, IO12 46, IO13 47, IO14 48, IO15 49, IO16 50, IO17 51,
+IO18 52, IO19 53, DM 54, DP 55, IO48 56, IO49 57, IO50 58, IO51 59, IO52 60, IO53 61"""
+
+
+def test_modules() -> None:
+    parts, prints = load().parts(), load().by_id(layout.FOOTPRINT)
+    for name, link, table in (("esp32-c5-wroom-1-n8r8", "esp32-c5-wroom-1", _C5),
+                              ("esp32-s31-wroom-1-n16r8v", "esp32-s31-wroom-1", _S31)):
+        want = {n: a for a, n in (row.split() for row in table.split(","))}
+        have = {p["number"]: p["name"] for p in parts["espressif/" + name]["pins"]}
+        expect("modules: %s has the datasheet's %d pins" % (link, len(want)), have == want)
+        shape = prints["espressif/" + link]["geometry"]
+        at: Dict[str, List[List[float]]] = {}
+        for p in shape["pads"]:
+            if p["kind"] == "smd":
+                at.setdefault(p["number"], []).append(p["at"])
+        outline = next(d for d in shape["drawings"]
+                       if d["layer"] == "front_fab" and d["kind"] == "polygon")["points"]
+        left, low = (min(q[k] for q in outline) for k in (0, 1))
+        width, top = (max(q[k] for q in outline) for k in (0, 1))
+
+        def far(a: str, b: str, k: int) -> float:
+            return round(abs(at[a][0][k] - at[b][0][k]), 4)
+
+        c5 = link == "esp32-c5-wroom-1"
+        ground = "29" if c5 else "41"
+        middle = [sum(q[k] for q in at[ground]) / 9 for k in (0, 1)]
+        found = [round(width - left, 4), round(top - low, 4), round(top - at["1"][0][1], 4),
+                 far("1", "14", 1), far("1", "2", 1), len(at[ground]),
+                 round(middle[0] - left, 4), round(middle[1] - low, 4)]
+        if c5:                                          # figure 11-1
+            stated = [18, 27.5, 7.99, 16.51, 1.27, 9, 9.8298, 10.922]
+            found += [far("1", "28", 0), far("15", "28", 1), far("14", "15", 1)]
+            stated += [17.5, 16.51, 0]
+        else:                                           # figure 11-1
+            stated = [18, 25.5, 7.49, 16.51, 1.27, 9, 7.5, 10.29]
+            found += [far("1", "40", 0), far("27", "40", 1), far("14", "27", 1),
+                      far("15", "26", 0), round(at["15"][0][0] - left, 4), far("42", "49", 0),
+                      far("50", "55", 1), far("50", "61", 0), far("56", "61", 1),
+                      round(at["42"][0][1] - middle[1], 4)]
+            stated += [17.5, 16.51, 0, 13.97, 2.015, 5.6, 4, 5.2, 4, 2.6]
+        expect("modules: %s pads stand where the drawing says" % link, found == stated,
+               "%s, not %s" % (found, stated))
+
+
 def main() -> int:
     for test in (test_fence, test_layout, test_shipped, test_codes,
                  test_review, test_load, test_import, test_find, test_models,
-                 test_geometry, test_boards):
+                 test_geometry, test_boards, test_modules):
         test()
     print("RESULT: %s (%d failure(s))"
           % ("FAIL" if FAILURES else "PASS", len(FAILURES)))

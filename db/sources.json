@@ -5,6 +5,18 @@
     "title": "Easyduino open devboards",
     "url": "https://github.com/Hanqaqa/Easyduino"
   },
+  "espressif-esp32-c5-devkitc": {
+    "licence": "Not stated. Facts only, nothing copied",
+    "revision": "V1.2",
+    "title": "ESP32-C5-DevKitC-1 schematic",
+    "url": "https://dl.espressif.com/dl/schematics/SCH_ESP32-C5-DevkitC-1_V1.2_20250211.pdf"
+  },
+  "espressif-esp32-s31-coreboard": {
+    "licence": "Not stated. Facts only, nothing copied",
+    "revision": "V1.0",
+    "title": "ESP32-S31-Function-CoreBoard-1 schematic",
+    "url": "https://dl.espressif.com/schematics/esp32-s31-function-coreboard-1-schematics.pdf"
+  },
   "kicad-3dmodels": {
     "licence": "CC-BY-SA-4.0 with KiCad libraries exception",
     "revision": "as installed with KiCad 10.0.4",
@@ -34,6 +46,12 @@
     "revision": "b1c11fee826d40b0465eae3dd58a15a336be2d7c",
     "title": "Libre Solar MPPT 2420 HC",
     "url": "https://github.com/LibreSolar/mppt-2420-hc"
+  },
+  "maker-datasheet": {
+    "licence": "Not stated. Facts only, nothing copied",
+    "revision": "as named in each record or reference",
+    "title": "The part maker's own datasheet, named in the part's record",
+    "url": "https://www.espressif.com"
   },
   "watchy": {
     "licence": "MIT",

@@ -1,0 +1,98 @@
+{
+  "datasheet": {
+    "revision": "SLVSDG1C",
+    "sha256": "09b7433e90311c1814d60cae392ea1f18cd93f4a355d7d6c10ca41187af9f93f",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv62569.pdf"
+  },
+  "description": "2 A step-down switching regulator with adjustable output, 0.6 V feedback",
+  "evidence": {
+    "footprint": {
+      "ref": "package DBV",
+      "source": "maker-datasheet"
+    },
+    "identity": {
+      "ref": "title page and package table",
+      "source": "maker-datasheet"
+    },
+    "limits": {
+      "ref": "sections 6.3 and 6.5",
+      "source": "maker-datasheet"
+    },
+    "pins": {
+      "ref": "section 5, DBV package",
+      "source": "maker-datasheet"
+    },
+    "suppliers": {
+      "ref": "C141836: maker and number",
+      "source": "lcsc-catalogue"
+    }
+  },
+  "footprint": "package_to_sot_smd/sot-23-5",
+  "kind": "buck_regulator",
+  "limits": [
+    {
+      "name": "input_voltage_min",
+      "type": "operating_min",
+      "unit": "V",
+      "value": 2.5
+    },
+    {
+      "name": "input_voltage_max",
+      "type": "operating_max",
+      "unit": "V",
+      "value": 5.5
+    },
+    {
+      "name": "output_current",
+      "type": "operating_max",
+      "unit": "A",
+      "value": 2.0
+    },
+    {
+      "name": "feedback_voltage",
+      "type": "nominal",
+      "unit": "V",
+      "value": 0.6
+    }
+  ],
+  "maker": "ti",
+  "mpn": "TLV62569DBVR",
+  "package": "SOT-23-5",
+  "pins": [
+    {
+      "name": "EN",
+      "number": "1",
+      "role": "signal"
+    },
+    {
+      "name": "GND",
+      "number": "2",
+      "role": "ground"
+    },
+    {
+      "name": "SW",
+      "number": "3",
+      "role": "power_out"
+    },
+    {
+      "name": "VIN",
+      "number": "4",
+      "role": "power_in"
+    },
+    {
+      "name": "FB",
+      "number": "5",
+      "role": "signal"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "suppliers": [
+    {
+      "code": "C141836",
+      "supplier": "lcsc"
+    }
+  ]
+}

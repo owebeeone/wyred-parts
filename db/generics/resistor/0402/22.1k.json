@@ -1,0 +1,45 @@
+{
+  "description": "22.1k 0402 chip resistor, 1 %",
+  "evidence": {
+    "footprint": {
+      "ref": "Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "limits": {
+      "ref": "sheet with the TLV62569, 22.1K(1%)",
+      "source": "espressif-esp32-s31-coreboard"
+    },
+    "pins": {
+      "ref": "Device:R",
+      "source": "kicad-symbols"
+    }
+  },
+  "footprint": "resistor_smd/r_0402_1005metric",
+  "kind": "resistor",
+  "limits": [
+    {
+      "name": "resistance",
+      "type": "nominal",
+      "unit": "ohm",
+      "value": 22100.0
+    }
+  ],
+  "package": "0402",
+  "pins": [
+    {
+      "name": "1",
+      "number": "1",
+      "role": "passive"
+    },
+    {
+      "name": "2",
+      "number": "2",
+      "role": "passive"
+    }
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "value": "22.1k"
+}

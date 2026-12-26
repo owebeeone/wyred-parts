@@ -1,0 +1,34 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Inductor_SMD.pretty/L_Sunlord_SWPA252012S.kicad_mod",
+      "source": "kicad-footprints"
+    },
+    "model": {
+      "ref": "Sunlord WPN252012H, Table 5-1: A, B, C and D",
+      "source": "maker-datasheet"
+    },
+    "pads": {
+      "ref": "Inductor_SMD.pretty/L_Sunlord_SWPA252012S.kicad_mod",
+      "source": "kicad-footprints"
+    }
+  },
+  "model": {
+    "args": {
+      "end": 0.8,
+      "height": 1.2,
+      "length": 2.5,
+      "width": 2.0
+    },
+    "shape": "wyred_parts.shapes:ChipInductor"
+  },
+  "pads": [
+    "1",
+    "2"
+  ],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "Inductor_SMD:L_Sunlord_SWPA252012S"
+}
