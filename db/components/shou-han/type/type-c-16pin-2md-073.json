@@ -1,13 +1,18 @@
 {
-  "description": "USB-C receptacle, USB 2.0 pins only",
+  "datasheet": {
+    "revision": "A",
+    "sha256": "fe10da58945c9782ffe489b2079893a9baf90ff234efa4906e5e02744735e8f5",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/2d53d8d8199c9dd6666d9bc9ac7c3a1e.pdf"
+  },
+  "description": "USB-C receptacle, USB 2.0 pins only. Its drawing gives the same board layout as the G-Switch GT-USB-7010ASV, whose footprint is used",
   "evidence": {
     "footprint": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb J1",
       "source": "easyduino"
     },
     "identity": {
-      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J1, value USB_C_Receptacle_USB2.0; maker and number read from the footprint name",
-      "source": "easyduino"
+      "ref": "C2765186, the code in the board's parts list: maker and number",
+      "source": "lcsc-catalogue"
     },
     "pins": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch J1, symbol Connector:USB_C_Receptacle_USB2.0",
@@ -20,8 +25,8 @@
   },
   "footprint": "connector_usb/usb_c_receptacle_g-switch_gt-usb-7010asv",
   "kind": "usb_c_receptacle",
-  "maker": "g-switch",
-  "mpn": "GT-USB-7010ASV",
+  "maker": "shou-han",
+  "mpn": "TYPE-C 16PIN 2MD(073)",
   "package": "SMD",
   "pins": [
     {

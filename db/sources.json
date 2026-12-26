@@ -23,6 +23,12 @@
     "title": "KiCad symbol library 10.0.4",
     "url": "https://gitlab.com/kicad/libraries/kicad-symbols"
   },
+  "lcsc-catalogue": {
+    "licence": "Not stated. Facts only, nothing copied",
+    "revision": "product pages as read on 2026-12-26",
+    "title": "LCSC product catalogue",
+    "url": "https://www.lcsc.com"
+  },
   "libre-solar-mppt-2420-hc": {
     "licence": "CERN-OHL-W-2.0",
     "revision": "b1c11fee826d40b0465eae3dd58a15a336be2d7c",

@@ -1,9 +1,18 @@
 {
-  "description": "12 MHz crystal; load capacitance not stated",
+  "datasheet": {
+    "revision": "not stated",
+    "sha256": "7bc18549e407d8e381075b0f5fc696e48cf0fa060aeee67971925f43cfdfbb8b",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a84bd8d530dd46e4b0f6d0ee59d8a89c.pdf"
+  },
+  "description": "12 MHz crystal, listed by the supplier with a 20 pF load. The datasheet covers the whole YSX321SL series",
   "evidence": {
     "footprint": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb Y1",
       "source": "easyduino"
+    },
+    "identity": {
+      "ref": "C9002, the code in the board's parts list: maker and number",
+      "source": "lcsc-catalogue"
     },
     "limits": {
       "ref": "Raspberry Pi Pico 2040/ProductionFiles/BOM/Easyduino_RP2040_BOM.csv Y1, value and remarks",
@@ -28,6 +37,8 @@
       "value": 12000000.0
     }
   ],
+  "maker": "yxc",
+  "mpn": "X322512MSB4SI",
   "package": "3225-4",
   "pins": [
     {
@@ -60,6 +71,5 @@
       "code": "C9002",
       "supplier": "lcsc"
     }
-  ],
-  "value": "12MHz"
+  ]
 }

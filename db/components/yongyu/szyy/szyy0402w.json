@@ -1,9 +1,18 @@
 {
-  "description": "LED known only by its LCSC code; colour not stated",
+  "datasheet": {
+    "revision": "A.1, 2015-3-1",
+    "sha256": "57b2373e1266c07b7e98218863d6bbdf73abf654e45ad3249b46ecdc9f20479f",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/9cf77a5549c7aa7e39a5551c0d3b89e7.pdf"
+  },
+  "description": "White 0402 LED",
   "evidence": {
     "footprint": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb D2",
       "source": "easyduino"
+    },
+    "identity": {
+      "ref": "C434448, the code in the board's parts list: maker and number",
+      "source": "lcsc-catalogue"
     },
     "pins": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch D2, symbol Device:LED",
@@ -16,6 +25,8 @@
   },
   "footprint": "led_smd/led_0402_1005metric",
   "kind": "led",
+  "maker": "yongyu",
+  "mpn": "SZYY0402W",
   "package": "0402",
   "pins": [
     {
@@ -38,6 +49,5 @@
       "code": "C434448",
       "supplier": "lcsc"
     }
-  ],
-  "value": "lcsc-c434448"
+  ]
 }

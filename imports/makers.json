@@ -80,6 +80,9 @@
   "raspberry-pi": {
     "name": "Raspberry Pi"
   },
+  "shou-han": {
+    "name": "SHOU HAN"
+  },
   "st": {
     "aliases": [
       "ST Microelectronics"
@@ -104,10 +107,19 @@
   "torex": {
     "name": "Torex Semiconductor"
   },
+  "umw": {
+    "name": "UMW"
+  },
   "winbond": {
     "name": "Winbond"
   },
   "yageo": {
     "name": "Yageo"
+  },
+  "yongyu": {
+    "name": "Yongyu Photoelectric"
+  },
+  "yxc": {
+    "name": "YXC"
   }
 }

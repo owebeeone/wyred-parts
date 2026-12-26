@@ -71,19 +71,19 @@
     },
     "D1": {
       "footprint": "diode_smd/d_sod-123",
-      "part": "generic/schottky_diode/sod-123/lcsc-c8598"
+      "part": "jscj/b5819w-sl"
     },
     "D2": {
       "footprint": "led_smd/led_0402_1005metric",
-      "part": "generic/led/0402/lcsc-c434448"
+      "part": "yongyu/szyy0402w"
     },
     "D3": {
       "footprint": "led_smd/led_0402_1005metric",
-      "part": "generic/led/0402/lcsc-c434448"
+      "part": "yongyu/szyy0402w"
     },
     "D4": {
       "footprint": "led_smd/led_0402_1005metric",
-      "part": "generic/led/0402/lcsc-c434448"
+      "part": "yongyu/szyy0402w"
     },
     "H1": {
       "footprint": "mountinghole/mountinghole_2.2mm_m2",
@@ -107,7 +107,7 @@
     },
     "J1": {
       "footprint": "connector_usb/usb_c_receptacle_g-switch_gt-usb-7010asv",
-      "part": "g-switch/gt-usb-7010asv"
+      "part": "shou-han/type-c-16pin-2md-073"
     },
     "J3": {
       "footprint": "connector_pinheader_2.54mm/pinheader_1x20_p2.54mm_vertical",
@@ -265,7 +265,7 @@
     },
     "U1": {
       "footprint": "package_to_sot_smd/sot-23-3",
-      "part": "torex/xc6206p332mr"
+      "part": "umw/xc6206p332mr"
     },
     "U2": {
       "footprint": "package_dfn_qfn/qfn-56-1ep_7x7mm_p0.4mm_ep3.2x3.2mm",
@@ -277,7 +277,7 @@
     },
     "Y1": {
       "footprint": "crystal/crystal_smd_3225-4pin_3.2x2.5mm",
-      "part": "generic/crystal/3225-4/12mhz"
+      "part": "yxc/x322512msb4si"
     }
   }
 }

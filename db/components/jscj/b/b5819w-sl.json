@@ -1,9 +1,18 @@
 {
-  "description": "Schottky diode known only by its LCSC code",
+  "datasheet": {
+    "revision": "not stated",
+    "sha256": "1a0fd53a8ed6c62591a3983fd4c29b607975d30ba96c9381679109461399d442",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/4ac2c059be7c462694ab0715ce987a85.pdf"
+  },
+  "description": "40 V 1 A Schottky diode",
   "evidence": {
     "footprint": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb D1",
       "source": "easyduino"
+    },
+    "identity": {
+      "ref": "C8598, the code in the board's parts list: maker and number",
+      "source": "lcsc-catalogue"
     },
     "pins": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch D1, symbol Device:D_Schottky",
@@ -16,6 +25,8 @@
   },
   "footprint": "diode_smd/d_sod-123",
   "kind": "schottky_diode",
+  "maker": "jscj",
+  "mpn": "B5819W SL",
   "package": "SOD-123",
   "pins": [
     {
@@ -38,6 +49,5 @@
       "code": "C8598",
       "supplier": "lcsc"
     }
-  ],
-  "value": "lcsc-c8598"
+  ]
 }

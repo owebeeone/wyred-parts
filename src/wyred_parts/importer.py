@@ -184,7 +184,9 @@ class _Import:
     def part(self, comp: Dict[str, Any], choice: Dict[str, Any],
              board: Dict[str, Any], footprint: str) -> str:
         ref, bom = comp["ref"], comp.get("bom", {})
-        cite = lambda where: {"source": board["source"], "ref": where}  # noqa: E731
+        # A decision may cite a source other than the board: {"source": .., "ref": ..}
+        cite = lambda where: (where if isinstance(where, dict) else  # noqa: E731
+                              {"source": board["source"], "ref": where})
         pins = [dict(pin) for pin in comp.get("pins", [])]
         for pin in pins:
             pin.update(choice.get("pins", {}).get(pin["number"], {}))
@@ -222,7 +224,10 @@ class _Import:
             maker = choice.get("maker", bom.get("maker", ""))
             rec["maker"] = self.maker(maker)
             rec["mpn"] = choice.get("mpn", bom.get("mpn", ""))
+            if "datasheet" in choice:
+                rec["datasheet"] = choice["datasheet"]
             rec["evidence"]["identity"] = cite(
+                choice["identity"] if isinstance(choice.get("identity"), dict) else
                 "%s %s" % (board["parts_list"], ref) if listed else
                 "%s %s, value %s; %s" % (board["schematic"], ref, comp["value"],
                                          choice["identity"]))

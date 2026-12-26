@@ -7,7 +7,7 @@ One JSON file per part under `db/`. Design and reasoning:
 ```text
 PYTHONPATH=src python3 -m wyred_parts.check               # check everything
 PYTHONPATH=src python3 -m wyred_parts.check --format      # tidy formatting first
-PYTHONPATH=src python3 -m wyred_parts.check --facts-hash torex/xc6206p332mr
+PYTHONPATH=src python3 -m wyred_parts.check --facts-hash umw/xc6206p332mr
 python3 tests/run_tests.py                                # acceptance tests
 ```
 
@@ -31,6 +31,11 @@ Python (3.14, `gyldan==0.0.0a15`). The default needs nothing.
 Harvest it with `python3 -m wyred_kicad.harvest` (in `wyred-kicad`) into
 `build/harvest/<board>.json`, write decisions in `imports/<board>.json`, add its
 name to `imports/boards.json`, then run `python3 -m wyred_parts.importer`.
+
+A parts list may name a supplier code without a maker. Look the code up and record what it
+really is: a decision's `identity` can cite another source, as `{"source": .., "ref": ..}`,
+and its `datasheet` is copied into the record. Do not infer the maker from a footprint name or a part number.
+Two of this board's makers were wrong because of that.
 
 The importer also needs `build/harvest/geometry.json`, the shapes of every footprint.
 Run this in `wyred-kicad` for all boards at once, because each run replaces the file:

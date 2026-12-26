@@ -1,9 +1,19 @@
 {
   "decisions": [
     {
-      "description": "Schottky diode known only by its LCSC code",
-      "generic": "lcsc-c8598",
+      "datasheet": {
+        "revision": "not stated",
+        "sha256": "1a0fd53a8ed6c62591a3983fd4c29b607975d30ba96c9381679109461399d442",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/4ac2c059be7c462694ab0715ce987a85.pdf"
+      },
+      "description": "40 V 1 A Schottky diode",
+      "identity": {
+        "ref": "C8598, the code in the board's parts list: maker and number",
+        "source": "lcsc-catalogue"
+      },
       "kind": "schottky_diode",
+      "maker": "JSCJ",
+      "mpn": "B5819W SL",
       "package": "SOD-123",
       "refs": [
         "D1"
@@ -11,9 +21,19 @@
       "value": "D_Schottky"
     },
     {
-      "description": "LED known only by its LCSC code; colour not stated",
-      "generic": "lcsc-c434448",
+      "datasheet": {
+        "revision": "A.1, 2015-3-1",
+        "sha256": "57b2373e1266c07b7e98218863d6bbdf73abf654e45ad3249b46ecdc9f20479f",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/9cf77a5549c7aa7e39a5551c0d3b89e7.pdf"
+      },
+      "description": "White 0402 LED",
+      "identity": {
+        "ref": "C434448, the code in the board's parts list: maker and number",
+        "source": "lcsc-catalogue"
+      },
       "kind": "led",
+      "maker": "Yongyu Photoelectric",
+      "mpn": "SZYY0402W",
       "package": "0402",
       "refs": [
         "D2",
@@ -33,11 +53,19 @@
       "value": "*"
     },
     {
-      "description": "USB-C receptacle, USB 2.0 pins only",
-      "identity": "maker and number read from the footprint name",
+      "datasheet": {
+        "revision": "A",
+        "sha256": "fe10da58945c9782ffe489b2079893a9baf90ff234efa4906e5e02744735e8f5",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/2d53d8d8199c9dd6666d9bc9ac7c3a1e.pdf"
+      },
+      "description": "USB-C receptacle, USB 2.0 pins only. Its drawing gives the same board layout as the G-Switch GT-USB-7010ASV, whose footprint is used",
+      "identity": {
+        "ref": "C2765186, the code in the board's parts list: maker and number",
+        "source": "lcsc-catalogue"
+      },
       "kind": "usb_c_receptacle",
-      "maker": "G-Switch",
-      "mpn": "GT-USB-7010ASV",
+      "maker": "SHOU HAN",
+      "mpn": "TYPE-C 16PIN 2MD(073)",
       "package": "SMD",
       "refs": [
         "J1"
@@ -111,8 +139,16 @@
       "value": "*"
     },
     {
-      "description": "3.3 V low-dropout regulator; current rating not yet recorded",
-      "identity": "maker inferred from the part number",
+      "datasheet": {
+        "revision": "Mar.2025",
+        "sha256": "3598a97f8dd34e36fe395da9064490837b0d70471c2cbff97f277bccb6f10149",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/8ec152f6a55cfad03e18463bcd9821c4.pdf"
+      },
+      "description": "3.3 V low-dropout regulator, UMW's version of the Torex part. Pin numbers here are the SOT-23 pads; UMW's drawing calls the input 2 and the output 3. Current rating not yet recorded",
+      "identity": {
+        "ref": "C347376, the code in the board's parts list: maker and number",
+        "source": "lcsc-catalogue"
+      },
       "kind": "ldo_regulator",
       "limits": [
         {
@@ -123,7 +159,7 @@
         }
       ],
       "limits_from": "U1 part number: 33 means 3.3 V",
-      "maker": "Torex Semiconductor",
+      "maker": "UMW",
       "mpn": "XC6206P332MR",
       "package": "SOT-23-3",
       "refs": [
@@ -156,8 +192,16 @@
       "value": "W25Q16JVUXIQ"
     },
     {
-      "description": "12 MHz crystal; load capacitance not stated",
-      "generic": "12MHz",
+      "datasheet": {
+        "revision": "not stated",
+        "sha256": "7bc18549e407d8e381075b0f5fc696e48cf0fa060aeee67971925f43cfdfbb8b",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/a84bd8d530dd46e4b0f6d0ee59d8a89c.pdf"
+      },
+      "description": "12 MHz crystal, listed by the supplier with a 20 pF load. The datasheet covers the whole YSX321SL series",
+      "identity": {
+        "ref": "C9002, the code in the board's parts list: maker and number",
+        "source": "lcsc-catalogue"
+      },
       "kind": "crystal",
       "limits": [
         {
@@ -167,6 +211,8 @@
           "value": 12000000.0
         }
       ],
+      "maker": "YXC",
+      "mpn": "X322512MSB4SI",
       "package": "3225-4",
       "refs": [
         "Y1"

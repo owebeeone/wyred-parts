@@ -1,13 +1,18 @@
 {
-  "description": "3.3 V low-dropout regulator; current rating not yet recorded",
+  "datasheet": {
+    "revision": "Mar.2025",
+    "sha256": "3598a97f8dd34e36fe395da9064490837b0d70471c2cbff97f277bccb6f10149",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/8ec152f6a55cfad03e18463bcd9821c4.pdf"
+  },
+  "description": "3.3 V low-dropout regulator, UMW's version of the Torex part. Pin numbers here are the SOT-23 pads; UMW's drawing calls the input 2 and the output 3. Current rating not yet recorded",
   "evidence": {
     "footprint": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb U1",
       "source": "easyduino"
     },
     "identity": {
-      "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_sch U1, value XC6206P332MR; maker inferred from the part number",
-      "source": "easyduino"
+      "ref": "C347376, the code in the board's parts list: maker and number",
+      "source": "lcsc-catalogue"
     },
     "limits": {
       "ref": "U1 part number: 33 means 3.3 V",
@@ -32,7 +37,7 @@
       "value": 3.3
     }
   ],
-  "maker": "torex",
+  "maker": "umw",
   "mpn": "XC6206P332MR",
   "package": "SOT-23-3",
   "pins": [

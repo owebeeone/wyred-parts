@@ -256,7 +256,7 @@ def test_review() -> None:
 
 
 def test_load() -> None:
-    part = load().part("torex/xc6206p332mr")
+    part = load().part("umw/xc6206p332mr")
     expect("load: find a part by id", part["mpn"] == "XC6206P332MR")
     with tempfile.TemporaryDirectory() as tmp:
         for name in ("concepts", "makers", "sources"):
@@ -335,15 +335,15 @@ def test_import() -> None:
 
 
 RT9080 = "generic/ldo_regulator/sot-23-5/rt9080-33"
-TOREX, BUCK = "torex/xc6206p332mr", "ti/lmr16006xddcr"
+UMW, BUCK = "umw/xc6206p332mr", "ti/lmr16006xddcr"
 NEEDS = [
-    ("voltage_regulator", {}, [RT9080, BUCK, TOREX], []),
-    ("ldo_regulator", {}, [RT9080, TOREX], []),
+    ("voltage_regulator", {}, [RT9080, BUCK, UMW], []),
+    ("ldo_regulator", {}, [RT9080, UMW], []),
     ("voltage_regulator", {"output_voltage": (3.3, 3.3)},
-     [RT9080, TOREX], [BUCK]),
+     [RT9080, UMW], [BUCK]),
     ("voltage_regulator", {"output_current": (0.2, None),
                            "input_voltage_max": (12.0, None)},
-     [BUCK], [RT9080, TOREX]),
+     [BUCK], [RT9080, UMW]),
     # 0.6 A is recorded and too small, so the buck is excluded, not unknown.
     ("switching_regulator", {"output_current": (1.0, None),
                              "output_voltage": (5.0, 5.0)}, [], []),
