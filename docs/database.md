@@ -116,7 +116,9 @@ look different. A shape with a `detail` field is told how much to draw: `simple`
 Add `evidence.model` saying where the size came from. The shape's origin is the
 footprint's origin on the board surface, z away from the board, y up seen from above.
 The check reads the name without running it. `wyred-3d` compares the real shape with
-KiCad's when it generates a board. Importing a board again keeps models.
+KiCad's when it generates a board that has KiCad's models. A board made from wyred source
+names a footprint without its folder, so footprints with the same file name must have the
+same shape; a test checks this. Importing a board again keeps models.
 
 `python3 -m wyred_parts.models --out FILE [--map imports/BOARD.map.json]` exports them.
 

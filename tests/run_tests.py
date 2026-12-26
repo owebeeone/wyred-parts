@@ -423,6 +423,18 @@ def test_models() -> None:
     result = models.export(db, {"parts": {"R1": {"part": ref}, "TP1": {"part": None}}})
     expect("models: footprints are exported by library name",
            token in result["footprints"] and result["components"] == {})
+    prints = db.by_id(layout.FOOTPRINT)
+    names = models.source_names(prints)
+    expect("models: a board made from source finds them by the record's own name",
+           names["wyred:r_0402_1005metric"] == result["footprints"][token]
+           == result["footprints"]["wyred:r_0402_1005metric"])
+    lost = {link for link, rec in prints.items()
+            if "model" in rec and "wyred:" + link.split("/")[-1] not in names}
+    expect("models: footprints that share a name share a shape", not lost, str(sorted(lost)))
+    twins = {"a/x": {"model": own}, "b/x": {"model": dict(own, args={})}, "a/y": {"model": own},
+             "b/y": {}, "a/z": {"model": own}, "b/z": {"model": own}}
+    expect("models: a name that could mean two shapes gets neither",
+           models.source_names(twins) == {"wyred:z": own})
     for records in db.files.values():
         for rec in records.values():
             if rec is db.parts().get(ref):

@@ -4,10 +4,23 @@
       "ref": "Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
       "source": "kicad-footprints"
     },
+    "model": {
+      "ref": "overall size measured from KiCad's 3D model for Capacitor_SMD:C_0805_2012Metric; details simplified",
+      "source": "kicad-3dmodels"
+    },
     "pads": {
       "ref": "Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
       "source": "kicad-footprints"
     }
+  },
+  "model": {
+    "args": {
+      "end": 0.4,
+      "height": 1.25,
+      "length": 2,
+      "width": 1.25
+    },
+    "shape": "wyred_parts.shapes:ChipCapacitor"
   },
   "pads": [
     "1",

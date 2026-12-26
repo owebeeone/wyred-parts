@@ -4,7 +4,8 @@
     python3 -m wyred_parts.models --out part-models.json [--map imports/BOARD.map.json]
 
 ``footprints`` is keyed by the library name a board file uses, so one export serves
-every board. ``components`` is filled from ``--map``, for parts whose own model
+every board. A board made from wyred source calls a footprint ``wyred:`` and the last part
+of its record's name, so each shape is listed under that name too. ``components`` is filled from ``--map``, for parts whose own model
 replaces their footprint's.
 """
 
@@ -23,9 +24,24 @@ from .store import DEFAULT_DB, Database, RecordError, canonical, load
 FORMAT = "wyred.part-models/1"
 
 
+def source_names(records: Dict[str, Dict[str, Any]]) -> Dict[str, Any]:
+    """Name on a board made from source -> model.
+
+    That name has no folder. Where two footprints share one but not the same model, it is
+    left out: a plain box is better than another part's shape.
+    """
+    found: Dict[str, List[Any]] = {}
+    for link, rec in records.items():
+        found.setdefault("wyred:" + link.split("/")[-1], []).append(rec.get("model"))
+    return {name: models[0] for name, models in found.items()
+            if models[0] and all(m == models[0] for m in models)}
+
+
 def export(db: Database, board_map: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
-    footprints = {rec["token"]: rec["model"]
-                  for rec in db.by_id(layout.FOOTPRINT).values() if "model" in rec}
+    records = db.by_id(layout.FOOTPRINT)
+    footprints = source_names(records)
+    footprints.update({rec["token"]: rec["model"]
+                       for rec in records.values() if "model" in rec})
     parts, components = db.parts(), {}
     for ref, item in (board_map or {}).get("parts", {}).items():
         model = parts[item["part"]].get("model") if item["part"] else None
@@ -47,7 +63,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     except (SetupError, RecordError, OSError, ValueError, KeyError) as exc:
         print("wyred_parts.models: %s" % exc, file=sys.stderr)
         return 1
-    print("wyred_parts.models: %d footprint and %d part models"
+    print("wyred_parts.models: %d footprint names and %d parts have models"
           % (len(result["footprints"]), len(result["components"])))
     return 0
 
