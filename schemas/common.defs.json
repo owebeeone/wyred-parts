@@ -269,6 +269,15 @@
               "type": "number"
             }
           }
+        },
+        "kicad_stand_in": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "number"
+          },
+          "description": "Size of the model KiCad shows here, when it is another part's: x0, y0, z0, x1, y1, z1. The shape overrules KiCad only while KiCad's size is this one."
         }
       }
     }

@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "geometry": {
+      "ref": "Bare 2.1 mm hole for a 2.0 mm dowel pin of a test jig: 0.05 mm of play all round, no copper within 0.5 mm. wyred-wz/dev-docs/WyredTestJigDesign.md, section 3",
+      "source": "wyred"
+    },
+    "pads": {
+      "ref": "Bare 2.1 mm hole for a 2.0 mm dowel pin of a test jig: 0.05 mm of play all round, no copper within 0.5 mm. wyred-wz/dev-docs/WyredTestJigDesign.md, section 3",
+      "source": "wyred"
+    }
+  },
+  "pads": [],
+  "review": {
+    "state": "imported"
+  },
+  "schema_rev": 0,
+  "token": "wyred:registration_hole_2.1mm"
+}

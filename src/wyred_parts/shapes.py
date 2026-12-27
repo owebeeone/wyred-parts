@@ -233,7 +233,9 @@ class NoLead(ad.CompositeShape):
 
     def build(self) -> ad.Maker:
         body, maker, items = 0.03, None, []
-        across, along = self.size_x - 2 * body, self.size_y - 2 * body
+        # only pads stand out from the body, so a side without pads has its full size
+        across = self.size_x - (2 * body if self.pads_y else 0)
+        along = self.size_y - (2 * body if self.pads_x else 0)
         if self.detail == "full":
             inset = 0.12 * min(across, along)
             maker = moulded(across, along, 0.05, self.height,

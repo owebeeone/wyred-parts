@@ -521,8 +521,8 @@ def test_geometry() -> None:
     with_shape = [rec for rec in found.values()
                   if rec["geometry"]["pads"] or rec["geometry"]["drawings"]]
     # The one empty footprint is a placeholder on the MPPT board.
-    expect("geometry: all 89 footprints have it, one of them empty",
-           (len(found), len(with_shape)) == (89, 88),
+    expect("geometry: all 90 footprints have it, one of them empty",
+           (len(found), len(with_shape)) == (90, 89),
            "%d, %d" % (len(found), len(with_shape)))
 
 

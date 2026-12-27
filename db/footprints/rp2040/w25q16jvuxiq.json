@@ -4,10 +4,34 @@
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint RP2040:W25Q16JVUXIQ",
       "source": "easyduino"
     },
+    "model": {
+      "ref": "Winbond W25Q16JV Rev.H page 66, package code UX, dimensions D, E, A, e and b, nominal. The board shows a Texas Instruments USON-8 of 1.6 x 2.1 mm instead",
+      "source": "maker-datasheet"
+    },
     "pads": {
       "ref": "Raspberry Pi Pico 2040/Easyduino_RP2040.kicad_pcb, footprint RP2040:W25Q16JVUXIQ",
       "source": "easyduino"
     }
+  },
+  "model": {
+    "args": {
+      "height": 0.55,
+      "pad": 0.25,
+      "pads_x": 0,
+      "pads_y": 4,
+      "pitch": 0.5,
+      "size_x": 3,
+      "size_y": 2
+    },
+    "kicad_stand_in": [
+      -0.8,
+      -1.025,
+      0,
+      0.8,
+      1.025,
+      0.66
+    ],
+    "shape": "wyred_parts.shapes:NoLead"
   },
   "pads": [
     "1",

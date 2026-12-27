@@ -115,6 +115,9 @@ look different. A shape with a `detail` field is told how much to draw: `simple`
 
 Add `evidence.model` saying where the size came from. The shape's origin is the
 footprint's origin on the board surface, z away from the board, y up seen from above.
+If KiCad shows another part's model on a footprint, give that model's size as
+`kicad_stand_in` (x0, y0, z0, x1, y1, z1). The shape then replaces it, but only while KiCad's
+size is exactly that one; any other size is compared as usual.
 The check reads the name without running it. `wyred-3d` compares the real shape with
 KiCad's when it generates a board that has KiCad's models. A board made from wyred source
 names a footprint without its folder, so footprints with the same file name must have the
